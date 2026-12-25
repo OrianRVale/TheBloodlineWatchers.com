@@ -15,7 +15,7 @@
 .shelf a:hover img{transform:translateY(-5px)}
 .shelf strong{display:block;color:var(--ink);font:600 clamp(1.38rem,2vw,1.9rem)/1.15 Cormorant,Georgia,serif;margin:.28em 0}
 .shelf span{font:1rem/1.5 Georgia,serif;color:#cdc7bc}
-.guide{padding:0 6vw;min-height:100vh;background:linear-gradient(90deg,#05090ef5,#071019b8),linear-gradient(transparent,#060b10 88vh),url(/media/dauphine-after-dark.webp) center top/auto 100vh no-repeat #060b10}
+.guide{padding:0 6vw;min-height:100vh;background:linear-gradient(90deg,#05090ef5,#071019b8),linear-gradient(transparent,#060b10 88vh),url(/media/dauphine-after-dark.webp?v=cinema2) center top/auto 100vh no-repeat #060b10}
 .guide nav,.guide footer{padding:1.5rem 0;border-bottom:1px solid var(--edge)}
 .guide footer{border-top:1px solid var(--edge);border-bottom:none;padding:2rem 0}
 .guide nav a{text-decoration:none}
@@ -68,7 +68,7 @@
 #ambience:hover,#ambience[aria-pressed=true]{border-color:#ecd19b;color:#fff4d2}
 #links .direct-nav,.guide nav .direct-nav{color:#ffdc91;border-bottom:1px solid #c9a05c;font-weight:700}
 #links a[aria-current]{color:#f9cf83}
-#lore,.portal{background:linear-gradient(#04070aa8,#050609 760px),url(/media/dauphine-after-dark.webp) center top / 100% auto no-repeat}
+#lore,.portal{background:linear-gradient(#04070aa8,#050609 760px),url(/media/dauphine-after-dark.webp?v=cinema2) center top / 100% auto no-repeat}
 #lore{padding-top:clamp(106px,10vw,145px)}
 #lore h1,.portal h2{font:550 clamp(2rem,5vw,4rem)/1.13 Cinzel,serif;letter-spacing:.035em;color:#ffe8b8;text-shadow:0 3px 22px #000;margin:1.3rem auto}
 .portal{text-align:center;padding:clamp(4rem,8vw,8rem) 1rem;background-position:center;border-block:1px solid #cfa65855}
