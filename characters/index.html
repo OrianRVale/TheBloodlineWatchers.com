@@ -371,12 +371,14 @@
           "@type": "Person",
           "name": "Audrey Thorne",
           "alternateName": "The Guardian of Faith",
+          "image": "https://www.thebloodlinewatchers.com/portraits/audrey.webp",
           "description": "Audrey knows how Margaret takes a joke and which chair will be easiest for her to get out of. Years of church and friendship have taught her to notice such things. She listens closely when someone offers to take care of them for her."
         },
         {
           "@type": "Person",
           "name": "Harold 'Hal' Thorne",
           "alternateName": "The Grounded Observer",
+          "image": "https://www.thebloodlinewatchers.com/portraits/hal.webp",
           "description": "Hal has spent plenty of Sundays handing out bulletins at the church door. From there he can see who comes in together, who needs a hand, and whose truck has pulled into the lot. He remembers details long after the service ends."
         },
         {
@@ -2182,7 +2184,7 @@
                             </div>
                         </div>
                         <div class="card-face card-back">
-                            <div class="chapter-clue"><img loading="lazy" src="/media/awakening-400.webp" alt="The Awakening"><small>Chapter 3</small><strong>Veil Lightning</strong></div>
+                            <img class="dossier-img" loading="lazy" decoding="async" src="/portraits/audrey.webp" alt="Audrey Thorne beside a rain-streaked window">
                             <div class="dossier-tag">
                                 <span class="tag-name">Audrey Thorne</span>
                                 <span class="tag-status">View scene ↻</span>
@@ -2208,7 +2210,7 @@
                             </div>
                         </div>
                         <div class="card-face card-back">
-                            <div class="chapter-clue"><img loading="lazy" src="/media/awakening-400.webp" alt="The Awakening"><small>Chapter 20</small><strong>Gooseneck Morning</strong></div>
+                            <img class="dossier-img" loading="lazy" decoding="async" src="/portraits/hal.webp" alt="Hal Thorne on the porch">
                             <div class="dossier-tag">
                                 <span class="tag-name">Harold “Hal” Thorne</span>
                                 <span class="tag-status">View scene ↻</span>
@@ -2468,7 +2470,17 @@
                             </div>
                         </div>
                         <div class="card-face card-back">
-                            <div class="chapter-clue"><img loading="lazy" src="/media/convergence.webp" alt="The Convergence"><small>Chapter 31</small><strong>The Gathering</strong></div>
+                            <div class="sealed-portrait" aria-hidden="true">
+                                <small>BW-31</small>
+                                <svg viewBox="0 0 200 200" fill="none" stroke="currentColor">
+                                    <circle cx="100" cy="100" r="96" stroke-dasharray="1 6" stroke-width="5"/>
+                                    <circle cx="100" cy="100" r="87"/>
+                                    <path d="M100 13L175 143H25Z M100 187L25 57H175Z" opacity=".65"/>
+                                    <circle cx="100" cy="100" r="41"/>
+                                    <g stroke-width="3"><rect x="82" y="95" width="36" height="27" rx="4"/><path d="M89 95V87a11 11 0 0 1 22 0V95M100 105v8"/></g>
+                                </svg>
+                                <strong>Encrypted</strong>
+                            </div>
                             <div class="dossier-tag">
                                 <span class="tag-name">Reggie Westley</span>
                                 <span class="tag-status">View scene ↻</span>
@@ -2843,7 +2855,7 @@
                     "chapter": 30,
                     "book": 2,
                     "title": "Outbound",
-                    "alt": "Leo turns slowly in Room 14 of the Hotel Provincial."
+                    "alt": "Leo, his long hair loose over his shoulders, turns slowly in Room 14 of the Hotel Provincial."
                 },
                 "BW-23": {
                     "chapter": 18,
@@ -2891,7 +2903,7 @@
                     "chapter": 31,
                     "book": 3,
                     "title": "The Gathering",
-                    "alt": "Reggie tightens the loose handle on the coffee pot."
+                    "alt": "Reggie’s hands steady the coffee pot as he tightens the loose handle with a screwdriver."
                 },
                 "BW-32": {
                     "chapter": 2,
@@ -2930,8 +2942,9 @@
                 card.dataset.code = id;
                 scene.name = name;
                 scene.file ||= id === 'BW-01' ? '/portraits/sam-inhale.webp' : '/scenes/' + id.slice(3) + '.webp';
+                if (id === 'BW-22' || id === 'BW-31') scene.file += '?v=cast2';
                 scene.source = 'Book ' + 'I'.repeat(scene.book) + ' · Ch. ' + scene.chapter;
-                const views = ['Profile', portrait ? 'Portrait' : 'Chapter clue'];
+                const views = ['Profile', portrait ? 'Portrait' : id === 'BW-31' ? 'Encrypted portrait' : 'Chapter clue'];
                 const stills = scene.extra ? [scene, scene.extra] : [scene];
                 const order = scene.extra ? [1, 0, 2, 3] : [1, 0, 2];
                 card.dataset.start = portrait ? 'portrait' : 'encrypted';

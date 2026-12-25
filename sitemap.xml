@@ -10,6 +10,8 @@
   </url>
   <url><loc>https://www.thebloodlinewatchers.com/buy-direct/</loc></url>
   <url><loc>https://www.thebloodlinewatchers.com/characters/</loc>
+    <image:image><image:loc>https://www.thebloodlinewatchers.com/portraits/audrey.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.thebloodlinewatchers.com/portraits/hal.webp</image:loc></image:image>
     <image:image><image:loc>https://www.thebloodlinewatchers.com/portraits/Cavendish.webp</image:loc></image:image>
     <image:image><image:loc>https://www.thebloodlinewatchers.com/portraits/Erik.webp</image:loc></image:image>
     <image:image><image:loc>https://www.thebloodlinewatchers.com/portraits/Hyland.webp</image:loc></image:image>
@@ -56,7 +58,7 @@
     <image:image><image:loc>https://www.thebloodlinewatchers.com/scenes/19.webp</image:loc></image:image>
     <image:image><image:loc>https://www.thebloodlinewatchers.com/scenes/20.webp</image:loc></image:image>
     <image:image><image:loc>https://www.thebloodlinewatchers.com/scenes/21.webp</image:loc></image:image>
-    <image:image><image:loc>https://www.thebloodlinewatchers.com/scenes/22.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.thebloodlinewatchers.com/scenes/22.webp?v=cast2</image:loc></image:image>
     <image:image><image:loc>https://www.thebloodlinewatchers.com/scenes/23.webp</image:loc></image:image>
     <image:image><image:loc>https://www.thebloodlinewatchers.com/scenes/24.webp</image:loc></image:image>
     <image:image><image:loc>https://www.thebloodlinewatchers.com/scenes/25.webp</image:loc></image:image>
@@ -64,7 +66,7 @@
     <image:image><image:loc>https://www.thebloodlinewatchers.com/scenes/28.webp</image:loc></image:image>
     <image:image><image:loc>https://www.thebloodlinewatchers.com/scenes/29.webp</image:loc></image:image>
     <image:image><image:loc>https://www.thebloodlinewatchers.com/scenes/30.webp</image:loc></image:image>
-    <image:image><image:loc>https://www.thebloodlinewatchers.com/scenes/31.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.thebloodlinewatchers.com/scenes/31.webp?v=cast2</image:loc></image:image>
     <image:image><image:loc>https://www.thebloodlinewatchers.com/scenes/32.webp</image:loc></image:image>
     <image:image><image:loc>https://www.thebloodlinewatchers.com/scenes/33.webp</image:loc></image:image>
     <image:image><image:loc>https://www.thebloodlinewatchers.com/scenes/34.webp</image:loc></image:image>
