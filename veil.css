@@ -1,0 +1,51 @@
+[hidden] {display:none!important}
+.jump,.spoken{position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden}
+.jump:focus{position:fixed;top:0;left:0;width:auto;height:auto;clip-path:none;background:#111;color:white;z-index:1100;padding:1rem}
+.hero{position:relative;overflow:hidden;isolation:isolate;background:radial-gradient(ellipse at 50% 47%,#05070aaa 19%,transparent 57%),radial-gradient(ellipse at 9% 38%,#14495259,transparent 52%),radial-gradient(ellipse at 94% 72%,#65300940,transparent 51%)}
+.orbital{position:absolute;pointer-events:none;width:min(115vw,104svh,1100px);max-width:none;opacity:.31;color:#d1ab53;font:23px 'Noto Sans Runic',serif;animation:orbit 180s linear infinite;mask-image:linear-gradient(#000, #0003 31%,#0004 64%,#000)}
+@keyframes orbit{to{transform:rotate(360deg)}}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 65% 48% at center,#020306a6,transparent);pointer-events:none;z-index:1}
+.hero .description{max-width:34em;text-wrap:pretty;margin-bottom:1.6rem;color:#e8e3da;font-size:clamp(1.15rem,1.7vw,1.36rem)}
+.hero .cosmic-title{text-wrap:balance;line-height:1.22}
+.hero .cta-btn{line-height:1.4}
+.hero .tagline{margin-bottom:.5rem}
+#cipher{display:block;margin:0 auto 1rem;cursor:pointer;background:none;color:#ebc96c;border:0;min-height:64px;padding:2px 10px}
+#letters{display:flex;justify-content:center;align-items:center;gap:clamp(6px,1.4vw,22px);height:40px}
+#letters::before,#letters::after{content:'';width:min(9vw,100px);height:1px;background:linear-gradient(90deg,transparent,#d4af37)}
+#letters::after{transform:rotate(180deg)}
+#letters span{font:clamp(18px,4.6vw,28px)/1 'Noto Sans Runic',Cinzel,serif;width:1em;display:inline-block;text-shadow:0 0 13px #ecba40aa}
+#cipher-hint,.lookup,#excerpt form{font:600 .78rem/1.5 Cinzel,serif;letter-spacing:.13em;text-transform:uppercase;color:var(--pale-gold)}
+#cipher:hover #letters,#cipher:focus-visible #letters{color:white}
+.lookup{display:block;margin:1rem auto;max-width:25rem}
+.lookup input{display:block;margin:.5rem auto;width:100%;font:600 1.15rem 'Cormorant Garamond',serif;background:#090d11;color:white;padding:.75rem 1rem;border:1px solid #9b8149;color-scheme:dark}
+.lookup input::placeholder{color:#c3bfb4}
+#excerpt{margin:auto;background:#0b1013;color:#f1eadc;border:1px solid #90733b;max-height:88svh;width:min(92vw,43rem);overscroll-behavior:contain}
+#excerpt::backdrop{background:#010206eb}
+html:has(#excerpt[open]){overflow:hidden}
+#excerpt form{display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;background:#0b1013;padding:.4rem 1rem;border-bottom:1px solid #856937}
+#excerpt button{background:none;font:inherit;color:white;border:0;cursor:pointer;min-height:44px}
+#excerpt article{padding:clamp(1rem,5vw,3rem);font-size:clamp(1.2rem,2.5vw,1.4rem);line-height:1.55}
+#excerpt h2{font:600 1.6rem Cinzel,serif;color:var(--soft-gold)}
+#excerpt p{margin:1em 0}
+#excerpt p:first-of-type::first-letter{float:left;font:3.5em/.92 Cinzel,serif;padding-right:.08em;color:var(--soft-gold)}
+@media(max-width:768px){
+.orbital{width:140vw;top:9rem}
+.hero .description{line-height:1.35;margin-bottom:1rem}
+.hero .btn-group{flex-direction:row;gap:.55rem}
+.hero .btn-group a{flex:1 1 8rem;display:grid;place-items:center;font-size:.8rem;padding:.5rem}
+#letters{gap:1.6vw}
+#cipher{padding-inline:0;margin-bottom:.65rem}
+}
+@media(prefers-reduced-motion:reduce){#star-canvas{display:block}}
+#menu-switch{display:none}
+.work-details .order-note{font-size:1.05rem;color:var(--ghost-gray);margin-top:.8rem}
+@media(max-width:62em){
+  .nav:has(#menu-switch:not([hidden])){flex-direction:row;position:relative;min-height:56px}
+  #menu-switch{display:block;cursor:pointer;color:#ebd8a9;background:none;border:1px solid #75602b;padding:.45rem .7rem;font:600 .84rem Cinzel,serif;min-height:44px}
+  #menu-switch:not([hidden]) + .nav-links{position:absolute;top:100%;padding:.7rem;display:grid;grid-template-columns:1fr 1fr;gap:6px;background:#090b0efc;border:1px solid #584a2e;max-height:72svh;overflow:auto}
+  #menu-switch:not([hidden])[aria-expanded=false] + .nav-links{display:none}
+  #links li{margin:0}
+  #links a{justify-content:center;text-align:center;white-space:normal}
+  .logo-text{font-size:clamp(.75rem,4vw,1rem)}
+}
+@media(max-width:62em) and (min-height:30.01em){:root:has(#menu-switch:not([hidden])){--nav-clearance:3.7rem}}

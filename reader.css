@@ -1,0 +1,90 @@
+/* Keyboard navigation and in-page links stay visible below the fixed header. */
+:root {
+    --ghost-gray: #b4b1ae;
+    --light-gray: #dedbd3;
+    --nav-clearance: 4.5rem;
+    scroll-padding-top: var(--nav-clearance);
+}
+
+.nav { padding-block: .5rem; gap: 1rem; }
+.logo, .nav-links a {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    white-space: nowrap;
+}
+.nav-links {
+    min-width: 0;
+    overflow-x: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #876f32 transparent;
+}
+.nav-links a:focus-visible { outline-offset: -2px; }
+.newsletter-input:focus-visible {
+    outline: 2px solid var(--pale-gold);
+    outline-offset: 3px;
+}
+
+.hero { min-height: 100svh; padding-block: calc(var(--nav-clearance) + 1rem) 2rem; }
+.hero > .container, .featured-work > *, .author-wrapper > * { min-width: 0; }
+.container { overflow-wrap: anywhere; }
+h1, h2, h3, .tagline, .social-proof-badge { text-wrap: balance; }
+.section h2, .work-details h3, .convergence-title, .newsletter-card h3 {
+    line-height: 1.26;
+}
+.work-details > p, .footer-section { font-size: 1.125rem; }
+.footer-section a { padding-block: .35rem; }
+.dossier-id, .char-designation, .classified-sub, .copyright, .tag-status {
+    color: var(--ghost-gray);
+}
+.char-summary, .char-hook { font-size: 1.025rem; line-height: 1.45; }
+.card-action, .dossier-id, .char-designation, .lore-filter-status {
+    font-size: .8125rem;
+}
+.card-front > * { flex-shrink: 0; }
+.newsletter-input { min-width: min(16rem, 100%); }
+.newsletter-card, .convergence-box { padding-inline: clamp(1rem, 4vw, 2rem); }
+.cta-btn { max-width: 100%; }
+
+/* Keep every destination reachable by touch, keyboard or trackpad at narrow widths. */
+@media (max-width: 78em) {
+    :root { --nav-clearance: 5.75rem; }
+    .nav { flex-direction: column; gap: 0; padding: 0; }
+    .logo { min-height: 38px; }
+    .logo-text { font-size: 1rem; }
+    .nav-links {
+        display: flex;
+        width: 100%;
+        gap: 1.125rem;
+    }
+    .nav-links li:first-child { margin-inline-start: auto; }
+    .nav-links li:last-child { margin-inline-end: auto; }
+    .nav-links a { padding-inline: 3px; }
+}
+
+@media (max-width: 768px) {
+    .hero { padding-block: calc(var(--nav-clearance) + .75rem) 1.75rem; }
+    .cosmic-title { font-size: clamp(1.75rem, 8.7vw, 3.25rem); line-height: 1.22; letter-spacing: .08em; }
+    .hero-series-label { letter-spacing: .14em; font-size: .9rem; }
+    .social-proof-badge, .hero-author-byline, .tagline { margin-bottom: .9rem; }
+    .social-proof-badge { padding: .45rem .65rem; }
+    .tagline { font-size: clamp(1.22rem, 5vw, 1.65rem); line-height: 1.35; }
+    .description { font-size: 1.125rem; line-height: 1.45; margin-bottom: 1.25rem; }
+    .section { padding-block: 2.75rem; }
+    .section h2, .work-details h3, .convergence-title, .newsletter-card h3 {
+        font-size: clamp(1.5rem, 7.6vw, 2rem);
+    }
+    .btn-group { max-width: 25rem; margin-inline: auto; gap: .75rem; }
+    .cta-btn { padding: .85rem .75rem; }
+    .newsletter-input { min-width: 0; flex: auto; }
+    .filter-btn { font-size: .8125rem; width: auto; flex: 1 1 8rem; }
+    .dossier-card { width: min(100%, 22rem); }
+    .author-info p, .work-details > p { max-width: 36rem; margin-inline: auto; }
+}
+
+/* On short landscape screens give the full viewport back to the book. */
+@media (max-height: 30em) {
+    :root { --nav-clearance: 0rem; }
+    .header { position: relative; }
+    .hero { padding-top: 1rem; }
+}

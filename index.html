@@ -4,49 +4,53 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <!-- Google Tag Manager -->
-    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    <script>(function(w,d,s,l,i){if(location.hostname!=="www.thebloodlinewatchers.com") return;w[l]=w[l]||[];w[l].push({'gtm.start':
     new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
     j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
     })(window,document,'script','dataLayer','GTM-WNZHTP3Z');</script>
     <!-- End Google Tag Manager -->
+    <script>
+    // Route only explicit reading interactions to the existing GA4 tag.
+    window.trackReader = function (event, params = {}) {
+        if (location.hostname !== 'www.thebloodlinewatchers.com') return;
+        function send() { window.dataLayer.push(arguments); }
+        send('event', event, { ...params, send_to: 'G-ZDLC7LS097' });
+    };
+    </script>
 
-    <title>The Bloodline Watchers™ Series | By Award-Winning Author Orion R. Veil</title>
-    
-    <!-- Primary SEO & GEO Indexing Directives -->
-    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-    <meta name="description" content="Official publisher hub for The Bloodline Watchers™ series by award-winning author Orion R. Veil. Read or listen to Book I: The Awakening, explore Book II: The Covenant, track Book III: The Convergence, and browse character lore archives. Published by Cosmic Quill LLC.">
-    <meta name="keywords" content="The Bloodline Watchers, The Bloodline Watchers TM, Orion R. Veil, Cosmic Quill LLC, Sam Howardson, Janet Howardson-Lowen, Charles Howardson, Pauline Howardson, Loyd Howardson, Krishtan Dauvee, Maman Celestine Dauvee, Marisol Dauvee, Leontine Dauvee, Ivory Dauvee, Ama Dauvee, Kay Grimhold, Stellan Grimhold, Celine Grimhold, Luke Grimhold, Audrey Thorne, Harold Hal Thorne, Jake, Dominic Dom, Brother James, Leonard Leo Macgwyre, Sister Marie du Chene, Griffin Black, Warren Clay, Emily Brosse, Margaret Hollins, Reggie Westley, James Brownlow, Erak Estruada, Gayland Hyland, Ezekiel Smith, Dr. Niles Cavendish, Chris Brosse, The Awakening, The Covenant, The Convergence, Literary Titan, Spotify audiobook, mythic fiction, cosmic horror, supernatural thriller, dark fantasy series">
+    <title>The Bloodline Watchers™ | Supernatural Thrillers by Orion R. Veil</title>
+    <meta name="description" content="Start with The Awakening, listen on Spotify, or step into The Covenant. Explore the reading order and character dossiers for Orion R. Veil’s supernatural series.">
+    <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
     <meta name="author" content="Orion R. Veil">
-    <link rel="canonical" href="https://www.thebloodlinewatchers.com/" />
-    
-    <!-- Open Graph (Facebook, LinkedIn, AI Web Scrapers) -->
+    <link rel="canonical" href="https://www.thebloodlinewatchers.com/">
     <meta property="og:type" content="website">
-    <meta property="og:site_name" content="The Bloodline Watchers™ Series Hub">
-    <meta property="og:title" content="The Bloodline Watchers™ Series | Orion R. Veil">
-    <meta property="og:description" content="Ancient bloodlines awaken and hidden covenants emerge. Explore the award-winning supernatural thriller series by Orion R. Veil.">
-    <meta property="og:image" content="https://www.thebloodlinewatchers.com/RV-01-The%20Bloodline%20Watchers-02.jpg">
-    <meta property="og:image:alt" content="The Bloodline Watchers™ Series Artwork">
+    <meta property="og:site_name" content="The Bloodline Watchers">
+    <meta property="og:title" content="The Bloodline Watchers™ | Supernatural Thrillers by Orion R. Veil">
+    <meta property="og:description" content="Start with The Awakening, listen on Spotify, or step into The Covenant. Explore the reading order and character dossiers for Orion R. Veil’s supernatural series.">
     <meta property="og:url" content="https://www.thebloodlinewatchers.com/">
-
-    <!-- Twitter / X Cards -->
+    <meta property="og:image" content="https://www.thebloodlinewatchers.com/Ebook.jpg">
+    <meta property="og:image:alt" content="The Awakening by Orion R. Veil, Book One of The Bloodline Watchers">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:site" content="@orionrveil">
-    <meta name="twitter:creator" content="@orionrveil">
-    <meta name="twitter:title" content="The Bloodline Watchers™ Series | Orion R. Veil">
-    <meta name="twitter:description" content="Ancient bloodlines awaken and hidden covenants emerge. Explore the award-winning supernatural thriller series by Orion R. Veil.">
-    <meta name="twitter:image" content="https://www.thebloodlinewatchers.com/RV-01-The%20Bloodline%20Watchers-02.jpg">
+    <meta name="twitter:title" content="The Bloodline Watchers™ | Supernatural Thrillers by Orion R. Veil">
+    <meta name="twitter:description" content="Start with The Awakening, listen on Spotify, or step into The Covenant. Explore the reading order and character dossiers for Orion R. Veil’s supernatural series.">
+    <meta name="twitter:image" content="https://www.thebloodlinewatchers.com/Ebook.jpg">
+    <meta name="twitter:image:alt" content="The Awakening by Orion R. Veil, Book One of The Bloodline Watchers">
 
     <!-- LLM Agentic Discovery Link -->
     <link rel="alternate" type="text/markdown" href="/llms.txt" title="LLM Context Manifest">
 
-    <!-- Fonts Preconnect & Performance -->
+    <!-- Connection hint and local fonts -->
     <link rel="dns-prefetch" href="//www.googletagmanager.com">
-    <link rel="dns-prefetch" href="//fonts.googleapis.com">
-    <link rel="dns-prefetch" href="//fonts.gstatic.com">
-    <link rel="preconnect" href="https://fonts.googleapis">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Noto+Sans+Runic&display=swap" rel="stylesheet">
+    <!-- Fontsource 5.3.1, SIL Open Font License 1.1. Licenses in fonts/ -->
+    <link rel="preload" href="fonts/cinzel-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/cormorant-garamond-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <style>
+        @font-face { font-family: 'Cinzel'; font-style: normal; font-weight: 400 900; font-display: swap; src: url('fonts/cinzel-latin-wght-normal.woff2') format('woff2'); }
+        @font-face { font-family: 'Cormorant Garamond'; font-style: italic; font-weight: 300 700; font-display: swap; src: url('fonts/cormorant-garamond-latin-wght-italic.woff2') format('woff2'); }
+        @font-face { font-family: 'Cormorant Garamond'; font-style: normal; font-weight: 300 700; font-display: swap; src: url('fonts/cormorant-garamond-latin-wght-normal.woff2') format('woff2'); }
+        @font-face { font-family: 'Noto Sans Runic'; font-style: normal; font-weight: 400; font-display: swap; src: url('fonts/noto-sans-runic-runic-400-normal.woff2') format('woff2'); unicode-range: U+16A0-16F8; }
+    </style>
 
     <!-- Structured Data Graph for Search Engines & LLMs (GEO) -->
     <script type="application/ld+json">
@@ -57,8 +61,8 @@
           "@type": "WebSite",
           "@id": "https://www.thebloodlinewatchers.com/#website",
           "url": "https://www.thebloodlinewatchers.com/",
-          "name": "The Bloodline Watchers™ Series Hub",
-          "description": "Official series portal for The Bloodline Watchers™ novels by award-winning author Orion R. Veil.",
+          "name": "The Bloodline Watchers",
+          "description": "Start with The Awakening, listen on Spotify, or step into The Covenant. Explore the reading order and character dossiers for Orion R. Veil’s supernatural series.",
           "inLanguage": "en-US",
           "publisher": {
             "@id": "https://www.cosmicquill.pub/#organization"
@@ -68,15 +72,14 @@
           "@type": "Organization",
           "@id": "https://www.cosmicquill.pub/#organization",
           "name": "Cosmic Quill LLC",
-          "url": "https://www.cosmicquill.pub/",
-          "logo": "https://www.thebloodlinewatchers.com/Distinguished-author-seal.jpg"
+          "url": "https://www.cosmicquill.pub/"
         },
         {
           "@type": "Person",
           "@id": "https://www.thebloodlinewatchers.com/#author",
           "name": "Orion R. Veil",
           "jobTitle": "Author",
-          "image": "https://www.thebloodlinewatchers.com/OrionRVeil.jpg",
+          "image": "https://www.thebloodlinewatchers.com/media/orion.webp",
           "description": "Award-winning author of mythic fiction, supernatural thrillers, and cosmic horror.",
           "award": "Distinguished Author - International Impact Book Awards",
           "sameAs": [
@@ -84,12 +87,13 @@
             "https://www.goodreads.com/author/show/67637292.Orion_R_Veil",
             "https://www.tiktok.com/@orion144newearth",
             "https://www.instagram.com/orionrveil"
-          ]
+          ],
+          "url": "https://www.thebloodlinewatchers.com/#author"
         },
         {
           "@type": "BookSeries",
           "@id": "https://www.thebloodlinewatchers.com/#series",
-          "name": "The Bloodline Watchers™",
+          "name": "The Bloodline Watchers",
           "url": "https://www.thebloodlinewatchers.com/",
           "author": {
             "@id": "https://www.thebloodlinewatchers.com/#author"
@@ -97,19 +101,27 @@
           "publisher": {
             "@id": "https://www.cosmicquill.pub/#organization"
           },
-          "genre": ["Supernatural Thriller", "Cosmic Horror", "Dark Fantasy", "Mythic Fiction"],
+          "genre": [
+            "Supernatural Thriller",
+            "Cosmic Horror",
+            "Dark Fantasy",
+            "Mythic Fiction"
+          ],
           "hasPart": [
             {
               "@type": "Book",
               "name": "The Bloodline Watchers™: The Awakening",
               "position": 1,
-              "bookFormat": "EBook",
-              "image": "https://www.thebloodlinewatchers.com/Ebook.jpg",
+              "bookFormat": "https://schema.org/EBook",
+              "image": "https://www.thebloodlinewatchers.com/media/awakening.webp",
               "url": "https://books2read.com/thebloodlinewatchers/",
               "workExample": {
                 "@type": "Audiobook",
-                "name": "The Bloodline Watchers™ Audio on Spotify",
-                "url": "https://open.spotify.com/show/67l3kHoUe1EPLEWJfujynY?si=cdbb506a137040dd"
+                "name": "The Bloodline Watchers: The Awakening",
+                "url": "https://open.spotify.com/show/67l3kHoUe1EPLEWJfujynY",
+                "author": {
+                  "@id": "https://www.thebloodlinewatchers.com/#author"
+                }
               },
               "award": [
                 "Most Immersive Setting - Booky Awards",
@@ -134,15 +146,26 @@
                 },
                 "reviewBody": "Memory becomes a form of knowledge, family becomes a source of power, and inherited suffering becomes something that can be confronted rather than merely repeated... In recovering what was hidden from him, Sam has begun reclaiming something even more important: the right to decide for himself who he is."
               },
-              "description": "Book One of The Bloodline Watchers™ series. A cosmic thriller where forgotten bloodlines awaken and reality unravels."
+              "description": "Book One of The Bloodline Watchers™ series. A cosmic thriller where forgotten bloodlines awaken and reality unravels.",
+              "@id": "https://www.thebloodlinewatchers.com/#awakening",
+              "author": {
+                "@id": "https://www.thebloodlinewatchers.com/#author"
+              },
+              "publisher": {
+                "@id": "https://www.cosmicquill.pub/#organization"
+              },
+              "isPartOf": {
+                "@id": "https://www.thebloodlinewatchers.com/#series"
+              },
+              "inLanguage": "en-US"
             },
             {
               "@type": "Book",
               "name": "The Bloodline Watchers™: The Covenant",
               "position": 2,
-              "bookFormat": "EBook",
+              "bookFormat": "https://schema.org/EBook",
               "numberOfPages": 292,
-              "image": "https://www.thebloodlinewatchers.com/RV-01-The%20Bloodline%20Watchers-02.jpg",
+              "image": "https://www.thebloodlinewatchers.com/media/covenant.webp",
               "url": "https://books2read.com/TheBloodlineWatchers-TheCovenant",
               "award": "Boldest Concept - Booky Awards",
               "review": [
@@ -171,18 +194,43 @@
                     "ratingValue": "5",
                     "bestRating": "5"
                   },
-                  "reviewBody": "This epic supernatural thriller continues the story of Sam Howardson and his family as they grapple with inherited abilities, mysterious bloodlines, and an organization known as Sovereign Hope. I enjoyed how the author connects supernatural phenomena to concepts such as frequencies, energy, and sacred geometry, giving the extraordinary events an intriguing internal logic."
+                  "reviewBody": "This epic supernatural thriller continues the story of Sam Howardson and his family as they grapple with inherited abilities, mysterious bloodlines, and an organization known as Sovereign Hope. I enjoyed how the author connects supernatural phenomena to concepts such as frequencies, energy, and sacred geometry, giving the extraordinary events an intriguing internal logic.",
+                  "author": {
+                    "@type": "Organization",
+                    "name": "Literary Titan"
+                  }
                 }
               ],
-              "description": "Book Two of The Bloodline Watchers™ series. Ancient covenants awaken and the war beneath history reveals itself."
+              "description": "Book Two of The Bloodline Watchers™ series. Ancient covenants awaken and the war beneath history reveals itself.",
+              "@id": "https://www.thebloodlinewatchers.com/#featured",
+              "author": {
+                "@id": "https://www.thebloodlinewatchers.com/#author"
+              },
+              "publisher": {
+                "@id": "https://www.cosmicquill.pub/#organization"
+              },
+              "isPartOf": {
+                "@id": "https://www.thebloodlinewatchers.com/#series"
+              },
+              "inLanguage": "en-US"
             },
             {
               "@type": "Book",
               "name": "The Bloodline Watchers™: The Convergence",
               "position": 3,
-              "datePublished": "2027",
-              "image": "https://www.thebloodlinewatchers.com/Book3.jpg",
-              "description": "Book Three of The Bloodline Watchers™ series. The bloodlines collide in the final sequence."
+              "image": "https://www.thebloodlinewatchers.com/media/convergence.webp",
+              "description": "Book Three of The Bloodline Watchers. The bloodlines collide. The boundaries of memory and ancient reality shatter as the threshold is crossed.",
+              "@id": "https://www.thebloodlinewatchers.com/#convergence",
+              "author": {
+                "@id": "https://www.thebloodlinewatchers.com/#author"
+              },
+              "publisher": {
+                "@id": "https://www.cosmicquill.pub/#organization"
+              },
+              "isPartOf": {
+                "@id": "https://www.thebloodlinewatchers.com/#series"
+              },
+              "inLanguage": "en-US"
             }
           ],
           "character": [
@@ -190,14 +238,14 @@
               "@type": "Person",
               "name": "Sam Howardson",
               "alternateName": "The Unexpected Center",
-              "image": "https://www.thebloodlinewatchers.com/sam%20web%20card.png",
+              "image": "https://www.thebloodlinewatchers.com/portraits/sam%20web%20card.webp",
               "description": "A voicemail can still ruin Sam Howardson’s day. So can a family member who remembers an afternoon differently than he does. Sam grew up knowing the people in Kay’s kitchen. Lately he has questions he can only ask there."
             },
             {
               "@type": "Person",
               "name": "Janet Howardson-Lowen",
               "alternateName": "Sam’s Mother",
-              "image": "https://www.thebloodlinewatchers.com/Janet.png",
+              "image": "https://www.thebloodlinewatchers.com/portraits/Janet.webp",
               "description": "In Janet’s school picture of Sam, his hair is combed and his plaid collar sits straight. In the other picture, he’s small enough to play beside the red chair. Kay and Loyd knew their sister long before anyone called her Sam’s mother."
             },
             {
@@ -216,35 +264,35 @@
               "@type": "Person",
               "name": "Loyd Howardson",
               "alternateName": "Kay’s Brother",
-              "image": "https://www.thebloodlinewatchers.com/loyd.png",
+              "image": "https://www.thebloodlinewatchers.com/portraits/loyd.webp",
               "description": "Put a cold Dr Pepper in Loyd’s hand and his sister Kay has something to say about it. At Tenkiller, even a soda bottle can get the two of them going. They have had a lifetime to get the timing right."
             },
             {
               "@type": "Person",
               "name": "Krishtan Dauvee",
               "alternateName": "The Keeper of Old Ways",
-              "image": "https://www.thebloodlinewatchers.com/Krishtan%20web%20card.png",
+              "image": "https://www.thebloodlinewatchers.com/portraits/Krishtan%20web%20card.webp",
               "description": "In New Orleans, Krishtan knows whom he can call and who will come. He turns the rings on his fingers when he’s thinking. Give him a minute and he may decide you’re family enough to hear the answer."
             },
             {
               "@type": "Person",
               "name": "Maman Celestine Dauvee",
               "alternateName": "The Water Whisperer",
-              "image": "https://www.thebloodlinewatchers.com/celestine.png",
+              "image": "https://www.thebloodlinewatchers.com/portraits/celestine.webp",
               "description": "Long before Krishtan and Marisol, people in New Orleans knew the Dauvee name. At the family cabin, Maman Celestine kneels to mend the ashline, white dust caught in the creases of her fingers. She learned the work from her ancestors and taught it to her son, Krishtan."
             },
             {
               "@type": "Person",
               "name": "Marisol Dauvee",
               "alternateName": "The Dauvee Seeker",
-              "image": "https://www.thebloodlinewatchers.com/marisol.png",
+              "image": "https://www.thebloodlinewatchers.com/portraits/marisol.webp",
               "description": "Marisol comes home to New Orleans from England with one question. Where is her mother, Leontine? The name on a photograph means something different when it belongs to the woman you have crossed an ocean to find."
             },
             {
               "@type": "Person",
               "name": "Leontine Dauvee",
               "alternateName": "Marisol’s Mother",
-              "image": "https://www.thebloodlinewatchers.com/Leontine.png",
+              "image": "https://www.thebloodlinewatchers.com/portraits/Leontine.webp",
               "description": "Leontine Dauvee is Marisol’s mother and sister to Ivory and Celestine. She has a place in the family’s 1962 New Orleans photograph. Marisol has come home from England to find her."
             },
             {
@@ -257,14 +305,14 @@
               "@type": "Person",
               "name": "Ama Dauvee",
               "alternateName": "The First Flame Keeper",
-              "image": "https://www.thebloodlinewatchers.com/ama.png",
+              "image": "https://www.thebloodlinewatchers.com/portraits/ama.webp",
               "description": "Deep beneath the family shop in New Orleans, a green candle burns without heat or smoke. Marisol knows who first lit that flame in the 1700s. Her ancestor Ama carried the old knowledge in her songs."
             },
             {
               "@type": "Person",
               "name": "Kay Grimhold",
               "alternateName": "The Quiet Witness",
-              "image": "https://www.thebloodlinewatchers.com/Kay%20webcard.png",
+              "image": "https://www.thebloodlinewatchers.com/portraits/Kay%20webcard.webp",
               "description": "Kay can fit another guest at the table in her Muskogee ranch house. She knows who should sit together, who needs room to get up, and when to pass the bread and let a silence stand. Her family comes back to that table."
             },
             {
@@ -277,14 +325,14 @@
               "@type": "Person",
               "name": "Celine Grimhold",
               "alternateName": "The Questioning Spirit",
-              "image": "https://www.thebloodlinewatchers.com/celine.png",
+              "image": "https://www.thebloodlinewatchers.com/portraits/celine.webp",
               "description": "Celine can spend an afternoon in the Muskogee library on a question somebody else would have dropped at lunch. It gets more complicated when the people who might know the answer are sitting across from her at supper."
             },
             {
               "@type": "Person",
               "name": "Luke Grimhold",
               "alternateName": "The Steadfast Protector",
-              "image": "https://www.thebloodlinewatchers.com/luke%20card.png",
+              "image": "https://www.thebloodlinewatchers.com/portraits/luke%20card.webp",
               "description": "Luke is a carpenter. Before he steps into a building, he prays for the eyes to see what’s actually there. His family knows the same man will drive a long way when one of them needs him."
             },
             {
@@ -303,35 +351,35 @@
               "@type": "Person",
               "name": "Jake",
               "alternateName": "The Quiet Watchman",
-              "image": "https://www.thebloodlinewatchers.com/jake.png",
+              "image": "https://www.thebloodlinewatchers.com/portraits/jake.webp",
               "description": "Jake was a college football star and made the Saints practice squad. He can still clear a counter in one leap. When Jake got hurt, Krishtan took care of his family. These days, when Krishtan needs someone beside him, Jake is already there."
             },
             {
               "@type": "Person",
               "name": "Dominic 'Dom'",
               "alternateName": "The Familiar Face",
-              "image": "https://www.thebloodlinewatchers.com/dom.png",
+              "image": "https://www.thebloodlinewatchers.com/portraits/dom.webp",
               "description": "Krishtan took Dom under his wing after Katrina. These days Dom can walk into a room of strangers beside him and have somebody laughing before the introductions are through. He can tell the umbrella story at supper and still catch the small nod Jake gives him from the door."
             },
             {
               "@type": "Person",
               "name": "Brother James",
               "alternateName": "The Cathedral Watchman",
-              "image": "https://www.thebloodlinewatchers.com/brotherjames.png",
+              "image": "https://www.thebloodlinewatchers.com/portraits/brotherjames.webp",
               "description": "A snapped line left a pale scar across James’s right palm. In the cathedral, he runs that hand along the stone. Crosses hang at his neck and wrists. If James has something to say, a single word often does the work."
             },
             {
               "@type": "Person",
               "name": "Leonard 'Leo' Macgwyre",
               "alternateName": "The Keeper of the Watch",
-              "image": "https://www.thebloodlinewatchers.com/leo.png",
+              "image": "https://www.thebloodlinewatchers.com/portraits/leo.webp",
               "description": "Brother Leo grows peppers in his Atlanta window. At the desk beside them, his research ranges across thousands of years of history. When someone comes to him with a question, he marks his place and lets them finish. Brother James knows the value of that pause."
             },
             {
               "@type": "Person",
               "name": "Sister Marie du Chêne",
               "alternateName": "The Woman in Lyon",
-              "image": "https://www.thebloodlinewatchers.com/sistermarie.png",
+              "image": "https://www.thebloodlinewatchers.com/portraits/sistermarie.webp",
               "description": "Sam knows Sister Marie by the silver braid over her shoulder and the gold spirals on her indigo habit. Her hands have a carpenter’s calluses. When his breath catches, she lifts one hand and waits for him to find the count again."
             },
             {
@@ -350,14 +398,14 @@
               "@type": "Person",
               "name": "Emily Brosse",
               "alternateName": "The Church Kitchen",
-              "image": "https://www.thebloodlinewatchers.com/emily.png",
+              "image": "https://www.thebloodlinewatchers.com/portraits/emily.webp",
               "description": "On Thursdays Emily delivers meals from the fellowship kitchen. When she visits Margaret, she brings chicken and rice soup in a quart jar, with a proper spoon. Audrey offers her the good chair. Emily takes the hard one."
             },
             {
               "@type": "Person",
               "name": "Margaret Hollins",
               "alternateName": "The Thursday Reader",
-              "image": "https://www.thebloodlinewatchers.com/margaret.png",
+              "image": "https://www.thebloodlinewatchers.com/portraits/margaret.webp",
               "description": "On Thursdays Margaret reads to second graders. She’ll take on a teenager over a Scripture trivia answer, beat a friend at gin rummy, and send him home with half a pound cake. Audrey could tell you which of her jokes is coming and still laugh."
             },
             {
@@ -370,45 +418,61 @@
               "@type": "Person",
               "name": "James Brownlow",
               "alternateName": "The Voice of Sovereign Hope",
-              "image": "https://www.thebloodlinewatchers.com/brownlow.png",
+              "image": "https://www.thebloodlinewatchers.com/portraits/brownlow.webp",
               "description": "From a pulpit in Tulsa, James Brownlow can make a crowded sanctuary feel like a conversation meant for one person. His invitations travel well beyond the church doors. He has a way of making an answer feel personal, too."
             },
             {
               "@type": "Person",
               "name": "Erak Estruada",
               "alternateName": "The Signal Architect",
-              "image": "https://www.thebloodlinewatchers.com/Erik.png",
+              "image": "https://www.thebloodlinewatchers.com/portraits/Erik.webp",
               "description": "Erak keeps watch over the signal feeds at Paladin Trust. Most nights the traces barely move. His colleagues trust him to notice when one does. They take it for granted that he’ll tell them."
             },
             {
               "@type": "Person",
               "name": "Gayland Hyland",
               "alternateName": "The Man Behind the Glass",
-              "image": "https://www.thebloodlinewatchers.com/Hyland.png",
+              "image": "https://www.thebloodlinewatchers.com/portraits/Hyland.webp",
               "description": "Gayland Hyland does his work away from the pulpit. Behind glass, he studies the human body with a craftsman’s patience. He understands that work as service to God."
             },
             {
               "@type": "Person",
               "name": "Ezekiel Smith",
               "alternateName": "The Covenant Steward",
-              "image": "https://www.thebloodlinewatchers.com/ezekiel.png",
+              "image": "https://www.thebloodlinewatchers.com/portraits/ezekiel.webp",
               "description": "A ministry document in Tulsa can pass through many hands. Ezekiel Smith knows who wrote it, where the signature belongs, and which line a hurried reader is likely to skip. He is courteous while he waits."
             },
             {
               "@type": "Person",
               "name": "Dr. Niles Cavendish",
               "alternateName": "The Field Harmonics Lead",
-              "image": "https://www.thebloodlinewatchers.com/Cavendish.png",
+              "image": "https://www.thebloodlinewatchers.com/portraits/Cavendish.webp",
               "description": "At Paladin Trust, Cavendish follows signals most people never know they leave. When a reading vanishes from the screen, he wants to know what occupied that patch of quiet a moment earlier."
             },
             {
               "@type": "Person",
               "name": "Chris Brosse",
               "alternateName": "The Man from Stone & Sheaf",
-              "image": "https://www.thebloodlinewatchers.com/chris.png",
+              "image": "https://www.thebloodlinewatchers.com/portraits/chris.webp",
               "description": "Chris can spread a set of plans across a tailgate and tell a man how many weeks they’ll keep a crew working. His company renovates churches and older homes and builds new sanctuaries on a much larger scale. Luke knows what winter work is worth."
             }
-          ]
+          ],
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://www.thebloodlinewatchers.com/#webpage",
+          "url": "https://www.thebloodlinewatchers.com/",
+          "name": "The Bloodline Watchers™ | Supernatural Thrillers by Orion R. Veil",
+          "description": "Start with The Awakening, listen on Spotify, or step into The Covenant. Explore the reading order and character dossiers for Orion R. Veil’s supernatural series.",
+          "inLanguage": "en-US",
+          "isPartOf": {
+            "@id": "https://www.thebloodlinewatchers.com/#website"
+          },
+          "mainEntity": {
+            "@id": "https://www.thebloodlinewatchers.com/#series"
+          },
+          "primaryImageOfPage": "https://www.thebloodlinewatchers.com/media/awakening.webp"
         }
       ]
     }
@@ -1046,7 +1110,7 @@
             min-height: 495px;
             transition: transform 0.65s cubic-bezier(0.2, 0.8, 0.2, 1);
             transform-style: preserve-3d;
-            will-change: transform;
+
         }
 
         .dossier-card.is-flipped .card-inner {
@@ -1066,6 +1130,17 @@
             transform: translate3d(0, 0, 0);
         }
 
+        .dossier-card .card-front { position: relative; min-height: 495px; height: 100%; box-sizing: border-box; }
+        .dossier-card[data-view="scene"] .card-inner { transform: rotateY(360deg); }
+        .dossier-card[data-view="scene"] .card-front { visibility: hidden; }
+        .scene-face { background: #050506; border: 1px solid var(--soft-gold); }
+        .scene-face img { object-position: 12% center; }
+        .scene-face[hidden] { display: none; }
+        .dossier-card .tag-status:not(.locked) { text-align: right; color: #e1d5b2; white-space: normal; max-width: 48%; font-size: .73rem; }
+        .dossier-card .tag-name { min-width: 0; overflow-wrap: anywhere; }
+        .dossier-card .dossier-tag { background: linear-gradient(transparent, rgba(0,0,0,.94) 46%); padding-top: 42px; }
+        .dossier-card[data-view="profile"][data-from="scene"] .card-inner { transition: none; }
+        @media (prefers-reduced-motion: reduce) { .dossier-card .card-inner { transition: none; } }
         .card-front {
             background: rgba(10, 10, 14, 0.95);
             border: 1px solid rgba(212, 175, 55, 0.25);
@@ -1449,6 +1524,9 @@
             }
         }
     </style>
+    <link rel="stylesheet" href="reader.css">
+    <link rel="stylesheet" href="veil.css">
+    <link rel="icon" href="sigil.svg" type="image/svg+xml">
 </head>
 <body>
     <!-- Google Tag Manager (noscript) -->
@@ -1456,15 +1534,17 @@
     height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <!-- End Google Tag Manager (noscript) -->
 
-    <canvas id="star-canvas"></canvas>
+    <a class="jump" href="#awakening">Skip to the books</a>
+    <canvas aria-hidden="true" id="star-canvas"></canvas>
 
     <header class="header">
         <nav class="container">
             <div class="nav">
-                <a href="#" class="logo">
+                <a href="#home" class="logo">
                     <span class="logo-text">THE WATCHERS NODE</span>
                 </a>
-                <ul class="nav-links">
+                <button id="menu-switch" hidden aria-controls="links" aria-expanded="false">Menu ☰</button>
+                <ul class="nav-links" id="links">
                     <li><a href="#home">Home</a></li>
                     <li><a href="#accolades">Accolades</a></li>
                     <li><a href="#awakening">Book I</a></li>
@@ -1478,7 +1558,18 @@
         </nav>
     </header>
 
+    <main>
     <section id="home" class="hero">
+        <svg class="orbital" viewBox="-350 -350 700 700" aria-hidden="true" focusable="false">
+            <defs><path id="orbit" d="M0,-302a302,302 0 1,1 0,604a302,302 0 1,1 0,-604"/></defs>
+            <g fill="none" stroke="currentColor">
+                <circle r="338" stroke-dasharray="1 7" stroke-width="6"/>
+                <circle r="329"/><circle r="293"/><circle r="288" stroke-dasharray="46 14"/>
+                <path d="M0 -288L249 144H-249Z M0 288L-249 -144H249Z" opacity=".5"/>
+                <circle r="144" opacity=".5"/>
+            </g>
+            <text fill="currentColor"><textPath href="#orbit" textLength="1897" lengthAdjust="spacing">ᚱᛖᛗᛖᛗᛒᛖᚱ ᛫ ᚨᚹᚨᚲᛖᚾ ᛫ ᛒᛚᛟᛟᛞᛚᛁᚾᛖ ᛫ ᚱᛖᛗᛖᛗᛒᛖᚱ ᛫ ᚨᚹᚨᚲᛖᚾ ᛫ ᛒᛚᛟᛟᛞᛚᛁᚾᛖ ᛫</textPath></text>
+        </svg>
         <div class="container">
             <div class="hero-content">
                 <a href="https://www.tiktok.com/@orion144newearth" target="_blank" rel="noopener" class="social-proof-badge">
@@ -1488,21 +1579,45 @@
                 <h1 class="cosmic-title">THE BLOODLINE WATCHERS™</h1>
                 <h3 class="hero-author-byline">by Orion R. Veil</h3>
                 
-                <div class="rolling-glyphs">
-                    <span class="rune" aria-hidden="true">ᚦ</span><span class="rune" aria-hidden="true">ᚱ</span><span class="rune" aria-hidden="true">ᚢ</span><span class="rune" aria-hidden="true">ᚦ</span><span class="rune" aria-hidden="true">ᛋ</span>
-                </div>
-                
+                <button type="button" id="cipher" hidden>
+                    <span id="letters" aria-hidden="true"></span>
+                    <span id="cipher-hint">Reveal the word</span>
+                </button>
+                <span role="status" class="spoken" id="decoded"></span>
                 <p class="tagline">"Remember who you are."</p>
-                <p class="description">Hidden History. Ancient Bloodlines. Enter a world where hidden orders shape history, and the greatest truths are remembered—not discovered.</p>
+                <p class="description">Four streetlights on Dauphine. Three went dark as Sam Howardson passed. In a New Orleans bar, a stranger’s symbols are moving on a napkin.</p>
                 
                 <div class="btn-group">
-                    <a href="#awakening" class="cta-btn btn-primary-gold">Start The Awakening</a>
-                    <a href="#accolades" class="cta-btn btn-gold">Explore The Series</a>
+                    <button type="button" class="cta-btn btn-primary-gold sample-trigger" hidden>Read a free excerpt</button>
+                    <a href="#awakening" class="cta-btn btn-gold">Get Book I</a>
+                    <a href="#lore" class="cta-btn btn-gold">Meet the Watchers</a>
                 </div>
             </div>
         </div>
     </section>
 
+    <dialog id="excerpt" aria-labelledby="excerpt-title">
+        <form method="dialog"><span>The Awakening · Book I</span><button aria-label="Close excerpt">Close ×</button></form>
+        <article>
+            <h2 id="excerpt-title">The Frequency</h2>
+            <small>Chapter One · An excerpt by Orion R. Veil</small>
+            <p>From his usual stool, third from the end, he could see the chipped glass door of Good Friends. Four streetlights on Dauphine. Three had died as he passed beneath them on his way in. His Mavericks hoodie still dripped. When he shifted his feet, his boots squeaked against the worn wood. The citrus cleaner never quite covered the whiskey that had soaked into the oak. Above it all, a buzzing neon sign washed the liquor bottles in restless glow.</p>
+            <p>In the warmth of the bar his molars ached. He tasted metal. A wire drew tight behind his eyes, the way it always did when the city tilted.</p>
+            <p>The jukebox spun low and blue in the corner. Billie Holiday had been catching on the same note all week. Jules had cursed the thing, unplugged it, cursed it again. Tonight, when he’d come through the door, Billie had sung straight through the skip. The lights had steadied.</p>
+            <p>Jules stood across from him, towel over her shoulder. “You look like hell,” she said.</p>
+            <p>He tipped the glass. A single cube touched his lip. Maker’s Mark, then Wayne’s smell. Old Spice and cold warning. The man who raised him more than anyone. Sam came to Good Friends most nights. It was the one place in the Quarter that expected him.</p>
+            <p>“Strange night,” Jules said. “Power’s been acting up. Three customers swear their phones showed messages they never sent. Even the jukebox’s playing songs I never loaded.” She nodded toward Billie. “Old songs.”</p>
+            <p>Around them, Good Friends held its rhythm. Under the clink of ice and the murmur of voices he felt a current, like electricity through water.</p>
+            <p>“You feel it too,” she said.</p>
+            <p>Sam nodded. Heat flared beneath his shirt. For a moment the bar thinned: walls translucent, voices split by old frequencies. The room breathing in ways it should not. Then it passed.</p>
+            <p>“How long?” Jules asked.</p>
+            <p>“Couple weeks. Getting stronger. Small at first. Like being watched. Then sounds.”</p>
+            <p>Jules poured again. “You’re not the first. Regulars talking about shared dreams. Symbols showing up.”</p>
+            <p>His hand had gone back to the glass. He left it there. “What symbols?”</p>
+            <p>She pulled a napkin from beneath the bar. Geometric spirals covered it. The marks shifted when he wasn’t looking straight at them. The one in the center his blood knew before his eyes did.</p>
+            <a class="cta-btn btn-primary-gold" href="#awakening">Continue with Book I</a>
+        </article>
+    </dialog>
     <!-- OFFICIAL HONORS & CRITICAL ACCLAIM SECTION -->
     <section id="accolades" class="section">
         <div class="container" style="text-align: center;">
@@ -1511,31 +1626,31 @@
             <div class="awards-strip">
                 <!-- International Impact Book Awards Seal -->
                 <div class="award-badge-link" title="Distinguished Author - International Impact Book Awards">
-                    <img src="Distinguished-author-seal.jpg" alt="International Impact Book Awards - Distinguished Author Seal" class="award-badge-img" width="125" height="125" loading="lazy" decoding="async">
+                    <img src="media/distinguished.webp" alt="International Impact Book Awards - Distinguished Author Seal" class="award-badge-img" width="125" height="125" loading="lazy" decoding="async">
                     <span class="award-badge-label">Distinguished Author</span>
                 </div>
 
                 <!-- The BookFest Second Place Award -->
                 <a href="https://www.thebookfest.com/award-recipients/?c=award-entries-fall-2026&p=second&g=fantasy-fiction" target="_blank" rel="noopener" class="award-badge-link" title="The BookFest Awards Fall 2026 - Second Place in Fantasy">
-                    <img src="The-BookFest-Second-Place-Book-Award.png" alt="The BookFest Fall 2026 Second Place Award - Fantasy" class="award-badge-img" width="125" height="125" loading="lazy" decoding="async">
+                    <img src="media/bookfest.webp" alt="The BookFest Fall 2026 Second Place Award - Fantasy" class="award-badge-img" width="125" height="125" loading="lazy" decoding="async">
                     <span class="award-badge-label">BookFest 2nd Place</span>
                 </a>
 
                 <!-- Literary Titan Silver Book Award -->
                 <div class="award-badge-link" title="Literary Titan Silver Book Award - Book One: The Awakening">
-                    <img src="Literary%20Titan%20Silver%20Book%20Award.png" alt="Literary Titan Silver Book Award" class="award-badge-img" width="125" height="125" loading="lazy" decoding="async">
+                    <img src="media/literary-titan.webp" alt="Literary Titan Silver Book Award" class="award-badge-img" width="125" height="125" loading="lazy" decoding="async">
                     <span class="award-badge-label">Literary Titan Silver</span>
                 </div>
 
                 <!-- Reader Views 5-Star Seal -->
                 <a href="https://readerviews.com/reviews/the-bloodline-watchers-veil/" target="_blank" rel="noopener" class="award-badge-link" title="Reader Views 5-Star Editorial Review & Award Entry">
-                    <img src="5%20Star%202026%20HI%20RES.png" alt="Reader Views 5 Star Award Seal" class="award-badge-img" width="125" height="125" loading="lazy" decoding="async">
+                    <img src="media/reader-views.webp" alt="Reader Views 5 Star Award Seal" class="award-badge-img" width="125" height="125" loading="lazy" decoding="async">
                     <span class="award-badge-label">Reader Views 5-Star</span>
                 </a>
 
                 <!-- Book 1: Most Immersive Setting Booky -->
                 <a href="https://www.bookyawards.com/winners/the-bloodline-watchers-orion-r-veil-953" target="_blank" rel="noopener" class="booky-card">
-                    <img src="https://www.bookyawards.com/awards/the-bloodline-watchers-orion-r-veil-953/badge.png" alt="BookyAwards Winner - Most Immersive Setting" style="width:110px; height:auto; display:block; margin:0 auto 10px auto; filter:drop-shadow(0 0 10px rgba(212, 175, 55, 0.3));" loading="lazy" decoding="async">
+                    <img src="media/booky-1.webp" width="330" height="380" alt="BookyAwards Winner - Most Immersive Setting" style="width:110px; height:auto; display:block; margin:0 auto 10px auto; filter:drop-shadow(0 0 10px rgba(212, 175, 55, 0.3));" loading="lazy" decoding="async">
                     <strong style="display:block; color:#d4af37; font-family:'Cinzel', serif; font-size:1.02rem; text-transform:uppercase; letter-spacing:1px; margin-bottom:4px;">Most Immersive Setting</strong>
                     <em style="font-size:0.9rem; color:#cccccc;">"The Bloodline Watchers™" — Orion R. Veil</em>
                     <span style="display:block; font-size:0.75rem; color:#888888; margin-top:10px; letter-spacing:1px; font-family:'Cinzel', serif; text-transform:uppercase;">BOOKYAWARDS · VERIFIED WINNER ↗</span>
@@ -1543,7 +1658,7 @@
 
                 <!-- Book 2: Boldest Concept Booky -->
                 <a href="https://www.bookyawards.com/winners/the-bloodline-watchers-the-covenant-book-2-of-the-bloodline-1240" target="_blank" rel="noopener" class="booky-card">
-                    <img src="https://www.bookyawards.com/awards/the-bloodline-watchers-the-covenant-book-2-of-the-bloodline-1240/badge.png" alt="BookyAwards Winner - Boldest Concept" style="width:110px; height:auto; display:block; margin:0 auto 10px auto; filter:drop-shadow(0 0 10px rgba(212, 175, 55, 0.3));" loading="lazy" decoding="async">
+                    <img src="media/booky-2.webp" width="330" height="380" alt="BookyAwards Winner - Boldest Concept" style="width:110px; height:auto; display:block; margin:0 auto 10px auto; filter:drop-shadow(0 0 10px rgba(212, 175, 55, 0.3));" loading="lazy" decoding="async">
                     <strong style="display:block; color:#d4af37; font-family:'Cinzel', serif; font-size:1.02rem; text-transform:uppercase; letter-spacing:1px; margin-bottom:4px;">Boldest Concept</strong>
                     <em style="font-size:0.9rem; color:#cccccc;">"Book Two: The Covenant" — Orion R. Veil</em>
                     <span style="display:block; font-size:0.75rem; color:#888888; margin-top:10px; letter-spacing:1px; font-family:'Cinzel', serif; text-transform:uppercase;">BOOKYAWARDS · VERIFIED WINNER ↗</span>
@@ -1567,7 +1682,7 @@
             <div class="featured-work">
                 <div class="book-showcase">
                     <a href="https://books2read.com/thebloodlinewatchers/" target="_blank" rel="noopener" data-track="book_1_cover">
-                        <img src="Ebook.jpg" alt="The Bloodline Watchers™: The Awakening by Orion R. Veil" class="book-cover-shadow" width="320" height="480" fetchpriority="high" decoding="async">
+                        <img src="media/awakening.webp" srcset="media/awakening-400.webp 400w, media/awakening.webp 793w" sizes="(max-width: 360px) 90vw, 320px" alt="The Bloodline Watchers™: The Awakening by Orion R. Veil" class="book-cover-shadow" width="320" height="480" fetchpriority="high" decoding="async">
                     </a>
                 </div>
                 <div class="work-details">
@@ -1595,13 +1710,13 @@
             <div class="featured-work">
                 <div class="book-showcase">
                     <a href="https://books2read.com/TheBloodlineWatchers-TheCovenant" target="_blank" rel="noopener" data-track="book_2_cover">
-                        <img src="RV-01-The%20Bloodline%20Watchers-02.jpg" alt="The Bloodline Watchers™: The Covenant by Orion R. Veil" class="book-cover-shadow" width="320" height="480" loading="lazy" decoding="async">
+                        <img src="media/covenant.webp" srcset="media/covenant-400.webp 400w, media/covenant.webp 960w" sizes="(max-width: 360px) 90vw, 320px" alt="The Bloodline Watchers™: The Covenant by Orion R. Veil" class="book-cover-shadow" width="320" height="480" loading="lazy" decoding="async">
                     </a>
                 </div>
                 <div class="work-details">
                     <h3>The Bloodline Watchers™</h3>
                     <span class="subtitle">Book Two: The Covenant</span>
-                    <div class="book-meta-tag">Five-Star Review — Literary Titan • 292 Pages • ASIN B0H9NGPDHT</div>
+                    <div class="book-meta-tag">Five-Star Review • Literary Titan</div>
                     <p><strong>Winner: Boldest Concept (Booky Awards)</strong></p>
                     
                     <blockquote style="border-left: 3px solid var(--soft-gold); padding-left: 18px; margin: 1.5rem 0; font-size: 1.15rem; font-style: italic; color: var(--pale-gold); background: rgba(212, 175, 55, 0.05); padding-top: 10px; padding-bottom: 10px; padding-right: 15px;">
@@ -1619,9 +1734,11 @@
                     <p class="reading-order-note">New to the series? Begin with <a href="#awakening">Book One: The Awakening</a> for the complete experience.</p>
                     <p class="release-date" style="color: var(--soft-gold);">AVAILABLE NOW</p>
                     <div class="btn-group" style="justify-content: flex-start; margin-top: 1.5rem;">
-                        <a href="https://a.co/d/000C4vQN" target="_blank" rel="noopener" class="cta-btn btn-primary-gold" data-track="book_2_amazon">Buy on Amazon</a>
+                        <a href="https://shop.ingramspark.com/b/084?params=2UPPqhqHD0CTaO0fpmeDTG3C9MrSxrAR9HCvtnjJBX5" target="_blank" rel="noopener" class="cta-btn btn-primary-gold" data-track="book_2_direct">Buy direct · $18.99 US</a>
+                        <a href="https://a.co/d/000C4vQN" target="_blank" rel="noopener" class="cta-btn btn-gold" data-track="book_2_amazon">Buy on Amazon</a>
                         <a href="https://books2read.com/TheBloodlineWatchers-TheCovenant" target="_blank" rel="noopener" class="cta-btn btn-gold" data-track="book_2_other_retailers">Other Retailers</a>
                     </div>
+                    <p class="order-note">Order the paperback directly through IngramSpark. US shipping and tax are extra.</p>
                 </div>
             </div>
         </div>
@@ -1632,7 +1749,7 @@
         <div class="container">
             <div class="convergence-box">
                 <div class="convergence-cover-wrap">
-                    <img src="Book3.jpg" alt="The Bloodline Watchers™: Book Three: The Convergence cover reveal by Orion R. Veil" class="book-cover-shadow" width="320" height="480" loading="lazy" decoding="async">
+                    <img src="media/convergence.webp" alt="The Bloodline Watchers™: Book Three: The Convergence cover reveal by Orion R. Veil" class="book-cover-shadow" width="320" height="480" loading="lazy" decoding="async">
                 </div>
                 <div class="transmission-tag">INCOMING TRANSMISSION // 2027</div>
                 <h3 class="convergence-title">The Bloodline Watchers™</h3>
@@ -1656,9 +1773,12 @@
             </div>
             <h2>Character Lore &amp; Dossiers</h2>
             <p style="font-size: 1.1rem; color: var(--ghost-gray); max-width: 650px; margin: 0 auto 2rem; line-height: 1.7;">
-                Choose a dossier to meet the people of The Bloodline Watchers™. Turn the card to see a portrait or check its archive status.
+                Choose a dossier to meet the people of The Bloodline Watchers™. Turn a card to see its portrait or archive status. Turn Sam’s portrait again to enter the Hex.
             </p>
 
+            <label class="lookup" hidden>Find a character
+                <input type="search" id="find-name" placeholder="Search by name" autocomplete="off">
+            </label>
             <!-- Keyboard-Accessible Group Selector -->
             <div class="lore-filter-bar" role="group" aria-label="Filter character dossiers by group">
                 <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All</button>
@@ -1671,7 +1791,7 @@
             <div class="dossier-grid">
 
                 <!-- BW-01: SAM HOWARDSON (DECRYPTED) -->
-                <div class="dossier-card" tabindex="0" role="button" aria-pressed="false" aria-label="ARCHIVE BW-01: Sam Howardson — The Unexpected Center" data-groups="family">
+                <div class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-01: Sam Howardson — The Unexpected Center" data-groups="family">
                     <div class="card-inner">
                         <div class="card-face card-front">
                             <div class="dossier-id">ARCHIVE // BW-01</div>
@@ -1682,12 +1802,12 @@
                             </p>
                             <p class="char-hook">Pull up a chair at Kay’s.</p>
                             <div class="card-action">
-                                <span class="desktop-action">Hover or press Enter to reveal portrait ↻</span>
+                                <span class="desktop-action">Click or press Enter to reveal portrait ↻</span>
                                 <span class="mobile-action">Tap to reveal portrait ↻</span>
                             </div>
                         </div>
                         <div class="card-face card-back">
-                            <img src="sam%20web%20card.png" alt="Portrait of Sam Howardson." class="dossier-img" loading="lazy" decoding="async">
+                            <img src="portraits/sam%20web%20card.webp" alt="Portrait of Sam Howardson." class="dossier-img" loading="lazy" decoding="async">
                             <div class="dossier-tag">
                                 <span class="tag-name">Sam Howardson</span>
                                 <span class="tag-status">RENDER: DECRYPTED</span>
@@ -1697,7 +1817,7 @@
                 </div>
 
                 <!-- BW-34: JANET HOWARDSON-LOWEN (DECRYPTED) -->
-                <div class="dossier-card" tabindex="0" role="button" aria-pressed="false" aria-label="ARCHIVE BW-34: Janet Howardson-Lowen — Sam’s Mother" data-groups="family">
+                <div class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-34: Janet Howardson-Lowen — Sam’s Mother" data-groups="family">
                     <div class="card-inner">
                         <div class="card-face card-front">
                             <div class="dossier-id">ARCHIVE // BW-34</div>
@@ -1708,12 +1828,12 @@
                             </p>
                             <p class="char-hook">Look at the boy in the glasses.</p>
                             <div class="card-action">
-                                <span class="desktop-action">Hover or press Enter to reveal portrait ↻</span>
+                                <span class="desktop-action">Click or press Enter to reveal portrait ↻</span>
                                 <span class="mobile-action">Tap to reveal portrait ↻</span>
                             </div>
                         </div>
                         <div class="card-face card-back">
-                            <img src="Janet.png" alt="Janet smiles beside two framed childhood photographs of Sam, one in a plaid school shirt and one beside a red chair." class="dossier-img is-full-frame" loading="lazy" decoding="async">
+                            <img src="portraits/Janet.webp" alt="Janet smiles beside two framed childhood photographs of Sam, one in a plaid school shirt and one beside a red chair." class="dossier-img is-full-frame" loading="lazy" decoding="async">
                             <div class="dossier-tag">
                                 <span class="tag-name">Janet Howardson-Lowen</span>
                                 <span class="tag-status">RENDER: DECRYPTED</span>
@@ -1723,7 +1843,7 @@
                 </div>
 
                 <!-- BW-09: CHARLES HOWARDSON -->
-                <div class="dossier-card" tabindex="0" role="button" aria-pressed="false" aria-label="ARCHIVE BW-09: Charles Howardson — The Builder" data-groups="family">
+                <div class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-09: Charles Howardson — The Builder" data-groups="family">
                     <div class="card-inner">
                         <div class="card-face card-front">
                             <div class="dossier-id">ARCHIVE // BW-09</div>
@@ -1734,7 +1854,7 @@
                             </p>
                             <p class="char-hook">Look at the work he left behind.</p>
                             <div class="card-action">
-                                <span class="desktop-action">Hover or press Enter to check visual feed ↻</span>
+                                <span class="desktop-action">Click or press Enter to check visual feed ↻</span>
                                 <span class="mobile-action">Tap to check visual feed ↻</span>
                             </div>
                         </div>
@@ -1754,7 +1874,7 @@
                 </div>
 
                 <!-- BW-10: PAULINE HOWARDSON -->
-                <div class="dossier-card" tabindex="0" role="button" aria-pressed="false" aria-label="ARCHIVE BW-10: Pauline Howardson — The Keeper of Pages" data-groups="family">
+                <div class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-10: Pauline Howardson — The Keeper of Pages" data-groups="family">
                     <div class="card-inner">
                         <div class="card-face card-front">
                             <div class="dossier-id">ARCHIVE // BW-10</div>
@@ -1765,7 +1885,7 @@
                             </p>
                             <p class="char-hook">Turn the photograph over.</p>
                             <div class="card-action">
-                                <span class="desktop-action">Hover or press Enter to check visual feed ↻</span>
+                                <span class="desktop-action">Click or press Enter to check visual feed ↻</span>
                                 <span class="mobile-action">Tap to check visual feed ↻</span>
                             </div>
                         </div>
@@ -1785,7 +1905,7 @@
                 </div>
 
                 <!-- BW-15: LOYD HOWARDSON (DECRYPTED) -->
-                <div class="dossier-card" tabindex="0" role="button" aria-pressed="false" aria-label="ARCHIVE BW-15: Loyd Howardson — Kay’s Brother" data-groups="family">
+                <div class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-15: Loyd Howardson — Kay’s Brother" data-groups="family">
                     <div class="card-inner">
                         <div class="card-face card-front">
                             <div class="dossier-id">ARCHIVE // BW-15</div>
@@ -1796,12 +1916,12 @@
                             </p>
                             <p class="char-hook">Look for the numbers on the bottle.</p>
                             <div class="card-action">
-                                <span class="desktop-action">Hover or press Enter to reveal portrait ↻</span>
+                                <span class="desktop-action">Click or press Enter to reveal portrait ↻</span>
                                 <span class="mobile-action">Tap to reveal portrait ↻</span>
                             </div>
                         </div>
                         <div class="card-face card-back">
-                            <img src="loyd.png" alt="Loyd in a blue shirt beside his glass Dr Pepper bottle at the kitchen table." class="dossier-img" loading="lazy" decoding="async">
+                            <img src="portraits/loyd.webp" alt="Loyd in a blue shirt beside his glass Dr Pepper bottle at the kitchen table." class="dossier-img" loading="lazy" decoding="async">
                             <div class="dossier-tag">
                                 <span class="tag-name">Loyd Howardson</span>
                                 <span class="tag-status">RENDER: DECRYPTED</span>
@@ -1811,7 +1931,7 @@
                 </div>
 
                 <!-- BW-02: KRISHTAN DAUVEE (DECRYPTED) -->
-                <div class="dossier-card" tabindex="0" role="button" aria-pressed="false" aria-label="ARCHIVE BW-02: Krishtan Dauvee — The Keeper of Old Ways" data-groups="family guardians-allies">
+                <div class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-02: Krishtan Dauvee — The Keeper of Old Ways" data-groups="family guardians-allies">
                     <div class="card-inner">
                         <div class="card-face card-front">
                             <div class="dossier-id">ARCHIVE // BW-02</div>
@@ -1822,12 +1942,12 @@
                             </p>
                             <p class="char-hook">Watch his hands when the room goes quiet.</p>
                             <div class="card-action">
-                                <span class="desktop-action">Hover or press Enter to reveal portrait ↻</span>
+                                <span class="desktop-action">Click or press Enter to reveal portrait ↻</span>
                                 <span class="mobile-action">Tap to reveal portrait ↻</span>
                             </div>
                         </div>
                         <div class="card-face card-back">
-                            <img src="Krishtan%20web%20card.png" alt="Krishtan Dauvee Portrait" class="dossier-img" loading="lazy" decoding="async">
+                            <img src="portraits/Krishtan%20web%20card.webp" alt="Krishtan Dauvee Portrait" class="dossier-img" loading="lazy" decoding="async">
                             <div class="dossier-tag">
                                 <span class="tag-name">Krishtan Dauvee</span>
                                 <span class="tag-status">RENDER: DECRYPTED</span>
@@ -1837,7 +1957,7 @@
                 </div>
 
                 <!-- BW-35: MAMAN CELESTINE DAUVEE (DECRYPTED) -->
-                <div class="dossier-card" tabindex="0" role="button" aria-pressed="false" aria-label="ARCHIVE BW-35: Maman Celestine Dauvee — The Water Whisperer" data-groups="family">
+                <div class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-35: Maman Celestine Dauvee — The Water Whisperer" data-groups="family">
                     <div class="card-inner">
                         <div class="card-face card-front">
                             <div class="dossier-id">ARCHIVE // BW-35</div>
@@ -1848,12 +1968,12 @@
                             </p>
                             <p class="char-hook">“Never turn down food from family.”</p>
                             <div class="card-action">
-                                <span class="desktop-action">Hover or press Enter to reveal portrait ↻</span>
+                                <span class="desktop-action">Click or press Enter to reveal portrait ↻</span>
                                 <span class="mobile-action">Tap to reveal portrait ↻</span>
                             </div>
                         </div>
                         <div class="card-face card-back">
-                            <img src="celestine.png" alt="Celestine lays bone ash around the cabin. Worn bone-white prayer beads hang close together, with a cracked pale-green bead above a short beaded drop." class="dossier-img" loading="lazy" decoding="async">
+                            <img src="portraits/celestine.webp" alt="Celestine lays bone ash around the cabin. Worn bone-white prayer beads hang close together, with a cracked pale-green bead above a short beaded drop." class="dossier-img" loading="lazy" decoding="async">
                             <div class="dossier-tag">
                                 <span class="tag-name">Maman Celestine Dauvee</span>
                                 <span class="tag-status">RENDER: DECRYPTED</span>
@@ -1863,7 +1983,7 @@
                 </div>
 
                 <!-- BW-07: MARISOL DAUVEE (DECRYPTED) -->
-                <div class="dossier-card" tabindex="0" role="button" aria-pressed="false" aria-label="ARCHIVE BW-07: Marisol Dauvee — The Dauvee Seeker" data-groups="family">
+                <div class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-07: Marisol Dauvee — The Dauvee Seeker" data-groups="family">
                     <div class="card-inner">
                         <div class="card-face card-front">
                             <div class="dossier-id">ARCHIVE // BW-07</div>
@@ -1874,12 +1994,12 @@
                             </p>
                             <p class="char-hook">Start with her mother’s name.</p>
                             <div class="card-action">
-                                <span class="desktop-action">Hover or press Enter to reveal portrait ↻</span>
+                                <span class="desktop-action">Click or press Enter to reveal portrait ↻</span>
                                 <span class="mobile-action">Tap to reveal portrait ↻</span>
                             </div>
                         </div>
                         <div class="card-face card-back">
-                            <img src="marisol.png" alt="Marisol Dauvee Portrait" class="dossier-img" loading="lazy" decoding="async">
+                            <img src="portraits/marisol.webp" alt="Marisol Dauvee Portrait" class="dossier-img" loading="lazy" decoding="async">
                             <div class="dossier-tag">
                                 <span class="tag-name">Marisol Dauvee</span>
                                 <span class="tag-status">RENDER: DECRYPTED</span>
@@ -1889,7 +2009,7 @@
                 </div>
 
                 <!-- BW-18: LEONTINE DAUVEE (DECRYPTED) -->
-                <div class="dossier-card" tabindex="0" role="button" aria-pressed="false" aria-label="ARCHIVE BW-18: Leontine Dauvee — Marisol’s Mother" data-groups="family">
+                <div class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-18: Leontine Dauvee — Marisol’s Mother" data-groups="family">
                     <div class="card-inner">
                         <div class="card-face card-front">
                             <div class="dossier-id">ARCHIVE // BW-18</div>
@@ -1900,12 +2020,12 @@
                             </p>
                             <p class="char-hook">Look for her among the Dauvees.</p>
                             <div class="card-action">
-                                <span class="desktop-action">Hover or press Enter to reveal portrait ↻</span>
+                                <span class="desktop-action">Click or press Enter to reveal portrait ↻</span>
                                 <span class="mobile-action">Tap to reveal portrait ↻</span>
                             </div>
                         </div>
                         <div class="card-face card-back">
-                            <img src="Leontine.png" alt="Portrait of Leontine Dauvee." class="dossier-img" loading="lazy" decoding="async">
+                            <img src="portraits/Leontine.webp" alt="Portrait of Leontine Dauvee." class="dossier-img" loading="lazy" decoding="async">
                             <div class="dossier-tag">
                                 <span class="tag-name">Leontine Dauvee</span>
                                 <span class="tag-status">RENDER: DECRYPTED</span>
@@ -1915,7 +2035,7 @@
                 </div>
 
                 <!-- BW-17: IVORY DAUVEE -->
-                <div class="dossier-card" tabindex="0" role="button" aria-pressed="false" aria-label="ARCHIVE BW-17: Ivory Dauvee — The Family on the Wall" data-groups="family">
+                <div class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-17: Ivory Dauvee — The Family on the Wall" data-groups="family">
                     <div class="card-inner">
                         <div class="card-face card-front">
                             <div class="dossier-id">ARCHIVE // BW-17</div>
@@ -1926,7 +2046,7 @@
                             </p>
                             <p class="char-hook">There’s a family resemblance.</p>
                             <div class="card-action">
-                                <span class="desktop-action">Hover or press Enter to check visual feed ↻</span>
+                                <span class="desktop-action">Click or press Enter to check visual feed ↻</span>
                                 <span class="mobile-action">Tap to check visual feed ↻</span>
                             </div>
                         </div>
@@ -1946,7 +2066,7 @@
                 </div>
 
                 <!-- BW-32: AMA DAUVEE (DECRYPTED) -->
-                <div class="dossier-card" tabindex="0" role="button" aria-pressed="false" aria-label="ARCHIVE BW-32: Ama Dauvee — The First Flame Keeper" data-groups="family">
+                <div class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-32: Ama Dauvee — The First Flame Keeper" data-groups="family">
                     <div class="card-inner">
                         <div class="card-face card-front">
                             <div class="dossier-id">ARCHIVE // BW-32</div>
@@ -1957,12 +2077,12 @@
                             </p>
                             <p class="char-hook">Ask Marisol who lit the candle.</p>
                             <div class="card-action">
-                                <span class="desktop-action">Hover or press Enter to reveal portrait ↻</span>
+                                <span class="desktop-action">Click or press Enter to reveal portrait ↻</span>
                                 <span class="mobile-action">Tap to reveal portrait ↻</span>
                             </div>
                         </div>
                         <div class="card-face card-back">
-                            <img src="ama.png" alt="A worn sepia print of Ama Dauvee in a wrapped headcloth and crossed shawl." class="dossier-img is-full-frame" loading="lazy" decoding="async">
+                            <img src="portraits/ama.webp" alt="A worn sepia print of Ama Dauvee in a wrapped headcloth and crossed shawl." class="dossier-img is-full-frame" loading="lazy" decoding="async">
                             <div class="dossier-tag">
                                 <span class="tag-name">Ama Dauvee</span>
                                 <span class="tag-status">RENDER: DECRYPTED</span>
@@ -1972,7 +2092,7 @@
                 </div>
 
                 <!-- BW-08: KAY GRIMHOLD (DECRYPTED) -->
-                <div class="dossier-card" tabindex="0" role="button" aria-pressed="false" aria-label="ARCHIVE BW-08: Kay Grimhold — The Quiet Witness" data-groups="family">
+                <div class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-08: Kay Grimhold — The Quiet Witness" data-groups="family">
                     <div class="card-inner">
                         <div class="card-face card-front">
                             <div class="dossier-id">ARCHIVE // BW-08</div>
@@ -1983,12 +2103,12 @@
                             </p>
                             <p class="char-hook">Kay will make room.</p>
                             <div class="card-action">
-                                <span class="desktop-action">Hover or press Enter to reveal portrait ↻</span>
+                                <span class="desktop-action">Click or press Enter to reveal portrait ↻</span>
                                 <span class="mobile-action">Tap to reveal portrait ↻</span>
                             </div>
                         </div>
                         <div class="card-face card-back">
-                            <img src="Kay%20webcard.png" alt="Portrait of Kay Grimhold." class="dossier-img" loading="lazy" decoding="async">
+                            <img src="portraits/Kay%20webcard.webp" alt="Portrait of Kay Grimhold." class="dossier-img" loading="lazy" decoding="async">
                             <div class="dossier-tag">
                                 <span class="tag-name">Kay Grimhold</span>
                                 <span class="tag-status">RENDER: DECRYPTED</span>
@@ -1998,7 +2118,7 @@
                 </div>
 
                 <!-- BW-16: STELLAN GRIMHOLD -->
-                <div class="dossier-card" tabindex="0" role="button" aria-pressed="false" aria-label="ARCHIVE BW-16: Stellan Grimhold — The Carpenter" data-groups="family">
+                <div class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-16: Stellan Grimhold — The Carpenter" data-groups="family">
                     <div class="card-inner">
                         <div class="card-face card-front">
                             <div class="dossier-id">ARCHIVE // BW-16</div>
@@ -2009,7 +2129,7 @@
                             </p>
                             <p class="char-hook">His children know where to look.</p>
                             <div class="card-action">
-                                <span class="desktop-action">Hover or press Enter to check visual feed ↻</span>
+                                <span class="desktop-action">Click or press Enter to check visual feed ↻</span>
                                 <span class="mobile-action">Tap to check visual feed ↻</span>
                             </div>
                         </div>
@@ -2029,7 +2149,7 @@
                 </div>
 
                 <!-- BW-03: CELINE GRIMHOLD (DECRYPTED) -->
-                <div class="dossier-card" tabindex="0" role="button" aria-pressed="false" aria-label="ARCHIVE BW-03: Celine Grimhold — The Questioning Spirit" data-groups="family">
+                <div class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-03: Celine Grimhold — The Questioning Spirit" data-groups="family">
                     <div class="card-inner">
                         <div class="card-face card-front">
                             <div class="dossier-id">ARCHIVE // BW-03</div>
@@ -2040,12 +2160,12 @@
                             </p>
                             <p class="char-hook">She has one more question.</p>
                             <div class="card-action">
-                                <span class="desktop-action">Hover or press Enter to reveal portrait ↻</span>
+                                <span class="desktop-action">Click or press Enter to reveal portrait ↻</span>
                                 <span class="mobile-action">Tap to reveal portrait ↻</span>
                             </div>
                         </div>
                         <div class="card-face card-back">
-                            <img src="celine.png" alt="Celine Grimhold Portrait" class="dossier-img" loading="lazy" decoding="async">
+                            <img src="portraits/celine.webp" alt="Celine Grimhold Portrait" class="dossier-img" loading="lazy" decoding="async">
                             <div class="dossier-tag">
                                 <span class="tag-name">Celine Grimhold</span>
                                 <span class="tag-status">RENDER: DECRYPTED</span>
@@ -2055,7 +2175,7 @@
                 </div>
 
                 <!-- BW-04: LUKE GRIMHOLD (DECRYPTED) -->
-                <div class="dossier-card" tabindex="0" role="button" aria-pressed="false" aria-label="ARCHIVE BW-04: Luke Grimhold — The Steadfast Protector" data-groups="family">
+                <div class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-04: Luke Grimhold — The Steadfast Protector" data-groups="family">
                     <div class="card-inner">
                         <div class="card-face card-front">
                             <div class="dossier-id">ARCHIVE // BW-04</div>
@@ -2066,12 +2186,12 @@
                             </p>
                             <p class="char-hook">Ask Luke what’s carrying the weight.</p>
                             <div class="card-action">
-                                <span class="desktop-action">Hover or press Enter to reveal portrait ↻</span>
+                                <span class="desktop-action">Click or press Enter to reveal portrait ↻</span>
                                 <span class="mobile-action">Tap to reveal portrait ↻</span>
                             </div>
                         </div>
                         <div class="card-face card-back">
-                            <img src="luke%20card.png" alt="Luke Grimhold Portrait" class="dossier-img" loading="lazy" decoding="async">
+                            <img src="portraits/luke%20card.webp" alt="Luke Grimhold Portrait" class="dossier-img" loading="lazy" decoding="async">
                             <div class="dossier-tag">
                                 <span class="tag-name">Luke Grimhold</span>
                                 <span class="tag-status">RENDER: DECRYPTED</span>
@@ -2081,7 +2201,7 @@
                 </div>
 
                 <!-- BW-05: AUDREY THORNE -->
-                <div class="dossier-card" tabindex="0" role="button" aria-pressed="false" aria-label="ARCHIVE BW-05: Audrey Thorne — The Guardian of Faith" data-groups="family">
+                <div class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-05: Audrey Thorne — The Guardian of Faith" data-groups="family">
                     <div class="card-inner">
                         <div class="card-face card-front">
                             <div class="dossier-id">ARCHIVE // BW-05</div>
@@ -2092,7 +2212,7 @@
                             </p>
                             <p class="char-hook">There’s a place beside Audrey.</p>
                             <div class="card-action">
-                                <span class="desktop-action">Hover or press Enter to check visual feed ↻</span>
+                                <span class="desktop-action">Click or press Enter to check visual feed ↻</span>
                                 <span class="mobile-action">Tap to check visual feed ↻</span>
                             </div>
                         </div>
@@ -2112,7 +2232,7 @@
                 </div>
 
                 <!-- BW-06: HAROLD “HAL” THORNE -->
-                <div class="dossier-card" tabindex="0" role="button" aria-pressed="false" aria-label="ARCHIVE BW-06: Harold “Hal” Thorne — The Grounded Observer" data-groups="family">
+                <div class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-06: Harold “Hal” Thorne — The Grounded Observer" data-groups="family">
                     <div class="card-inner">
                         <div class="card-face card-front">
                             <div class="dossier-id">ARCHIVE // BW-06</div>
@@ -2123,7 +2243,7 @@
                             </p>
                             <p class="char-hook">Take a look from Hal’s end of the room.</p>
                             <div class="card-action">
-                                <span class="desktop-action">Hover or press Enter to check visual feed ↻</span>
+                                <span class="desktop-action">Click or press Enter to check visual feed ↻</span>
                                 <span class="mobile-action">Tap to check visual feed ↻</span>
                             </div>
                         </div>
@@ -2143,7 +2263,7 @@
                 </div>
 
                 <!-- BW-19: JAKE (DECRYPTED) -->
-                <div class="dossier-card" tabindex="0" role="button" aria-pressed="false" aria-label="ARCHIVE BW-19: Jake — The Quiet Watchman" data-groups="guardians-allies">
+                <div class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-19: Jake — The Quiet Watchman" data-groups="guardians-allies">
                     <div class="card-inner">
                         <div class="card-face card-front">
                             <div class="dossier-id">ARCHIVE // BW-19</div>
@@ -2154,12 +2274,12 @@
                             </p>
                             <p class="char-hook">Watch who relaxes when Jake arrives.</p>
                             <div class="card-action">
-                                <span class="desktop-action">Hover or press Enter to reveal portrait ↻</span>
+                                <span class="desktop-action">Click or press Enter to reveal portrait ↻</span>
                                 <span class="mobile-action">Tap to reveal portrait ↻</span>
                             </div>
                         </div>
                         <div class="card-face card-back">
-                            <img src="jake.png" alt="Jake stands outside a Quarter shop in a tailored charcoal suit, an unlit cigarette at the corner of his mouth." class="dossier-img" loading="lazy" decoding="async">
+                            <img src="portraits/jake.webp" alt="Jake stands outside a Quarter shop in a tailored charcoal suit, an unlit cigarette at the corner of his mouth." class="dossier-img" loading="lazy" decoding="async">
                             <div class="dossier-tag">
                                 <span class="tag-name">Jake</span>
                                 <span class="tag-status">RENDER: DECRYPTED</span>
@@ -2169,7 +2289,7 @@
                 </div>
 
                 <!-- BW-20: DOMINIC “DOM” (DECRYPTED) -->
-                <div class="dossier-card" tabindex="0" role="button" aria-pressed="false" aria-label="ARCHIVE BW-20: Dominic “Dom” — The Familiar Face" data-groups="guardians-allies">
+                <div class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-20: Dominic “Dom” — The Familiar Face" data-groups="guardians-allies">
                     <div class="card-inner">
                         <div class="card-face card-front">
                             <div class="dossier-id">ARCHIVE // BW-20</div>
@@ -2180,12 +2300,12 @@
                             </p>
                             <p class="char-hook">It’s worth hearing the way Dom tells it.</p>
                             <div class="card-action">
-                                <span class="desktop-action">Hover or press Enter to reveal portrait ↻</span>
+                                <span class="desktop-action">Click or press Enter to reveal portrait ↻</span>
                                 <span class="mobile-action">Tap to reveal portrait ↻</span>
                             </div>
                         </div>
                         <div class="card-face card-back">
-                            <img src="dom.png" alt="Dom grins in a patterned navy suit at a French Quarter doorway. A sliver of leather shows inside his jacket." class="dossier-img" loading="lazy" decoding="async">
+                            <img src="portraits/dom.webp" alt="Dom grins in a patterned navy suit at a French Quarter doorway. A sliver of leather shows inside his jacket." class="dossier-img" loading="lazy" decoding="async">
                             <div class="dossier-tag">
                                 <span class="tag-name">Dominic “Dom”</span>
                                 <span class="tag-status">RENDER: DECRYPTED</span>
@@ -2195,7 +2315,7 @@
                 </div>
 
                 <!-- BW-21: BROTHER JAMES (DECRYPTED) -->
-                <div class="dossier-card" tabindex="0" role="button" aria-pressed="false" aria-label="ARCHIVE BW-21: Brother James — The Cathedral Watchman" data-groups="guardians-allies">
+                <div class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-21: Brother James — The Cathedral Watchman" data-groups="guardians-allies">
                     <div class="card-inner">
                         <div class="card-face card-front">
                             <div class="dossier-id">ARCHIVE // BW-21</div>
@@ -2206,12 +2326,12 @@
                             </p>
                             <p class="char-hook">He knows that wall by touch.</p>
                             <div class="card-action">
-                                <span class="desktop-action">Hover or press Enter to reveal portrait ↻</span>
+                                <span class="desktop-action">Click or press Enter to reveal portrait ↻</span>
                                 <span class="mobile-action">Tap to reveal portrait ↻</span>
                             </div>
                         </div>
                         <div class="card-face card-back">
-                            <img src="brotherjames.png" alt="Brother James stands in a chapel holding a worn ledger, crosses at his neck and wrists." class="dossier-img" loading="lazy" decoding="async">
+                            <img src="portraits/brotherjames.webp" alt="Brother James stands in a chapel holding a worn ledger, crosses at his neck and wrists." class="dossier-img" loading="lazy" decoding="async">
                             <div class="dossier-tag">
                                 <span class="tag-name">Brother James</span>
                                 <span class="tag-status">RENDER: DECRYPTED</span>
@@ -2221,7 +2341,7 @@
                 </div>
 
                 <!-- BW-22: LEONARD “LEO” MACGWYRE (DECRYPTED) -->
-                <div class="dossier-card" tabindex="0" role="button" aria-pressed="false" aria-label="ARCHIVE BW-22: Leonard “Leo” Macgwyre — The Keeper of the Watch" data-groups="guardians-allies">
+                <div class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-22: Leonard “Leo” Macgwyre — The Keeper of the Watch" data-groups="guardians-allies">
                     <div class="card-inner">
                         <div class="card-face card-front">
                             <div class="dossier-id">ARCHIVE // BW-22</div>
@@ -2232,12 +2352,12 @@
                             </p>
                             <p class="char-hook">Pull up a chair in Atlanta.</p>
                             <div class="card-action">
-                                <span class="desktop-action">Hover or press Enter to reveal portrait ↻</span>
+                                <span class="desktop-action">Click or press Enter to reveal portrait ↻</span>
                                 <span class="mobile-action">Tap to reveal portrait ↻</span>
                             </div>
                         </div>
                         <div class="card-face card-back">
-                            <img src="leo.png" alt="Long-haired and bearded, Leo wears a charcoal cloak over a blue robe and holds his place in an atlas beside a window of ripening peppers." class="dossier-img is-full-frame" loading="lazy" decoding="async">
+                            <img src="portraits/leo.webp" alt="Long-haired and bearded, Leo wears a charcoal cloak over a blue robe and holds his place in an atlas beside a window of ripening peppers." class="dossier-img is-full-frame" loading="lazy" decoding="async">
                             <div class="dossier-tag">
                                 <span class="tag-name">Leonard “Leo” Macgwyre</span>
                                 <span class="tag-status">RENDER: DECRYPTED</span>
@@ -2247,7 +2367,7 @@
                 </div>
 
                 <!-- BW-23: SISTER MARIE DU CHÊNE (DECRYPTED) -->
-                <div class="dossier-card" tabindex="0" role="button" aria-pressed="false" aria-label="ARCHIVE BW-23: Sister Marie du Chêne — The Woman in Lyon" data-groups="guardians-allies">
+                <div class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-23: Sister Marie du Chêne — The Woman in Lyon" data-groups="guardians-allies">
                     <div class="card-inner">
                         <div class="card-face card-front">
                             <div class="dossier-id">ARCHIVE // BW-23</div>
@@ -2258,12 +2378,12 @@
                             </p>
                             <p class="char-hook">Take the next breath with her.</p>
                             <div class="card-action">
-                                <span class="desktop-action">Hover or press Enter to reveal portrait ↻</span>
+                                <span class="desktop-action">Click or press Enter to reveal portrait ↻</span>
                                 <span class="mobile-action">Tap to reveal portrait ↻</span>
                             </div>
                         </div>
                         <div class="card-face card-back">
-                            <img src="sistermarie.png" alt="Sister Marie du Chêne Portrait" class="dossier-img" loading="lazy" decoding="async">
+                            <img src="portraits/sistermarie.webp" alt="Sister Marie du Chêne Portrait" class="dossier-img" loading="lazy" decoding="async">
                             <div class="dossier-tag">
                                 <span class="tag-name">Sister Marie du Chêne</span>
                                 <span class="tag-status">RENDER: DECRYPTED</span>
@@ -2273,7 +2393,7 @@
                 </div>
 
                 <!-- BW-24: GRIFFIN BLACK -->
-                <div class="dossier-card" tabindex="0" role="button" aria-pressed="false" aria-label="ARCHIVE BW-24: Griffin Black — The Soulmancer" data-groups="guardians-allies">
+                <div class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-24: Griffin Black — The Soulmancer" data-groups="guardians-allies">
                     <div class="card-inner">
                         <div class="card-face card-front">
                             <div class="dossier-id">ARCHIVE // BW-24</div>
@@ -2284,7 +2404,7 @@
                             </p>
                             <p class="char-hook">Watch what he does with his hands.</p>
                             <div class="card-action">
-                                <span class="desktop-action">Hover or press Enter to check visual feed ↻</span>
+                                <span class="desktop-action">Click or press Enter to check visual feed ↻</span>
                                 <span class="mobile-action">Tap to check visual feed ↻</span>
                             </div>
                         </div>
@@ -2304,7 +2424,7 @@
                 </div>
 
                 <!-- BW-25: WARREN CLAY -->
-                <div class="dossier-card" tabindex="0" role="button" aria-pressed="false" aria-label="ARCHIVE BW-25: Warren Clay — The Trueward" data-groups="guardians-allies">
+                <div class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-25: Warren Clay — The Trueward" data-groups="guardians-allies">
                     <div class="card-inner">
                         <div class="card-face card-front">
                             <div class="dossier-id">ARCHIVE // BW-25</div>
@@ -2315,7 +2435,7 @@
                             </p>
                             <p class="char-hook">Give him a moment to look.</p>
                             <div class="card-action">
-                                <span class="desktop-action">Hover or press Enter to check visual feed ↻</span>
+                                <span class="desktop-action">Click or press Enter to check visual feed ↻</span>
                                 <span class="mobile-action">Tap to check visual feed ↻</span>
                             </div>
                         </div>
@@ -2335,7 +2455,7 @@
                 </div>
 
                 <!-- BW-28: EMILY BROSSE (DECRYPTED) -->
-                <div class="dossier-card" tabindex="0" role="button" aria-pressed="false" aria-label="ARCHIVE BW-28: Emily Brosse — The Church Kitchen" data-groups="guardians-allies">
+                <div class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-28: Emily Brosse — The Church Kitchen" data-groups="guardians-allies">
                     <div class="card-inner">
                         <div class="card-face card-front">
                             <div class="dossier-id">ARCHIVE // BW-28</div>
@@ -2346,12 +2466,12 @@
                             </p>
                             <p class="char-hook">Emily stays for the visit.</p>
                             <div class="card-action">
-                                <span class="desktop-action">Hover or press Enter to reveal portrait ↻</span>
+                                <span class="desktop-action">Click or press Enter to reveal portrait ↻</span>
                                 <span class="mobile-action">Tap to reveal portrait ↻</span>
                             </div>
                         </div>
                         <div class="card-face card-back">
-                            <img src="emily.png" alt="Emily stands in a fellowship kitchen with a towel-wrapped jar in her cooler." class="dossier-img" loading="lazy" decoding="async">
+                            <img src="portraits/emily.webp" alt="Emily stands in a fellowship kitchen with a towel-wrapped jar in her cooler." class="dossier-img" loading="lazy" decoding="async">
                             <div class="dossier-tag">
                                 <span class="tag-name">Emily Brosse</span>
                                 <span class="tag-status">RENDER: DECRYPTED</span>
@@ -2361,7 +2481,7 @@
                 </div>
 
                 <!-- BW-29: MARGARET HOLLINS (DECRYPTED) -->
-                <div class="dossier-card" tabindex="0" role="button" aria-pressed="false" aria-label="ARCHIVE BW-29: Margaret Hollins — The Thursday Reader" data-groups="guardians-allies">
+                <div class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-29: Margaret Hollins — The Thursday Reader" data-groups="guardians-allies">
                     <div class="card-inner">
                         <div class="card-face card-front">
                             <div class="dossier-id">ARCHIVE // BW-29</div>
@@ -2372,12 +2492,12 @@
                             </p>
                             <p class="char-hook">Ask her about Mount Horeb.</p>
                             <div class="card-action">
-                                <span class="desktop-action">Hover or press Enter to reveal portrait ↻</span>
+                                <span class="desktop-action">Click or press Enter to reveal portrait ↻</span>
                                 <span class="mobile-action">Tap to reveal portrait ↻</span>
                             </div>
                         </div>
                         <div class="card-face card-back">
-                            <img src="margaret.png" alt="Margaret in a yarn hat deals a card beside a window." class="dossier-img" loading="lazy" decoding="async">
+                            <img src="portraits/margaret.webp" alt="Margaret in a yarn hat deals a card beside a window." class="dossier-img" loading="lazy" decoding="async">
                             <div class="dossier-tag">
                                 <span class="tag-name">Margaret Hollins</span>
                                 <span class="tag-status">RENDER: DECRYPTED</span>
@@ -2387,7 +2507,7 @@
                 </div>
 
                 <!-- BW-31: REGGIE WESTLEY -->
-                <div class="dossier-card" tabindex="0" role="button" aria-pressed="false" aria-label="ARCHIVE BW-31: Reggie Westley — The Man from Shreveport" data-groups="guardians-allies">
+                <div class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-31: Reggie Westley — The Man from Shreveport" data-groups="guardians-allies">
                     <div class="card-inner">
                         <div class="card-face card-front">
                             <div class="dossier-id">ARCHIVE // BW-31</div>
@@ -2398,7 +2518,7 @@
                             </p>
                             <p class="char-hook">Somebody remembers who fixed it.</p>
                             <div class="card-action">
-                                <span class="desktop-action">Hover or press Enter to check visual feed ↻</span>
+                                <span class="desktop-action">Click or press Enter to check visual feed ↻</span>
                                 <span class="mobile-action">Tap to check visual feed ↻</span>
                             </div>
                         </div>
@@ -2418,7 +2538,7 @@
                 </div>
 
                 <!-- BW-11: JAMES BROWNLOW (DECRYPTED) -->
-                <div class="dossier-card" tabindex="0" role="button" aria-pressed="false" aria-label="ARCHIVE BW-11: James Brownlow — The Voice of Sovereign Hope" data-groups="sovereign-hope-paladin">
+                <div class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-11: James Brownlow — The Voice of Sovereign Hope" data-groups="sovereign-hope-paladin">
                     <div class="card-inner">
                         <div class="card-face card-front">
                             <div class="dossier-id">ARCHIVE // BW-11</div>
@@ -2429,12 +2549,12 @@
                             </p>
                             <p class="char-hook">Listen for the invitation.</p>
                             <div class="card-action">
-                                <span class="desktop-action">Hover or press Enter to reveal portrait ↻</span>
+                                <span class="desktop-action">Click or press Enter to reveal portrait ↻</span>
                                 <span class="mobile-action">Tap to reveal portrait ↻</span>
                             </div>
                         </div>
                         <div class="card-face card-back">
-                            <img src="brownlow.png" alt="Portrait of James Brownlow." class="dossier-img" loading="lazy" decoding="async">
+                            <img src="portraits/brownlow.webp" alt="Portrait of James Brownlow." class="dossier-img" loading="lazy" decoding="async">
                             <div class="dossier-tag">
                                 <span class="tag-name">James Brownlow</span>
                                 <span class="tag-status">RENDER: DECRYPTED</span>
@@ -2444,7 +2564,7 @@
                 </div>
 
                 <!-- BW-33: ERAK ESTRUADA (DECRYPTED) -->
-                <div class="dossier-card" tabindex="0" role="button" aria-pressed="false" aria-label="ARCHIVE BW-33: Erak Estruada — The Signal Architect" data-groups="sovereign-hope-paladin">
+                <div class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-33: Erak Estruada — The Signal Architect" data-groups="sovereign-hope-paladin">
                     <div class="card-inner">
                         <div class="card-face card-front">
                             <div class="dossier-id">ARCHIVE // BW-33</div>
@@ -2455,12 +2575,12 @@
                             </p>
                             <p class="char-hook">What would Erak say for himself?</p>
                             <div class="card-action">
-                                <span class="desktop-action">Hover or press Enter to reveal portrait ↻</span>
+                                <span class="desktop-action">Click or press Enter to reveal portrait ↻</span>
                                 <span class="mobile-action">Tap to reveal portrait ↻</span>
                             </div>
                         </div>
                         <div class="card-face card-back">
-                            <img src="Erik.png" alt="Erak watches signal traces at his workstation, blue monitor light reflected in his glasses." class="dossier-img" loading="lazy" decoding="async">
+                            <img src="portraits/Erik.webp" alt="Erak watches signal traces at his workstation, blue monitor light reflected in his glasses." class="dossier-img" loading="lazy" decoding="async">
                             <div class="dossier-tag">
                                 <span class="tag-name">Erak Estruada</span>
                                 <span class="tag-status">RENDER: DECRYPTED</span>
@@ -2470,7 +2590,7 @@
                 </div>
 
                 <!-- BW-12: GAYLAND HYLAND (DECRYPTED) -->
-                <div class="dossier-card" tabindex="0" role="button" aria-pressed="false" aria-label="ARCHIVE BW-12: Gayland Hyland — The Man Behind the Glass" data-groups="sovereign-hope-paladin">
+                <div class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-12: Gayland Hyland — The Man Behind the Glass" data-groups="sovereign-hope-paladin">
                     <div class="card-inner">
                         <div class="card-face card-front">
                             <div class="dossier-id">ARCHIVE // BW-12</div>
@@ -2481,12 +2601,12 @@
                             </p>
                             <p class="char-hook">What would Hyland call a miracle?</p>
                             <div class="card-action">
-                                <span class="desktop-action">Hover or press Enter to reveal portrait ↻</span>
+                                <span class="desktop-action">Click or press Enter to reveal portrait ↻</span>
                                 <span class="mobile-action">Tap to reveal portrait ↻</span>
                             </div>
                         </div>
                         <div class="card-face card-back">
-                            <img src="Hyland.png" alt="Portrait of Gayland Hyland." class="dossier-img" loading="lazy" decoding="async">
+                            <img src="portraits/Hyland.webp" alt="Portrait of Gayland Hyland." class="dossier-img" loading="lazy" decoding="async">
                             <div class="dossier-tag">
                                 <span class="tag-name">Gayland Hyland</span>
                                 <span class="tag-status">RENDER: DECRYPTED</span>
@@ -2496,7 +2616,7 @@
                 </div>
 
                 <!-- BW-13: EZEKIEL SMITH (DECRYPTED) -->
-                <div class="dossier-card" tabindex="0" role="button" aria-pressed="false" aria-label="ARCHIVE BW-13: Ezekiel Smith — The Covenant Steward" data-groups="sovereign-hope-paladin">
+                <div class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-13: Ezekiel Smith — The Covenant Steward" data-groups="sovereign-hope-paladin">
                     <div class="card-inner">
                         <div class="card-face card-front">
                             <div class="dossier-id">ARCHIVE // BW-13</div>
@@ -2507,12 +2627,12 @@
                             </p>
                             <p class="char-hook">Read it once more before you sign.</p>
                             <div class="card-action">
-                                <span class="desktop-action">Hover or press Enter to reveal portrait ↻</span>
+                                <span class="desktop-action">Click or press Enter to reveal portrait ↻</span>
                                 <span class="mobile-action">Tap to reveal portrait ↻</span>
                             </div>
                         </div>
                         <div class="card-face card-back">
-                            <img src="ezekiel.png" alt="Portrait of Ezekiel Smith." class="dossier-img" loading="lazy" decoding="async">
+                            <img src="portraits/ezekiel.webp" alt="Portrait of Ezekiel Smith." class="dossier-img" loading="lazy" decoding="async">
                             <div class="dossier-tag">
                                 <span class="tag-name">Ezekiel Smith</span>
                                 <span class="tag-status">RENDER: DECRYPTED</span>
@@ -2522,7 +2642,7 @@
                 </div>
 
                 <!-- BW-26: DR. NILES CAVENDISH (DECRYPTED) -->
-                <div class="dossier-card" tabindex="0" role="button" aria-pressed="false" aria-label="ARCHIVE BW-26: Dr. Niles Cavendish — The Field Harmonics Lead" data-groups="sovereign-hope-paladin">
+                <div class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-26: Dr. Niles Cavendish — The Field Harmonics Lead" data-groups="sovereign-hope-paladin">
                     <div class="card-inner">
                         <div class="card-face card-front">
                             <div class="dossier-id">ARCHIVE // BW-26</div>
@@ -2533,12 +2653,12 @@
                             </p>
                             <p class="char-hook">How long has it been quiet?</p>
                             <div class="card-action">
-                                <span class="desktop-action">Hover or press Enter to reveal portrait ↻</span>
+                                <span class="desktop-action">Click or press Enter to reveal portrait ↻</span>
                                 <span class="mobile-action">Tap to reveal portrait ↻</span>
                             </div>
                         </div>
                         <div class="card-face card-back">
-                            <img src="Cavendish.png" alt="Portrait of Dr. Niles Cavendish." class="dossier-img" loading="lazy" decoding="async">
+                            <img src="portraits/Cavendish.webp" alt="Portrait of Dr. Niles Cavendish." class="dossier-img" loading="lazy" decoding="async">
                             <div class="dossier-tag">
                                 <span class="tag-name">Dr. Niles Cavendish</span>
                                 <span class="tag-status">RENDER: DECRYPTED</span>
@@ -2548,7 +2668,7 @@
                 </div>
 
                 <!-- BW-30: CHRIS BROSSE (DECRYPTED) -->
-                <div class="dossier-card" tabindex="0" role="button" aria-pressed="false" aria-label="ARCHIVE BW-30: Chris Brosse — The Man from Stone & Sheaf" data-groups="sovereign-hope-paladin">
+                <div class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-30: Chris Brosse — The Man from Stone & Sheaf" data-groups="sovereign-hope-paladin">
                     <div class="card-inner">
                         <div class="card-face card-front">
                             <div class="dossier-id">ARCHIVE // BW-30</div>
@@ -2559,12 +2679,12 @@
                             </p>
                             <p class="char-hook">Look for the wheat sheaf on the door.</p>
                             <div class="card-action">
-                                <span class="desktop-action">Hover or press Enter to reveal portrait ↻</span>
+                                <span class="desktop-action">Click or press Enter to reveal portrait ↻</span>
                                 <span class="mobile-action">Tap to reveal portrait ↻</span>
                             </div>
                         </div>
                         <div class="card-face card-back">
-                            <img src="chris.png" alt="Chris leans against a white Stone & Sheaf truck with church plans in hand." class="dossier-img" loading="lazy" decoding="async">
+                            <img src="portraits/chris.webp" alt="Chris leans against a white Stone & Sheaf truck with church plans in hand." class="dossier-img" loading="lazy" decoding="async">
                             <div class="dossier-tag">
                                 <span class="tag-name">Chris Brosse</span>
                                 <span class="tag-status">RENDER: DECRYPTED</span>
@@ -2582,7 +2702,7 @@
         <div class="container">
             <h2>The Architect</h2>
             <div class="author-wrapper">
-                <img src="OrionRVeil.jpg" alt="Orion R. Veil" class="author-photo" width="250" height="250" loading="lazy" decoding="async">
+                <img src="media/orion.webp" alt="Orion R. Veil" class="author-photo" width="250" height="250" loading="lazy" decoding="async">
                 <div class="author-info">
                     <h3>Orion R. Veil</h3>
                     <p style="color: var(--soft-gold); font-family: 'Cinzel', serif; letter-spacing: 1px; margin-bottom: 0.8rem;">Distinguished Author — International Impact Book Awards</p>
@@ -2612,6 +2732,7 @@
         </div>
     </section>
 
+    </main>
     <footer id="contact" class="footer">
         <div class="container">
             <div class="footer-content">
@@ -2644,87 +2765,6 @@
     <script>
         window.dataLayer = window.dataLayer || [];
 
-        // High-Performance Starfield Canvas Background
-        const canvas = document.getElementById('star-canvas');
-        const ctx = canvas.getContext('2d', { alpha: true });
-        let width, height, particles = [];
-        let animationFrameId;
-
-        function resize() {
-            width = canvas.width = window.innerWidth;
-            height = canvas.height = window.innerHeight;
-        }
-        window.addEventListener('resize', resize, { passive: true });
-        resize();
-
-        class Particle {
-            constructor() { this.reset(); }
-            reset() {
-                this.x = Math.random() * width;
-                this.y = Math.random() * height;
-                this.size = Math.random() * 1.5; 
-                this.speedX = (Math.random() - 0.5) * 0.2;
-                this.speedY = (Math.random() - 0.5) * 0.2;
-                this.opacity = Math.random() * 0.5;
-                this.life = Math.random() * 100;
-                this.color = Math.random() > 0.8 ? '212, 175, 55' : '150, 150, 150';
-            }
-            update() {
-                this.x += this.speedX; this.y += this.speedY; this.life--;
-                if (this.life < 0 || this.x < 0 || this.x > width || this.y < 0 || this.y > height) this.reset();
-            }
-            draw() {
-                ctx.beginPath();
-                ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
-                ctx.fillStyle = `rgba(${this.color}, ${this.opacity})`;
-                ctx.fill();
-            }
-        }
-
-        const particleCount = window.innerWidth < 768 ? 20 : 50;
-        for (let i = 0; i < particleCount; i++) particles.push(new Particle());
-        
-        let isVisible = true;
-        document.addEventListener('visibilitychange', () => { 
-            isVisible = !document.hidden; 
-            if (isVisible) {
-                cancelAnimationFrame(animationFrameId);
-                animateStars();
-            }
-        });
-
-        function animateStars() {
-            if (isVisible) {
-                ctx.clearRect(0, 0, width, height);
-                particles.forEach(p => { p.update(); p.draw(); });
-                animationFrameId = requestAnimationFrame(animateStars);
-            }
-        }
-        animateStars();
-
-        // Shifting Runes
-        function initRuneChanging() {
-            const runes = document.querySelectorAll('.rune');
-            const runeOptions = [
-                ['ᚦ', 'ᚱ', 'ᚦ', 'ᚢ', 'ᛋ'],
-                ['ᚷ', 'ᚨ', 'ᛒ', 'ᛖ', 'ᛗ'],
-                ['ᛚ', 'ᛁ', 'ᛜ', 'ᛞ', 'ᛟ']
-            ];
-            
-            runes.forEach((rune, index) => {
-                let currentSet = 0;
-                setInterval(() => {
-                    rune.style.opacity = '0.3';
-                    setTimeout(() => {
-                        currentSet = (currentSet + 1) % runeOptions.length;
-                        rune.textContent = runeOptions[currentSet][index];
-                        rune.style.opacity = '0.8';
-                    }, 300);
-                }, 2000 + (index * 400));
-            });
-        }
-        document.addEventListener('DOMContentLoaded', initRuneChanging);
-
         // Character Dossier Group Filter & Synchronized Pointer/Touch/Keyboard Flip State
         (function initDossierArchive() {
             const cards = Array.from(document.querySelectorAll('.dossier-card'));
@@ -2752,118 +2792,104 @@
                 });
             }
 
-            function setCardFlipped(card, flipped) {
-                card.classList.toggle('is-flipped', flipped);
-                card.setAttribute('aria-pressed', flipped ? 'true' : 'false');
-            }
-
-            function closeAllCards(exceptCard = null) {
-                cards.forEach(c => {
-                    if (c !== exceptCard) {
-                        c.dataset.manualClose = '';
-                        setCardFlipped(c, false);
-                    }
-                });
-            }
-
+            const scenes = {
+                'BW-01': { file: 'portraits/sam-inhale.webp', title: 'The Call',
+                    alt: 'Sam braces against the basalt tomb beneath the Hex and inhales the blue-green flame.' }
+            };
+            const resets = new Map();
             cards.forEach(card => {
-                // Pointer hover opens card unless the user explicitly closed it while hovering
-                card.addEventListener('pointerenter', function(e) {
-                    if (e.pointerType === 'mouse' && this.dataset.manualClose !== 'true') {
-                        closeAllCards(this);
-                        setCardFlipped(this, true);
+                const name = card.querySelector('.char-title').textContent.trim();
+                const id = card.querySelector('.dossier-id').textContent.match(/BW-\d+/)[0];
+                const scene = scenes[id];
+                const front = card.querySelector('.card-front');
+                const back = card.querySelector('.card-back');
+                const faces = [front, back];
+                const portrait = back.querySelector('img');
+                const views = ['Profile', portrait ? 'Portrait' : 'Archive status'];
+                let index = 0;
+                if (scene && portrait) {
+                    const face = back.cloneNode(true);
+                    face.className = 'card-face scene-face';
+                    face.hidden = true;
+                    const image = face.querySelector('img');
+                    image.removeAttribute('src');
+                    image.alt = scene.alt;
+                    back.querySelector('.tag-status').textContent = '2 / 3 · View scene ↻';
+                    face.querySelector('.tag-name').textContent = scene.title;
+                    face.querySelector('.tag-status').textContent = '3 / 3 · Profile ↻';
+                    back.after(face);
+                    faces.push(face);
+                    views.push(scene.title);
+                    front.querySelector('.card-action').textContent = '1 / 3 · Reveal portrait ↻';
+                }
+                function show(next) {
+                    card.dataset.from = card.dataset.view || 'profile';
+                    index = next;
+                    card.dataset.view = ['profile','portrait','scene'][index];
+                    card.classList.toggle('is-flipped', index === 1);
+                    if (faces[2]) {
+                        const image = faces[2].querySelector('img');
+                        if (index && !image.hasAttribute('src')) image.src = scene.file;
+                        faces[2].hidden = index !== 2;
                     }
+                    faces.forEach((face,i) => face.setAttribute('aria-hidden',String(i !== index)));
+                    const detail = index === 0 ? front.querySelector('.char-summary').textContent.trim()
+                        : faces[index].querySelector('img')?.alt || 'Classified';
+                    card.setAttribute('aria-label', name + '. ' + views[index] + '. ' + detail + ' Next: ' + views[(index+1)%views.length]);
+                }
+                resets.set(card, () => show(0));
+                show(0);
+                card.addEventListener('click', () => {
+                    resets.forEach((reset,other) => { if (other !== card && other.dataset.view !== 'profile') reset(); });
+                    show((index+1)%views.length);
+                    if (index) window.trackReader('dossier_view', { character_id: id, view_type: card.dataset.view });
                 });
-
-                card.addEventListener('pointerleave', function(e) {
-                    if (e.pointerType === 'mouse') {
-                        this.dataset.manualClose = '';
-                        if (document.activeElement !== this) {
-                            setCardFlipped(this, false);
-                        }
-                    }
-                });
-
-                // Click / Tap toggles state and syncs with aria-pressed even while hovering
-                card.addEventListener('click', function(e) {
-                    const isHoverMouse = e.pointerType === 'mouse' || (e.pointerType === '' && window.matchMedia('(hover: hover) and (pointer: fine)').matches);
-                    const currentlyFlipped = this.classList.contains('is-flipped');
-                    const nextState = !currentlyFlipped;
-
-                    if (isHoverMouse) {
-                        this.dataset.manualClose = nextState ? '' : 'true';
-                    }
-                    closeAllCards(this);
-                    setCardFlipped(this, nextState);
-                });
-
-                // Keyboard Enter / Space toggle & Escape close while keeping state synced
-                card.addEventListener('keydown', function(e) {
+                card.addEventListener('keydown', e => {
+                    if (e.key === 'Escape') show(0);
                     if (e.key === 'Enter' || e.key === ' ') {
                         e.preventDefault();
-                        const nextState = !this.classList.contains('is-flipped');
-                        this.dataset.manualClose = nextState ? '' : 'true';
-                        closeAllCards(this);
-                        setCardFlipped(this, nextState);
-                    } else if (e.key === 'Escape' && this.classList.contains('is-flipped')) {
-                        e.preventDefault();
-                        this.dataset.manualClose = 'true';
-                        setCardFlipped(this, false);
-                    }
-                });
-
-                card.addEventListener('blur', function() {
-                    this.dataset.manualClose = '';
-                    if (!this.matches(':hover')) {
-                        setCardFlipped(this, false);
+                        if (!e.repeat) card.click();
                     }
                 });
             });
 
-            // Group Filter Selector
-            filterButtons.forEach(btn => {
-                btn.addEventListener('click', function() {
-                    const selected = this.getAttribute('data-filter');
-                    const baseLabel = baseButtonLabels.get(this) || this.textContent.trim();
-
-                    filterButtons.forEach(b => {
-                        const isSelected = b === this;
-                        b.classList.toggle('is-active', isSelected);
-                        b.setAttribute('aria-pressed', isSelected ? 'true' : 'false');
-                    });
-
-                    let visibleCount = 0;
-                    cards.forEach(card => {
-                        card.dataset.manualClose = '';
-                        setCardFlipped(card, false);
-                        const groups = (card.getAttribute('data-groups') || '').split(/\s+/);
-                        const match = selected === 'all' || groups.includes(selected);
-                        card.hidden = !match;
-                        if (match) visibleCount++;
-                    });
-
-                    if (filterStatus) {
-                        filterStatus.textContent = selected === 'all'
-                            ? `Showing all ${visibleCount} dossiers`
-                            : `Showing ${visibleCount} ${baseLabel} dossiers`;
-                    }
+            const search = document.querySelector('#find-name');
+            search.parentElement.hidden = false;
+            const normalize = text => text.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
+            const names = cards.map(card => normalize(card.querySelector('.char-title').textContent));
+            function filter(btn) {
+                const group = btn.dataset.filter;
+                const query = normalize(search.value);
+                filterButtons.forEach(b => {
+                    b.classList.toggle('is-active', b === btn);
+                    b.setAttribute('aria-pressed', String(b === btn));
                 });
-            });
-
-            syncFilterCounts();
-            if (filterStatus) {
-                filterStatus.textContent = `Showing all ${cards.length} dossiers`;
+                let visible = 0;
+                cards.forEach((card,i) => {
+                    if (card.dataset.view !== 'profile') resets.get(card)();
+                    card.hidden = !names[i].includes(query) || (group !== 'all' && !card.dataset.groups.split(/\s+/).includes(group));
+                    if (!card.hidden) visible++;
+                });
+                filterStatus.textContent = visible ? visible + (visible === 1 ? ' dossier' : ' dossiers') +
+                    (group === 'all' ? '' : ' · ' + baseButtonLabels.get(btn)) : 'No matches. Try a shorter name or select All.';
             }
+            syncFilterCounts();
+            const all = filterButtons.find(b => b.dataset.filter === 'all');
+            filterButtons.forEach(btn => btn.addEventListener('click', () => {
+                if (btn === all) search.value = '';
+                filter(btn);
+            }));
+            search.addEventListener('input', () => filter(document.querySelector('.filter-btn.is-active') || all));
+            filter(all);
         })();
 
-        // Retailer & Audio Outbound Click Telemetry for GTM
-        document.querySelectorAll('[data-track]').forEach(link => {
-            link.addEventListener('click', function() {
-                window.dataLayer.push({
-                    event: 'retailer_click',
-                    cta_id: this.getAttribute('data-track'),
-                    destination_url: this.href
-                });
+        // Retailer & Audio actions measure interest, not completed purchases.
+        document.addEventListener('click', event => {
+            const link = event.target.closest('a[data-track]');
+            if (!link) return;
+            window.trackReader('retailer_click', {
+                cta_id: link.dataset.track,
+                link_domain: link.hostname
             });
         });
 
@@ -2886,7 +2912,7 @@
                 const data = await response.json();
                 
                 if (data.success) {
-                    window.dataLayer.push({ event: 'watcher_dispatch_subscribe' });
+                    window.trackReader('watcher_dispatch_subscribe');
                     statusBanner.innerHTML = '<strong>Clearance Level Granted.</strong> Your transmission address has been recorded for confidential lore drops and <em>Book Three: The Convergence</em> alerts.';
                     statusBanner.hidden = false;
                     form.reset();
@@ -2905,14 +2931,7 @@
             }
         }
 
-        // Smooth Anchor Scrolling
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                const target = document.querySelector(this.getAttribute('href'));
-                if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-            });
-        });
-    </script>
+        </script>
+    <script src="veil.js"></script>
 </body>
 </html>
