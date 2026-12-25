@@ -15,7 +15,7 @@
     sample.pause();
     sample.dataset.character='BW-'+id;
     sample.src='/samples/'+file+'.mp3';
-    field('still').src=portrait ? '/portraits/'+photo+'.webp' : '/scenes/'+id+'.webp';
+    field('still').src=portrait ? '/portraits/'+photo+'.webp' : document.querySelectorAll('.lake-art img')[index].src;
     field('still').alt=portrait ? name : description;
     field('still-name').textContent=name;
     field('still-count').textContent=(index+1)+' / 2';

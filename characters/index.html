@@ -2783,7 +2783,7 @@
                     "chapter": 26,
                     "book": 1,
                     "title": "The First Resonance",
-                    "alt": "Charles fits a stone into the hearth at Tenkiller."
+                    "alt": "Charles fits a stone into the hearth at Tenkiller, his gold Knights Templar ring visible on his right hand."
                 },
                 "BW-10": {
                     "chapter": 26,
@@ -2942,6 +2942,7 @@
                 card.dataset.code = id;
                 scene.name = name;
                 scene.file ||= id === 'BW-01' ? '/portraits/sam-inhale.webp' : '/scenes/' + id.slice(3) + '.webp';
+                if (id === 'BW-09') scene.file += '?v=ring1';
                 if (id === 'BW-22' || id === 'BW-31') scene.file += '?v=cast2';
                 scene.source = 'Book ' + 'I'.repeat(scene.book) + ' · Ch. ' + scene.chapter;
                 const views = ['Profile', portrait ? 'Portrait' : id === 'BW-31' ? 'Encrypted portrait' : 'Chapter clue'];
