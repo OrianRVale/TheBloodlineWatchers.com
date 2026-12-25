@@ -1,0 +1,49 @@
+#home {
+  background: #03070c url(media/dauphine-after-dark.webp) 65% center / cover no-repeat;
+  padding: 118px 0 40px;
+  min-height: 100svh;
+  text-align:left;
+}
+#home::before {background:linear-gradient(0deg,#030507,transparent 18%),linear-gradient(90deg,#02060bc9,transparent 70%)}
+#home .orbital {display:none}
+#home .container {width:100%;position:relative;z-index:2}
+#home .hero-content {margin:0; max-width:58%}
+#home .hero-series-label {font-size:.8rem;letter-spacing:.24em;margin-bottom:1.6rem}
+#home .cosmic-title {animation:none;color:#f5e4ba;text-shadow:0 3px 18px #000;letter-spacing:.045em;font-size:min(6.35vw,5.9rem);line-height:1.02}
+#home small {display:flex;align-items:center;gap:.6em;font-size:.3em;letter-spacing:.32em;margin-bottom:.32em}
+
+#home sup {font-size:.22em;vertical-align:top;line-height:2}
+#home .hero-author-byline {margin:1rem 0 1.8rem;color:#e8c37e}
+#home .description {margin:0 0 1.65rem;max-width:26em;line-height:1.46}
+#home .tagline {font:italic 1.55rem Georgia,serif;color:#ffe6b4;letter-spacing:0}
+#home .btn-group {justify-content:flex-start;gap:10px}
+#home .cta-btn {padding:14px 17px;font-size:.82rem}
+#home #cipher {margin:1.6rem 0 0;padding:0;opacity:.8}
+#home #letters {font-size:1.1rem}
+#home #cipher-hint {font-size:.68rem}
+.dossier-card[data-from="initial"] .card-inner,
+.dossier-card[data-from="profile"][data-view="scene"] .card-inner {transition:none}
+.dossier-card .dossier-tag {flex-direction:column;align-items:flex-start;gap:5px;background:linear-gradient(transparent,#030608e8 64%,#030608);padding:75px 18px 17px;text-align:left}
+.dossier-card .tag-name {font:600 1.2rem/1.22 Cinzel,serif;color:#fff2d4}
+.dossier-card .tag-status:not(.locked) {max-width:100%;color:#efd097;text-align:left;letter-spacing:.1em}
+#theater #switch-still[hidden] {display:none}
+@media(max-width:800px){
+  #home {background-size:auto 43svh;background-position:80% 58px;padding:36svh 0 24px}
+  #home::before {background:linear-gradient(transparent 27svh,#03070c 48svh)}
+  #home .hero-content {max-width:100%}
+  #home .hero-series-label {font-size:.65rem;letter-spacing:.15em;margin-bottom:.9rem}
+  #home .cosmic-title {font-size:min(12.5vw,4.6rem)}
+  #home .hero-author-byline {margin:.75rem 0 1.25rem}
+  #home .tagline {font-size:1.25rem}
+  #home .description {font-size:1.1rem;margin-bottom:1rem}
+  #home .cta-btn {padding:12px 8px;font-size:.78rem;flex:1 1 36%}
+  #home .sample-trigger {flex-basis:100%}
+}
+.sealed-portrait {
+  height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  padding-bottom:70px;gap:24px;color:#dfbc77;
+  background:radial-gradient(ellipse at 50% 42%,#213f42,#091318 61%,#030607);
+}
+.sealed-portrait svg {width:58%;filter:drop-shadow(0 0 9px #d6a74a45)}
+.sealed-portrait small {font:13px monospace;letter-spacing:.28em}
+.sealed-portrait strong {font:600 1.05rem Cinzel,serif;text-transform:uppercase;letter-spacing:.21em}

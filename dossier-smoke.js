@@ -96,15 +96,9 @@
     active.forEach(state => paint(state,dt));
   }
 
-  const toggle=document.getElementById('mist');
-  let enabled=true;
-  toggle.addEventListener('click',()=>{ enabled=!enabled; sync(); });
   document.addEventListener('archive-change',sync);
   function sync() {
-    toggle.hidden=motion.matches;
-    toggle.textContent=enabled?'Smoke on':'Smoke off';
-    toggle.setAttribute('aria-pressed',String(enabled));
-    const paused=!enabled || motion.matches || document.getElementById('theater').open;
+    const paused=motion.matches || document.getElementById('theater').open;
     cancelAnimationFrame(frame);
     active.forEach(({ctx}) => ctx.canvas.hidden=paused);
     if (active.size && !paused && !document.hidden) frame=requestAnimationFrame(tick);

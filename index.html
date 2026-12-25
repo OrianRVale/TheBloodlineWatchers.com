@@ -53,431 +53,238 @@
     </style>
 
     <!-- Structured Data Graph for Search Engines & LLMs (GEO) -->
-    <script type="application/ld+json">
+    <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-      "@context": "https://schema.org",
-      "@graph": [
+      "@type": "WebSite",
+      "@id": "https://www.thebloodlinewatchers.com/#website",
+      "url": "https://www.thebloodlinewatchers.com/",
+      "name": "The Bloodline Watchers",
+      "description": "Start with The Awakening, listen on Spotify, or step into The Covenant. Explore the reading order and character dossiers for Orion R. Veil’s supernatural series.",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@id": "https://www.cosmicquill.pub/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.cosmicquill.pub/#organization",
+      "name": "Cosmic Quill LLC",
+      "url": "https://www.cosmicquill.pub/"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.thebloodlinewatchers.com/#author",
+      "name": "Orion R. Veil",
+      "jobTitle": "Author",
+      "image": "https://www.thebloodlinewatchers.com/media/orion.webp",
+      "description": "Orion R. Veil writes The Bloodline Watchers, a supernatural thriller series about family, inherited memory and the secrets buried in New Orleans.",
+      "award": "Distinguished Author - International Impact Book Awards",
+      "sameAs": [
+        "https://www.amazon.com/stores/Orion-R.-Veil/author/B0GFSW5X6V",
+        "https://www.goodreads.com/author/show/67637292.Orion_R_Veil",
+        "https://www.tiktok.com/@orion144newearth",
+        "https://www.instagram.com/orionrveil"
+      ],
+      "url": "https://www.thebloodlinewatchers.com/orion-r-veil/"
+    },
+    {
+      "@type": "BookSeries",
+      "@id": "https://www.thebloodlinewatchers.com/#series",
+      "name": "The Bloodline Watchers",
+      "url": "https://www.thebloodlinewatchers.com/",
+      "author": {
+        "@id": "https://www.thebloodlinewatchers.com/#author"
+      },
+      "publisher": {
+        "@id": "https://www.cosmicquill.pub/#organization"
+      },
+      "genre": [
+        "Supernatural Thriller",
+        "Cosmic Horror",
+        "Dark Fantasy",
+        "Mythic Fiction"
+      ],
+      "hasPart": [
         {
-          "@type": "WebSite",
-          "@id": "https://www.thebloodlinewatchers.com/#website",
-          "url": "https://www.thebloodlinewatchers.com/",
-          "name": "The Bloodline Watchers",
-          "description": "Start with The Awakening, listen on Spotify, or step into The Covenant. Explore the reading order and character dossiers for Orion R. Veil’s supernatural series.",
-          "inLanguage": "en-US",
-          "publisher": {
-            "@id": "https://www.cosmicquill.pub/#organization"
-          }
-        },
-        {
-          "@type": "Organization",
-          "@id": "https://www.cosmicquill.pub/#organization",
-          "name": "Cosmic Quill LLC",
-          "url": "https://www.cosmicquill.pub/"
-        },
-        {
-          "@type": "Person",
-          "@id": "https://www.thebloodlinewatchers.com/#author",
-          "name": "Orion R. Veil",
-          "jobTitle": "Author",
-          "image": "https://www.thebloodlinewatchers.com/media/orion.webp",
-          "description": "Award-winning author of mythic fiction, supernatural thrillers, and cosmic horror.",
-          "award": "Distinguished Author - International Impact Book Awards",
-          "sameAs": [
-            "https://www.amazon.com/stores/Orion-R.-Veil/author/B0GFSW5X6V",
-            "https://www.goodreads.com/author/show/67637292.Orion_R_Veil",
-            "https://www.tiktok.com/@orion144newearth",
-            "https://www.instagram.com/orionrveil"
+          "@type": "Book",
+          "name": "The Bloodline Watchers: The Awakening",
+          "position": 1,
+          "image": "https://www.thebloodlinewatchers.com/media/awakening.webp",
+          "url": "https://www.thebloodlinewatchers.com/the-awakening/",
+          "workExample": [
+            {
+              "@type": "Audiobook",
+              "name": "The Bloodline Watchers: The Awakening",
+              "url": "https://open.spotify.com/show/67l3kHoUe1EPLEWJfujynY",
+              "author": {
+                "@id": "https://www.thebloodlinewatchers.com/#author"
+              }
+            },
+            {
+              "@type": "Book",
+              "bookFormat": "https://schema.org/Paperback",
+              "isbn": "9798218891442",
+              "name": "The Bloodline Watchers: The Awakening"
+            },
+            {
+              "@type": "Book",
+              "bookFormat": "https://schema.org/EBook",
+              "name": "The Bloodline Watchers: The Awakening",
+              "url": "https://www.amazon.com/dp/B0GFPS77VL"
+            }
           ],
-          "url": "https://www.thebloodlinewatchers.com/#author"
-        },
-        {
-          "@type": "BookSeries",
-          "@id": "https://www.thebloodlinewatchers.com/#series",
-          "name": "The Bloodline Watchers",
-          "url": "https://www.thebloodlinewatchers.com/",
+          "award": [
+            "Most Immersive Setting - Booky Awards",
+            "Literary Titan Silver Book Award",
+            "5-Star Editorial Review - Reader Views",
+            "Second Place (Fantasy) - The BookFest Fall 2026"
+          ],
+          "review": {
+            "@type": "Review",
+            "author": {
+              "@type": "Person",
+              "name": "Paul Knobloch"
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "Reader Views"
+            },
+            "reviewRating": {
+              "@type": "Rating",
+              "ratingValue": "5",
+              "bestRating": "5"
+            },
+            "reviewBody": "Memory becomes a form of knowledge, family becomes a source of power, and inherited suffering becomes something that can be confronted rather than merely repeated... In recovering what was hidden from him, Sam has begun reclaiming something even more important: the right to decide for himself who he is."
+          },
+          "description": "In New Orleans, three streetlights go dark as Sam Howardson passes. At Good Friends, a napkin carries a symbol his blood recognizes. Begin The Bloodline Watchers here.",
+          "@id": "https://www.thebloodlinewatchers.com/#awakening",
           "author": {
             "@id": "https://www.thebloodlinewatchers.com/#author"
           },
           "publisher": {
             "@id": "https://www.cosmicquill.pub/#organization"
           },
-          "genre": [
-            "Supernatural Thriller",
-            "Cosmic Horror",
-            "Dark Fantasy",
-            "Mythic Fiction"
-          ],
-          "hasPart": [
-            {
-              "@type": "Book",
-              "name": "The Bloodline Watchers™: The Awakening",
-              "position": 1,
-              "bookFormat": "https://schema.org/EBook",
-              "image": "https://www.thebloodlinewatchers.com/media/awakening.webp",
-              "url": "https://books2read.com/thebloodlinewatchers/",
-              "workExample": {
-                "@type": "Audiobook",
-                "name": "The Bloodline Watchers: The Awakening",
-                "url": "https://open.spotify.com/show/67l3kHoUe1EPLEWJfujynY",
-                "author": {
-                  "@id": "https://www.thebloodlinewatchers.com/#author"
-                }
-              },
-              "award": [
-                "Most Immersive Setting - Booky Awards",
-                "Literary Titan Silver Book Award",
-                "5-Star Editorial Review - Reader Views",
-                "Second Place (Fantasy) - The BookFest Fall 2026"
-              ],
-              "review": {
-                "@type": "Review",
-                "author": {
-                  "@type": "Person",
-                  "name": "Paul Knobloch"
-                },
-                "publisher": {
-                  "@type": "Organization",
-                  "name": "Reader Views"
-                },
-                "reviewRating": {
-                  "@type": "Rating",
-                  "ratingValue": "5",
-                  "bestRating": "5"
-                },
-                "reviewBody": "Memory becomes a form of knowledge, family becomes a source of power, and inherited suffering becomes something that can be confronted rather than merely repeated... In recovering what was hidden from him, Sam has begun reclaiming something even more important: the right to decide for himself who he is."
-              },
-              "description": "Book One of The Bloodline Watchers™ series. A cosmic thriller where forgotten bloodlines awaken and reality unravels.",
-              "@id": "https://www.thebloodlinewatchers.com/#awakening",
-              "author": {
-                "@id": "https://www.thebloodlinewatchers.com/#author"
-              },
-              "publisher": {
-                "@id": "https://www.cosmicquill.pub/#organization"
-              },
-              "isPartOf": {
-                "@id": "https://www.thebloodlinewatchers.com/#series"
-              },
-              "inLanguage": "en-US"
-            },
-            {
-              "@type": "Book",
-              "name": "The Bloodline Watchers™: The Covenant",
-              "position": 2,
-              "bookFormat": "https://schema.org/EBook",
-              "numberOfPages": 292,
-              "image": "https://www.thebloodlinewatchers.com/media/covenant.webp",
-              "url": "https://books2read.com/TheBloodlineWatchers-TheCovenant",
-              "award": "Boldest Concept - Booky Awards",
-              "review": [
-                {
-                  "@type": "Review",
-                  "author": {
-                    "@type": "Person",
-                    "name": "Dr. Aiyana Reyes"
-                  },
-                  "publisher": {
-                    "@type": "Organization",
-                    "name": "Booky Awards"
-                  },
-                  "reviewBody": "The Covenant does something rare in urban fantasy: it builds its supernatural system out of how a family actually lives... A mythology that carries a rule that costly is a world earning belief one detail at a time."
-                },
-                {
-                  "@type": "Review",
-                  "publisher": {
-                    "@type": "Organization",
-                    "name": "Literary Titan"
-                  },
-                  "datePublished": "2026-12-22",
-                  "url": "https://literarytitan.com/2026/12/22/the-bloodline-watchers-the-covenant/",
-                  "reviewRating": {
-                    "@type": "Rating",
-                    "ratingValue": "5",
-                    "bestRating": "5"
-                  },
-                  "reviewBody": "This epic supernatural thriller continues the story of Sam Howardson and his family as they grapple with inherited abilities, mysterious bloodlines, and an organization known as Sovereign Hope. I enjoyed how the author connects supernatural phenomena to concepts such as frequencies, energy, and sacred geometry, giving the extraordinary events an intriguing internal logic.",
-                  "author": {
-                    "@type": "Organization",
-                    "name": "Literary Titan"
-                  }
-                }
-              ],
-              "description": "Book Two of The Bloodline Watchers™ series. Ancient covenants awaken and the war beneath history reveals itself.",
-              "@id": "https://www.thebloodlinewatchers.com/#featured",
-              "author": {
-                "@id": "https://www.thebloodlinewatchers.com/#author"
-              },
-              "publisher": {
-                "@id": "https://www.cosmicquill.pub/#organization"
-              },
-              "isPartOf": {
-                "@id": "https://www.thebloodlinewatchers.com/#series"
-              },
-              "inLanguage": "en-US"
-            },
-            {
-              "@type": "Book",
-              "name": "The Bloodline Watchers™: The Convergence",
-              "position": 3,
-              "image": "https://www.thebloodlinewatchers.com/media/convergence.webp",
-              "description": "Book Three of The Bloodline Watchers. The bloodlines collide. The boundaries of memory and ancient reality shatter as the threshold is crossed.",
-              "@id": "https://www.thebloodlinewatchers.com/#convergence",
-              "author": {
-                "@id": "https://www.thebloodlinewatchers.com/#author"
-              },
-              "publisher": {
-                "@id": "https://www.cosmicquill.pub/#organization"
-              },
-              "isPartOf": {
-                "@id": "https://www.thebloodlinewatchers.com/#series"
-              },
-              "inLanguage": "en-US"
-            }
-          ],
-          "character": [
-            {
-              "@type": "Person",
-              "name": "Sam Howardson",
-              "alternateName": "The Unexpected Center",
-              "image": "https://www.thebloodlinewatchers.com/portraits/sam%20web%20card.webp",
-              "description": "A voicemail can still ruin Sam Howardson’s day. So can a family member who remembers an afternoon differently than he does. Sam grew up knowing the people in Kay’s kitchen. Lately he has questions he can only ask there."
-            },
-            {
-              "@type": "Person",
-              "name": "Janet Howardson-Lowen",
-              "alternateName": "Sam’s Mother",
-              "image": "https://www.thebloodlinewatchers.com/portraits/Janet.webp",
-              "description": "In Janet’s school picture of Sam, his hair is combed and his plaid collar sits straight. In the other picture, he’s small enough to play beside the red chair. Kay and Loyd knew their sister long before anyone called her Sam’s mother."
-            },
-            {
-              "@type": "Person",
-              "name": "Charles Howardson",
-              "alternateName": "The Builder",
-              "description": "Charles made his living as a plumber. Ask around and somebody will remember a job he did, often with Ivory beside him. At Tenkiller, his family still has a place built by those same hands."
-            },
-            {
-              "@type": "Person",
-              "name": "Pauline Howardson",
-              "alternateName": "The Keeper of Pages",
-              "description": "Pauline kept names, dates and the small particulars of a working life. Her family knows her handwriting well enough to recognize it on the back of an old photograph. Reading the names takes a moment. Placing everybody takes longer."
-            },
-            {
-              "@type": "Person",
-              "name": "Loyd Howardson",
-              "alternateName": "Kay’s Brother",
-              "image": "https://www.thebloodlinewatchers.com/portraits/loyd.webp",
-              "description": "Put a cold Dr Pepper in Loyd’s hand and his sister Kay has something to say about it. At Tenkiller, even a soda bottle can get the two of them going. They have had a lifetime to get the timing right."
-            },
-            {
-              "@type": "Person",
-              "name": "Krishtan Dauvee",
-              "alternateName": "The Keeper of Old Ways",
-              "image": "https://www.thebloodlinewatchers.com/portraits/Krishtan%20web%20card.webp",
-              "description": "In New Orleans, Krishtan knows whom he can call and who will come. He turns the rings on his fingers when he’s thinking. Give him a minute and he may decide you’re family enough to hear the answer."
-            },
-            {
-              "@type": "Person",
-              "name": "Maman Celestine Dauvee",
-              "alternateName": "The Water Whisperer",
-              "image": "https://www.thebloodlinewatchers.com/portraits/celestine.webp",
-              "description": "Long before Krishtan and Marisol, people in New Orleans knew the Dauvee name. At the family cabin, Maman Celestine kneels to mend the ashline, white dust caught in the creases of her fingers. She learned the work from her ancestors and taught it to her son, Krishtan."
-            },
-            {
-              "@type": "Person",
-              "name": "Marisol Dauvee",
-              "alternateName": "The Dauvee Seeker",
-              "image": "https://www.thebloodlinewatchers.com/portraits/marisol.webp",
-              "description": "Marisol comes home to New Orleans from England with one question. Where is her mother, Leontine? The name on a photograph means something different when it belongs to the woman you have crossed an ocean to find."
-            },
-            {
-              "@type": "Person",
-              "name": "Leontine Dauvee",
-              "alternateName": "Marisol’s Mother",
-              "image": "https://www.thebloodlinewatchers.com/portraits/Leontine.webp",
-              "description": "Leontine Dauvee is Marisol’s mother and sister to Ivory and Celestine. She has a place in the family’s 1962 New Orleans photograph. Marisol has come home from England to find her."
-            },
-            {
-              "@type": "Person",
-              "name": "Ivory Dauvee",
-              "alternateName": "The Family on the Wall",
-              "description": "Sam remembers Ivory working alongside his grandfather Charles. Kay keeps a photograph of Ivory on her wall. Anyone who knew his sister Leontine might pause in front of it a little longer."
-            },
-            {
-              "@type": "Person",
-              "name": "Ama Dauvee",
-              "alternateName": "The First Flame Keeper",
-              "image": "https://www.thebloodlinewatchers.com/portraits/ama.webp",
-              "description": "Deep beneath the family shop in New Orleans, a green candle burns without heat or smoke. Marisol knows who first lit that flame in the 1700s. Her ancestor Ama carried the old knowledge in her songs."
-            },
-            {
-              "@type": "Person",
-              "name": "Kay Grimhold",
-              "alternateName": "The Quiet Witness",
-              "image": "https://www.thebloodlinewatchers.com/portraits/Kay%20webcard.webp",
-              "description": "Kay can fit another guest at the table in her Muskogee ranch house. She knows who should sit together, who needs room to get up, and when to pass the bread and let a silence stand. Her family comes back to that table."
-            },
-            {
-              "@type": "Person",
-              "name": "Stellan Grimhold",
-              "alternateName": "The Carpenter",
-              "description": "Audrey, Luke and Celine know their father’s work. A piece of wood Stellan fitted into place can tell them exactly whose hands were there, even when they have a hard time finding the words to ask him about it."
-            },
-            {
-              "@type": "Person",
-              "name": "Celine Grimhold",
-              "alternateName": "The Questioning Spirit",
-              "image": "https://www.thebloodlinewatchers.com/portraits/celine.webp",
-              "description": "Celine can spend an afternoon in the Muskogee library on a question somebody else would have dropped at lunch. It gets more complicated when the people who might know the answer are sitting across from her at supper."
-            },
-            {
-              "@type": "Person",
-              "name": "Luke Grimhold",
-              "alternateName": "The Steadfast Protector",
-              "image": "https://www.thebloodlinewatchers.com/portraits/luke%20card.webp",
-              "description": "Luke is a carpenter. Before he steps into a building, he prays for the eyes to see what’s actually there. His family knows the same man will drive a long way when one of them needs him."
-            },
-            {
-              "@type": "Person",
-              "name": "Audrey Thorne",
-              "alternateName": "The Guardian of Faith",
-              "description": "Audrey knows how Margaret takes a joke and which chair will be easiest for her to get out of. Years of church and friendship have taught her to notice such things. She listens closely when someone offers to take care of them for her."
-            },
-            {
-              "@type": "Person",
-              "name": "Harold 'Hal' Thorne",
-              "alternateName": "The Grounded Observer",
-              "description": "Hal has spent plenty of Sundays handing out bulletins at the church door. From there he can see who comes in together, who needs a hand, and whose truck has pulled into the lot. He remembers details long after the service ends."
-            },
-            {
-              "@type": "Person",
-              "name": "Jake",
-              "alternateName": "The Quiet Watchman",
-              "image": "https://www.thebloodlinewatchers.com/portraits/jake.webp",
-              "description": "Jake was a college football star and made the Saints practice squad. He can still clear a counter in one leap. When Jake got hurt, Krishtan took care of his family. These days, when Krishtan needs someone beside him, Jake is already there."
-            },
-            {
-              "@type": "Person",
-              "name": "Dominic 'Dom'",
-              "alternateName": "The Familiar Face",
-              "image": "https://www.thebloodlinewatchers.com/portraits/dom.webp",
-              "description": "Krishtan took Dom under his wing after Katrina. These days Dom can walk into a room of strangers beside him and have somebody laughing before the introductions are through. He can tell the umbrella story at supper and still catch the small nod Jake gives him from the door."
-            },
-            {
-              "@type": "Person",
-              "name": "Brother James",
-              "alternateName": "The Cathedral Watchman",
-              "image": "https://www.thebloodlinewatchers.com/portraits/brotherjames.webp",
-              "description": "A snapped line left a pale scar across James’s right palm. In the cathedral, he runs that hand along the stone. Crosses hang at his neck and wrists. If James has something to say, a single word often does the work."
-            },
-            {
-              "@type": "Person",
-              "name": "Leonard 'Leo' Macgwyre",
-              "alternateName": "The Keeper of the Watch",
-              "image": "https://www.thebloodlinewatchers.com/portraits/leo.webp",
-              "description": "Brother Leo grows peppers in his Atlanta window. At the desk beside them, his research ranges across thousands of years of history. When someone comes to him with a question, he marks his place and lets them finish. Brother James knows the value of that pause."
-            },
-            {
-              "@type": "Person",
-              "name": "Sister Marie du Chêne",
-              "alternateName": "The Woman in Lyon",
-              "image": "https://www.thebloodlinewatchers.com/portraits/sistermarie.webp",
-              "description": "Sam knows Sister Marie by the silver braid over her shoulder and the gold spirals on her indigo habit. Her hands have a carpenter’s calluses. When his breath catches, she lifts one hand and waits for him to find the count again."
-            },
-            {
-              "@type": "Person",
-              "name": "Griffin Black",
-              "alternateName": "The Soulmancer",
-              "description": "Griffin keeps a little vial of holy water close to hand. The Texan has spent years studying what it means to offer healing, and he takes his time before he reaches for somebody. Sister Marie knows what that gesture asks of him."
-            },
-            {
-              "@type": "Person",
-              "name": "Warren Clay",
-              "alternateName": "The Trueward",
-              "description": "Warren gives a stranger a moment of his full attention. People who work beside him have learned to give him that moment, too. In a room where everyone is already certain what they see, his judgment carries weight."
-            },
-            {
-              "@type": "Person",
-              "name": "Emily Brosse",
-              "alternateName": "The Church Kitchen",
-              "image": "https://www.thebloodlinewatchers.com/portraits/emily.webp",
-              "description": "On Thursdays Emily delivers meals from the fellowship kitchen. When she visits Margaret, she brings chicken and rice soup in a quart jar, with a proper spoon. Audrey offers her the good chair. Emily takes the hard one."
-            },
-            {
-              "@type": "Person",
-              "name": "Margaret Hollins",
-              "alternateName": "The Thursday Reader",
-              "image": "https://www.thebloodlinewatchers.com/portraits/margaret.webp",
-              "description": "On Thursdays Margaret reads to second graders. She’ll take on a teenager over a Scripture trivia answer, beat a friend at gin rummy, and send him home with half a pound cake. Audrey could tell you which of her jokes is coming and still laugh."
-            },
-            {
-              "@type": "Person",
-              "name": "Reggie Westley",
-              "alternateName": "The Man from Shreveport",
-              "description": "Reggie has a place among the people Krishtan knows in Louisiana. Spend enough time with a man and you remember small things about him, right down to the care he took fixing a coffeepot handle so nobody would scald a hand."
-            },
-            {
-              "@type": "Person",
-              "name": "James Brownlow",
-              "alternateName": "The Voice of Sovereign Hope",
-              "image": "https://www.thebloodlinewatchers.com/portraits/brownlow.webp",
-              "description": "From a pulpit in Tulsa, James Brownlow can make a crowded sanctuary feel like a conversation meant for one person. His invitations travel well beyond the church doors. He has a way of making an answer feel personal, too."
-            },
-            {
-              "@type": "Person",
-              "name": "Erak Estruada",
-              "alternateName": "The Signal Architect",
-              "image": "https://www.thebloodlinewatchers.com/portraits/Erik.webp",
-              "description": "Erak keeps watch over the signal feeds at Paladin Trust. Most nights the traces barely move. His colleagues trust him to notice when one does. They take it for granted that he’ll tell them."
-            },
-            {
-              "@type": "Person",
-              "name": "Gayland Hyland",
-              "alternateName": "The Man Behind the Glass",
-              "image": "https://www.thebloodlinewatchers.com/portraits/Hyland.webp",
-              "description": "Gayland Hyland does his work away from the pulpit. Behind glass, he studies the human body with a craftsman’s patience. He understands that work as service to God."
-            },
-            {
-              "@type": "Person",
-              "name": "Ezekiel Smith",
-              "alternateName": "The Covenant Steward",
-              "image": "https://www.thebloodlinewatchers.com/portraits/ezekiel.webp",
-              "description": "A ministry document in Tulsa can pass through many hands. Ezekiel Smith knows who wrote it, where the signature belongs, and which line a hurried reader is likely to skip. He is courteous while he waits."
-            },
-            {
-              "@type": "Person",
-              "name": "Dr. Niles Cavendish",
-              "alternateName": "The Field Harmonics Lead",
-              "image": "https://www.thebloodlinewatchers.com/portraits/Cavendish.webp",
-              "description": "At Paladin Trust, Cavendish follows signals most people never know they leave. When a reading vanishes from the screen, he wants to know what occupied that patch of quiet a moment earlier."
-            },
-            {
-              "@type": "Person",
-              "name": "Chris Brosse",
-              "alternateName": "The Man from Stone & Sheaf",
-              "image": "https://www.thebloodlinewatchers.com/portraits/chris.webp",
-              "description": "Chris can spread a set of plans across a tailgate and tell a man how many weeks they’ll keep a crew working. His company renovates churches and older homes and builds new sanctuaries on a much larger scale. Luke knows what winter work is worth."
-            }
-          ],
+          "isPartOf": {
+            "@id": "https://www.thebloodlinewatchers.com/#series"
+          },
           "inLanguage": "en-US"
         },
         {
-          "@type": "WebPage",
-          "@id": "https://www.thebloodlinewatchers.com/#webpage",
-          "url": "https://www.thebloodlinewatchers.com/",
-          "name": "The Bloodline Watchers™ | Supernatural Thrillers by Orion R. Veil",
-          "description": "Start with The Awakening, listen on Spotify, or step into The Covenant. Explore the reading order and character dossiers for Orion R. Veil’s supernatural series.",
-          "inLanguage": "en-US",
-          "isPartOf": {
-            "@id": "https://www.thebloodlinewatchers.com/#website"
+          "@type": "Book",
+          "name": "The Bloodline Watchers: The Covenant",
+          "position": 2,
+          "image": "https://www.thebloodlinewatchers.com/media/covenant.webp",
+          "url": "https://www.thebloodlinewatchers.com/the-covenant/",
+          "award": "Boldest Concept - Booky Awards",
+          "review": [
+            {
+              "@type": "Review",
+              "author": {
+                "@type": "Person",
+                "name": "Dr. Aiyana Reyes"
+              },
+              "publisher": {
+                "@type": "Organization",
+                "name": "Booky Awards"
+              },
+              "reviewBody": "The Covenant does something rare in urban fantasy: it builds its supernatural system out of how a family actually lives... A mythology that carries a rule that costly is a world earning belief one detail at a time."
+            },
+            {
+              "@type": "Review",
+              "publisher": {
+                "@type": "Organization",
+                "name": "Literary Titan"
+              },
+              "datePublished": "2026-12-22",
+              "url": "https://literarytitan.com/2026/12/22/the-bloodline-watchers-the-covenant/",
+              "reviewRating": {
+                "@type": "Rating",
+                "ratingValue": "5",
+                "bestRating": "5"
+              },
+              "reviewBody": "This epic supernatural thriller continues the story of Sam Howardson and his family as they grapple with inherited abilities, mysterious bloodlines, and an organization known as Sovereign Hope. I enjoyed how the author connects supernatural phenomena to concepts such as frequencies, energy, and sacred geometry, giving the extraordinary events an intriguing internal logic.",
+              "author": {
+                "@type": "Organization",
+                "name": "Literary Titan"
+              }
+            }
+          ],
+          "description": "Sam Howardson and his family face Sovereign Hope. In the second Bloodline Watchers novel, even the way a book sits on a shelf can tell them something is wrong.",
+          "@id": "https://www.thebloodlinewatchers.com/#featured",
+          "author": {
+            "@id": "https://www.thebloodlinewatchers.com/#author"
           },
-          "mainEntity": {
+          "publisher": {
+            "@id": "https://www.cosmicquill.pub/#organization"
+          },
+          "isPartOf": {
             "@id": "https://www.thebloodlinewatchers.com/#series"
           },
-          "primaryImageOfPage": "https://www.thebloodlinewatchers.com/media/awakening.webp"
+          "inLanguage": "en-US",
+          "workExample": [
+            {
+              "@type": "Book",
+              "bookFormat": "https://schema.org/Paperback",
+              "isbn": "9798997044909",
+              "name": "The Bloodline Watchers: The Covenant",
+              "offers": {
+                "@type": "Offer",
+                "url": "https://shop.ingramspark.com/b/084?params=2UPPqhqHD0CTaO0fpmeDTG3C9MrSxrAR9HCvtnjJBX5",
+                "price": "18.99",
+                "priceCurrency": "USD",
+                "eligibleRegion": "US"
+              }
+            },
+            {
+              "@type": "Book",
+              "bookFormat": "https://schema.org/EBook",
+              "name": "The Bloodline Watchers: The Covenant",
+              "url": "https://www.amazon.com/dp/B0H9NGPDHT"
+            }
+          ]
+        },
+        {
+          "@type": "Book",
+          "name": "The Bloodline Watchers: The Convergence",
+          "position": 3,
+          "image": "https://www.thebloodlinewatchers.com/media/convergence.webp",
+          "description": "The Convergence is the third Bloodline Watchers novel by Orion R. Veil. Follow The Awakening and The Covenant with Book Three, planned for 2027.",
+          "@id": "https://www.thebloodlinewatchers.com/#convergence",
+          "author": {
+            "@id": "https://www.thebloodlinewatchers.com/#author"
+          },
+          "publisher": {
+            "@id": "https://www.cosmicquill.pub/#organization"
+          },
+          "isPartOf": {
+            "@id": "https://www.thebloodlinewatchers.com/#series"
+          },
+          "inLanguage": "en-US",
+          "url": "https://www.thebloodlinewatchers.com/the-convergence/"
         }
-      ]
+      ],
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://www.thebloodlinewatchers.com/#webpage",
+      "url": "https://www.thebloodlinewatchers.com/",
+      "name": "The Bloodline Watchers™ | Supernatural Thrillers by Orion R. Veil",
+      "description": "Start with The Awakening, listen on Spotify, or step into The Covenant. Explore the reading order and character dossiers for Orion R. Veil’s supernatural series.",
+      "inLanguage": "en-US",
+      "isPartOf": {
+        "@id": "https://www.thebloodlinewatchers.com/#website"
+      },
+      "mainEntity": {
+        "@id": "https://www.thebloodlinewatchers.com/#series"
+      },
+      "primaryImageOfPage": "https://www.thebloodlinewatchers.com/media/awakening.webp"
     }
-    </script>
-    
+  ]
+}</script>
+
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
 
@@ -745,11 +552,11 @@
             color: var(--pale-gold);
         }
 
-        .section { 
-            padding: 80px 0; 
-            border-top: 1px solid rgba(212, 175, 55, 0.1); 
+        .section {
+            padding: 80px 0;
+            border-top: 1px solid rgba(212, 175, 55, 0.1);
             scroll-margin-top: 72px;
-            content-visibility: auto; 
+            content-visibility: auto;
             contain-intrinsic-size: 1px 800px;
         }
 
@@ -897,7 +704,7 @@
             cursor: pointer;
             object-fit: cover;
         }
-        
+
         .book-cover-shadow:hover {
             transform: translateY(-5px);
             box-shadow: 0 0 30px rgba(212, 175, 55, 0.2);
@@ -909,7 +716,7 @@
             color: #fff;
             margin-bottom: 0.5rem;
         }
-        
+
         .subtitle {
             font-family: 'Cinzel', serif;
             font-size: 1.2rem;
@@ -998,7 +805,7 @@
             line-height: 1.7;
         }
 
-        /* Character Lore / Dossier 3D Cards & Group Filter */
+        /* Character dossiers / Dossier 3D Cards & Group Filter */
         .archive-status-indicator {
             display: inline-flex;
             align-items: center;
@@ -1131,10 +938,12 @@
         }
 
         .dossier-card .card-front { position: relative; min-height: 495px; height: 100%; box-sizing: border-box; }
-        .dossier-card[data-view="scene"] .card-inner { transform: rotateY(360deg); }
-        .dossier-card[data-view="scene"] .card-front { visibility: hidden; }
+        .dossier-card:is([data-view="scene"],[data-view="extra"]) .card-inner { transform: rotateY(360deg); }
+        .dossier-card:is([data-view="scene"],[data-view="extra"]) .card-front { visibility: hidden; }
         .scene-face { background: #050506; border: 1px solid var(--soft-gold); }
         .dossier-card[data-code="BW-01"] .scene-face img { object-position: 12% center; }
+        #bw-09 .scene-face .dossier-tag, #bw-16 .scene-face .dossier-tag { padding: 10px 12px 8px; gap: 3px; background: linear-gradient(transparent,#04080af2 25%); }
+        #bw-16 .scene-face .tag-name { font-size: 1rem; }
         .scene-face[hidden] { display: none; }
         .dossier-card .tag-status:not(.locked) { text-align: right; color: #e1d5b2; white-space: normal; max-width: 48%; font-size: .73rem; }
         .dossier-card .tag-name { min-width: 0; overflow-wrap: anywhere; }
@@ -1479,7 +1288,10 @@
     <link rel="stylesheet" href="reader.css">
     <link rel="stylesheet" href="veil.css">
     <link rel="icon" href="sigil.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="archive.css">
+    <link rel="stylesheet" href="archive.css?v=cinema1">
+    <link rel="stylesheet" href="edition.css">
+<link rel="preload" as="image" href="/media/dauphine-after-dark.webp">
+<link rel="stylesheet" href="/cinema.css">
 </head>
 <body>
     <!-- Google Tag Manager (noscript) -->
@@ -1494,25 +1306,25 @@
         <nav class="container">
             <div class="nav">
                 <a href="#home" class="logo">
-                    <span class="logo-text">THE WATCHERS NODE</span>
+                    <span class="logo-text">Orion R. Veil</span>
                 </a>
-                <button id="menu-switch" hidden aria-controls="links" aria-expanded="false">Menu ☰</button>
+                <a class="mobile-buy" href="/buy-direct/">Buy direct</a><button id="menu-switch" hidden aria-controls="links" aria-expanded="false">Menu ☰</button>
                 <ul class="nav-links" id="links">
-                    <li><a href="#home">Home</a></li>
-                    <li><a href="#accolades">Accolades</a></li>
                     <li><a href="#awakening">Book I</a></li>
                     <li><a href="#featured">Book II</a></li>
                     <li><a href="#convergence">Book III</a></li>
-                    <li><a href="#lore">Character Lore</a></li>
-                    <li><a href="#author">The Architect</a></li>
+                    <li><a href="#tenkiller">Listen</a></li>
+                    <li><a href="/characters/">Characters</a></li>
+                    <li><a class="direct-nav" href="/buy-direct/">Buy direct</a></li>
+                    <li><a href="#author">Author</a></li>
                     <li><a href="#dispatch">The Dispatch</a></li>
                 </ul>
             </div>
         </nav>
     </header>
 
-    <main>
-    <section id="home" class="hero">
+    <main><script>if (/^#(lore|bw-\d+)$/i.test(location.hash)) location.replace('/characters/'+location.search+location.hash)</script>
+    <section id="home" class="hero"><button id="ambience" type="button" hidden aria-pressed="false"><span aria-hidden="true">∿</span> <span>Play ambience</span></button>
         <svg class="orbital" viewBox="-350 -350 700 700" aria-hidden="true" focusable="false">
             <defs><path id="orbit" d="M0,-302a302,302 0 1,1 0,604a302,302 0 1,1 0,-604"/></defs>
             <g fill="none" stroke="currentColor">
@@ -1525,31 +1337,28 @@
         </svg>
         <div class="container">
             <div class="hero-content">
-                <a href="https://www.tiktok.com/@orion144newearth" target="_blank" rel="noopener" class="social-proof-badge">
-                    🏆 Multi-Award-Winning Series • 2,600+ Watchers on TikTok
-                </a>
-                <h2 class="hero-series-label">An Award-Winning Supernatural Thriller Series</h2>
-                <h1 class="cosmic-title">THE BLOODLINE WATCHERS™</h1>
-                <h3 class="hero-author-byline">by Orion R. Veil</h3>
-                
+                <p class="hero-series-label">A supernatural thriller series</p>
+                <h1 class="cosmic-title"><small>The</small> <span>Bloodline</span> <span>Watchers<sup>™</sup></span></h1>
+                <p class="hero-author-byline">by Orion R. Veil</p>
+
+                <p class="tagline">Blood remembers.</p>
+                <p class="description">“Four streetlights on Dauphine. Three had died as he passed beneath them on his way in.”</p>
+
+                <div class="btn-group">
+                    <button type="button" class="cta-btn btn-primary-gold sample-trigger" hidden>Read the opening</button>
+                    <a href="#awakening" class="cta-btn btn-gold">Get Book I</a>
+                    <a href="#tenkiller" class="cta-btn btn-gold">Hear a scene</a>
+                </div>
                 <button type="button" id="cipher" hidden>
                     <span id="letters" aria-hidden="true"></span>
                     <span id="cipher-hint">Reveal the word</span>
                 </button>
                 <span role="status" class="spoken" id="decoded"></span>
-                <p class="tagline">"Remember who you are."</p>
-                <p class="description">Four streetlights on Dauphine. Three went dark as Sam Howardson passed. In a New Orleans bar, a stranger’s symbols are moving on a napkin.</p>
-                
-                <div class="btn-group">
-                    <button type="button" class="cta-btn btn-primary-gold sample-trigger" hidden>Read a free excerpt</button>
-                    <a href="#awakening" class="cta-btn btn-gold">Get Book I</a>
-                    <a href="#lore" class="cta-btn btn-gold">Meet the Watchers</a>
-                    <a href="#tenkiller" class="cta-btn btn-gold">Hear a scene</a>
-                </div>
             </div>
         </div>
     </section>
 
+<section id="reading-order" class="shelf" aria-label="Reading order"><div><header><h2>Reading order</h2><a href="/reading-order/">Series guide →</a></header><ol><li><a href="/the-awakening/"><img src="/media/awakening-400.webp" alt="" loading="lazy"><span><small>BOOK I</small><strong>The Awakening</strong>Start here &nbsp;→</span></a></li><li><a href="/the-covenant/"><img src="/media/covenant-400.webp" alt="" loading="lazy"><span><small>BOOK II</small><strong>The Covenant</strong>Continue the series &nbsp;→</span></a></li><li><a href="/the-convergence/"><img src="/media/convergence.webp" alt="" loading="lazy"><span><small>BOOK III</small><strong>The Convergence</strong>Coming in 2027 &nbsp;→</span></a></li></ol></div></section>
     <dialog id="excerpt" aria-labelledby="excerpt-title">
         <form method="dialog"><span>The Awakening · Book I</span><button aria-label="Close excerpt">Close ×</button></form>
         <article>
@@ -1572,11 +1381,102 @@
             <a class="cta-btn btn-primary-gold" href="#awakening">Continue with Book I</a>
         </article>
     </dialog>
-    <!-- OFFICIAL HONORS & CRITICAL ACCLAIM SECTION -->
+    <!-- BOOK ONE: THE AWAKENING -->
+    <section id="awakening" class="section">
+        <div class="container">
+            <h2>The Awakening</h2>
+            <div class="featured-work">
+                <div class="book-showcase">
+                    <a href="https://books2read.com/thebloodlinewatchers/" target="_blank" rel="noopener" data-track="book_1_cover">
+                        <img src="media/awakening.webp" srcset="media/awakening-400.webp 400w, media/awakening.webp 793w" sizes="(max-width: 360px) 90vw, 320px" alt="The Bloodline Watchers™: The Awakening by Orion R. Veil" class="book-cover-shadow" width="320" height="480" fetchpriority="high" decoding="async">
+                    </a>
+                </div>
+                <div class="work-details">
+                    <h3>Book I</h3><a class="book-path" href="/the-awakening/">Explore The Awakening →</a>
+                    <div class="book-meta-tag">Series Entry Point • Supernatural Thriller &amp; Dark Fantasy</div>
+
+                    <p>Sam knows exactly where the jukebox sticks. He knows what Jules will pour him. But when she slides a napkin across the bar, the marks on it move. Somewhere beneath his shirt, something answers.</p>
+                    <div class="btn-group" style="justify-content: flex-start; margin-top: 1.5rem;">
+                        <a href="https://a.co/d/erI1eEq" target="_blank" rel="noopener" class="cta-btn btn-primary-gold" data-track="book_1_amazon">Buy on Amazon</a>
+                        <a href="https://books2read.com/thebloodlinewatchers/" target="_blank" rel="noopener" class="cta-btn btn-gold" data-track="book_1_other_retailers">Other Retailers</a>
+                        <a href="https://open.spotify.com/show/67l3kHoUe1EPLEWJfujynY?si=cdbb506a137040dd" target="_blank" rel="noopener" class="cta-btn btn-audio" data-track="book_1_spotify">Listen on Spotify</a>
+                    </div><p><strong>Winner: Most Immersive Setting (Booky Awards) • Literary Titan Silver Book Award • Reader Views 5-Star Seal • Second Place, Fantasy (The BookFest Fall 2026)</strong></p>
+                    <p class="format-note"><a href="/the-awakening/#sample">Read the opening of Chapter One</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tenkiller" aria-labelledby="lake-title">
+        <div class="lake-art">
+            <img src="scenes/09.webp" width="1024" height="1536" loading="lazy" alt="Charles Howardson fitting a stone into the hearth">
+            <img src="scenes/10.webp" width="768" height="1152" loading="lazy" alt="Pauline blessing the ground at Tenkiller">
+        </div>
+        <div class="lake-copy">
+            <small>The Awakening &nbsp; / &nbsp; Chapter 26</small>
+            <h2 id="lake-title">Tenkiller</h2>
+            <blockquote>One steady heartbeat from walls Charles raised. From ground Pauline blessed.</blockquote>
+            <div class="lake-listen" hidden>
+                <button data-listen="BW-09">▶ &nbsp;Charles · 0:14</button>
+                <button data-listen="BW-10">▶ &nbsp;Pauline · 0:19</button>
+            </div>
+            <a href="https://open.spotify.com/show/67l3kHoUe1EPLEWJfujynY" target="_blank" rel="noopener" data-track="tenkiller_spotify">Listen to Book I on Spotify ↗</a>
+        </div>
+    </section>
+
+    <!-- BOOK TWO: THE COVENANT -->
+    <section id="featured" class="section">
+        <div class="container">
+            <h2>The Covenant</h2>
+            <div class="featured-work">
+                <div class="book-showcase">
+                    <a href="https://shop.ingramspark.com/b/084?params=2UPPqhqHD0CTaO0fpmeDTG3C9MrSxrAR9HCvtnjJBX5" target="_blank" rel="noopener" data-track="book_2_direct_cover">
+                        <img src="media/covenant.webp" srcset="media/covenant-400.webp 400w, media/covenant.webp 960w" sizes="(max-width: 360px) 90vw, 320px" alt="The Bloodline Watchers™: The Covenant by Orion R. Veil" class="book-cover-shadow" width="320" height="480" loading="lazy" decoding="async">
+                    </a>
+                </div>
+                <div class="work-details">
+                    <h3>Book II</h3><a class="book-path" href="/the-covenant/">Explore The Covenant →</a>
+                    <p>Sam Howardson and his family face Sovereign Hope. In the second Bloodline Watchers novel, even the way a book sits on a shelf can tell them something is wrong.</p>
+                    <p class="reading-order-note">New to the series? Begin with <a href="#awakening">Book One: The Awakening</a> for the complete experience.</p>
+                    <p class="release-date" style="color: var(--soft-gold);">AVAILABLE NOW</p>
+                    <div class="btn-group" style="justify-content: flex-start; margin-top: 1.5rem;">
+                        <a href="https://shop.ingramspark.com/b/084?params=2UPPqhqHD0CTaO0fpmeDTG3C9MrSxrAR9HCvtnjJBX5" target="_blank" rel="noopener" class="cta-btn btn-primary-gold" data-track="book_2_direct">Buy direct · $18.99 US</a>
+                        <a href="https://a.co/d/000C4vQN" target="_blank" rel="noopener" class="cta-btn btn-gold" data-track="book_2_amazon">Buy on Amazon</a>
+                        <a href="https://books2read.com/TheBloodlineWatchers-TheCovenant" target="_blank" rel="noopener" class="cta-btn btn-gold" data-track="book_2_other_retailers">Other Retailers</a>
+                    </div>
+                    <p class="order-note">US paperback through IngramSpark. Shipping and tax are extra.</p><div class="press"><p class="book-meta-tag">Boldest Concept · Booky Awards</p><blockquote>“The Covenant does something rare in urban fantasy: it builds its supernatural system out of how a family actually lives…”<details><summary>Read more</summary>“A mythology that carries a rule that costly is a world earning belief one detail at a time.”</details><footer style="font-family: 'Cinzel', serif; font-size: 0.85rem; color: var(--ghost-gray); margin-top: 10px; font-style: normal; letter-spacing: 1px; text-transform: uppercase;">— Dr. Aiyana Reyes, Booky Awards Judge</footer>
+                    </blockquote><blockquote>“I enjoyed how the author connects supernatural phenomena to concepts such as frequencies, energy, and sacred geometry, giving the extraordinary events an intriguing internal logic.”<details><summary>Read more</summary>“This epic supernatural thriller continues the story of Sam Howardson and his family as they grapple with inherited abilities, mysterious bloodlines, and an organization known as Sovereign Hope.”</details><footer style="font-family: 'Cinzel', serif; font-size: 0.85rem; color: var(--ghost-gray); margin-top: 10px; font-style: normal; letter-spacing: 1px; text-transform: uppercase;">— <a href="https://literarytitan.com/2026/12/22/the-bloodline-watchers-the-covenant/" target="_blank" rel="noopener" style="color: var(--soft-gold); text-decoration: none; border-bottom: 1px dotted rgba(212, 175, 55, 0.5);">Literary Titan (5-Star Review) ↗</a></footer>
+                    </blockquote></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BOOK THREE: THE CONVERGENCE TEASER -->
+    <section id="convergence" class="section">
+        <div class="container">
+            <div class="convergence-box">
+                <div class="convergence-cover-wrap">
+                    <img src="media/convergence.webp" alt="The Bloodline Watchers™: Book Three: The Convergence cover reveal by Orion R. Veil" class="book-cover-shadow" width="320" height="480" loading="lazy" decoding="async">
+                </div>
+                <div class="transmission-tag">BOOK III &nbsp; · &nbsp; 2027</div>
+                <h2 class="convergence-title">The Convergence</h2>
+                <p class="convergence-desc">In a rain-soaked yard, the family faces a question. How do you carry the people who have always carried you?</p>
+                <div class="btn-group">
+                    <a href="#dispatch" class="cta-btn btn-primary-gold">Get release news</a>
+                    <a href="/the-convergence/" class="cta-btn btn-ghost">Explore Book III</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CHARACTER LORE & DOSSIERS (3D FLIP CARDS) -->
+    <section id="archive-door" class="portal"><p>33 dossiers &nbsp; ✦ &nbsp; Three books</p><h2>Meet the Watchers</h2><a class="cta-btn btn-gold" href="/characters/">Explore the dossiers →</a></section>
+<!-- OFFICIAL HONORS & CRITICAL ACCLAIM SECTION -->
     <section id="accolades" class="section">
         <div class="container" style="text-align: center;">
             <h2>Honors &amp; Critical Acclaim</h2>
-            
+
             <div class="awards-strip">
                 <!-- International Impact Book Awards Seal -->
                 <div class="award-badge-link" title="Distinguished Author - International Impact Book Awards">
@@ -1621,7 +1521,7 @@
 
             <!-- Reader Views Pull-Quote Card Linked to Live Review -->
             <div class="review-quote-card">
-                <p>“Memory becomes a form of knowledge, family becomes a source of power, and inherited suffering becomes something that can be confronted rather than merely repeated... In recovering what was hidden from him, Sam has begun reclaiming something even more important: the right to decide for himself who he is.”</p>
+                <p>“Memory becomes a form of knowledge, family becomes a source of power, and inherited suffering becomes something that can be confronted rather than merely repeated.”</p><details><summary>Read more</summary><p>“In recovering what was hidden from him, Sam has begun reclaiming something even more important: the right to decide for himself who he is.”</p></details>
                 <div class="review-attribution">
                     — Paul Knobloch, <a href="https://readerviews.com/reviews/the-bloodline-watchers-veil/" target="_blank" rel="noopener"><em>Reader Views (5-Star Editorial Review &amp; Entry) ↗</em></a>
                 </div>
@@ -1629,1035 +1529,15 @@
         </div>
     </section>
 
-    <!-- BOOK ONE: THE AWAKENING -->
-    <section id="awakening" class="section">
-        <div class="container">
-            <h2>Book One</h2>
-            <div class="featured-work">
-                <div class="book-showcase">
-                    <a href="https://books2read.com/thebloodlinewatchers/" target="_blank" rel="noopener" data-track="book_1_cover">
-                        <img src="media/awakening.webp" srcset="media/awakening-400.webp 400w, media/awakening.webp 793w" sizes="(max-width: 360px) 90vw, 320px" alt="The Bloodline Watchers™: The Awakening by Orion R. Veil" class="book-cover-shadow" width="320" height="480" fetchpriority="high" decoding="async">
-                    </a>
-                </div>
-                <div class="work-details">
-                    <h3>The Bloodline Watchers™</h3>
-                    <span class="subtitle">Book One: The Awakening</span>
-                    <div class="book-meta-tag">Series Entry Point • Supernatural Thriller &amp; Dark Fantasy</div>
-                    <p><strong>Winner: Most Immersive Setting (Booky Awards) • Literary Titan Silver Book Award • Reader Views 5-Star Seal • Second Place, Fantasy (The BookFest Fall 2026)</strong></p>
-                    <p>A cosmic thriller rooted in ancient truth. When forgotten bloodlines awaken and the watchers emerge from shadow, reality itself begins to unravel.</p>
-                    <p>Explore inherited responsibility and the courage required to break the cycle. Available now across major retailers or to listen on Spotify.</p>
-                    <div class="btn-group" style="justify-content: flex-start; margin-top: 1.5rem;">
-                        <a href="https://a.co/d/erI1eEq" target="_blank" rel="noopener" class="cta-btn btn-primary-gold" data-track="book_1_amazon">Buy on Amazon</a>
-                        <a href="https://books2read.com/thebloodlinewatchers/" target="_blank" rel="noopener" class="cta-btn btn-gold" data-track="book_1_other_retailers">Other Retailers</a>
-                        <a href="https://open.spotify.com/show/67l3kHoUe1EPLEWJfujynY?si=cdbb506a137040dd" target="_blank" rel="noopener" class="cta-btn btn-audio" data-track="book_1_spotify">Listen on Spotify</a>
-                    </div>
-                    <p class="format-note"><strong>Read or Listen:</strong> Ebook and retailer editions via Amazon and Books2Read • Audio on Spotify.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="tenkiller" aria-labelledby="lake-title">
-        <div class="lake-art">
-            <img src="portraits/charles.webp" width="768" height="1152" loading="lazy" alt="Charles Howardson at the stone hearth">
-            <img src="scenes/10.webp" width="768" height="1152" loading="lazy" alt="Pauline blessing the ground at Tenkiller">
-        </div>
-        <div class="lake-copy">
-            <small>The Awakening &nbsp; / &nbsp; Chapter 26</small>
-            <h2 id="lake-title">Tenkiller</h2>
-            <blockquote>One steady heartbeat from walls Charles raised. From ground Pauline blessed.</blockquote>
-            <div class="lake-listen" hidden>
-                <button data-listen="BW-09">▶ &nbsp;Charles · 0:14</button>
-                <button data-listen="BW-10">▶ &nbsp;Pauline · 0:19</button>
-            </div>
-            <a href="https://open.spotify.com/show/67l3kHoUe1EPLEWJfujynY" target="_blank" rel="noopener" data-track="tenkiller_spotify">Listen to Book I on Spotify ↗</a>
-        </div>
-    </section>
-
-    <!-- BOOK TWO: THE COVENANT -->
-    <section id="featured" class="section">
-        <div class="container">
-            <h2>Book Two</h2>
-            <div class="featured-work">
-                <div class="book-showcase">
-                    <a href="https://books2read.com/TheBloodlineWatchers-TheCovenant" target="_blank" rel="noopener" data-track="book_2_cover">
-                        <img src="media/covenant.webp" srcset="media/covenant-400.webp 400w, media/covenant.webp 960w" sizes="(max-width: 360px) 90vw, 320px" alt="The Bloodline Watchers™: The Covenant by Orion R. Veil" class="book-cover-shadow" width="320" height="480" loading="lazy" decoding="async">
-                    </a>
-                </div>
-                <div class="work-details">
-                    <h3>The Bloodline Watchers™</h3>
-                    <span class="subtitle">Book Two: The Covenant</span>
-                    <div class="book-meta-tag">Five-Star Review • Literary Titan</div>
-                    <p><strong>Winner: Boldest Concept (Booky Awards)</strong></p>
-                    
-                    <blockquote style="border-left: 3px solid var(--soft-gold); padding-left: 18px; margin: 1.5rem 0; font-size: 1.15rem; font-style: italic; color: var(--pale-gold); background: rgba(212, 175, 55, 0.05); padding-top: 10px; padding-bottom: 10px; padding-right: 15px;">
-                        "The Covenant does something rare in urban fantasy: it builds its supernatural system out of how a family actually lives... A mythology that carries a rule that costly is a world earning belief one detail at a time."
-                        <footer style="font-family: 'Cinzel', serif; font-size: 0.85rem; color: var(--ghost-gray); margin-top: 10px; font-style: normal; letter-spacing: 1px; text-transform: uppercase;">— Dr. Aiyana Reyes, Booky Awards Judge</footer>
-                    </blockquote>
-
-                    <blockquote style="border-left: 3px solid var(--soft-gold); padding-left: 18px; margin: 1.5rem 0; font-size: 1.12rem; font-style: italic; color: var(--pale-gold); background: rgba(212, 175, 55, 0.05); padding-top: 10px; padding-bottom: 10px; padding-right: 15px;">
-                        “This epic supernatural thriller continues the story of Sam Howardson and his family as they grapple with inherited abilities, mysterious bloodlines, and an organization known as Sovereign Hope.”<br><br>
-                        “I enjoyed how the author connects supernatural phenomena to concepts such as frequencies, energy, and sacred geometry, giving the extraordinary events an intriguing internal logic.”
-                        <footer style="font-family: 'Cinzel', serif; font-size: 0.85rem; color: var(--ghost-gray); margin-top: 10px; font-style: normal; letter-spacing: 1px; text-transform: uppercase;">— <a href="https://literarytitan.com/2026/12/22/the-bloodline-watchers-the-covenant/" target="_blank" rel="noopener" style="color: var(--soft-gold); text-decoration: none; border-bottom: 1px dotted rgba(212, 175, 55, 0.5);">Literary Titan (5-Star Review) ↗</a></footer>
-                    </blockquote>
-
-                    <p>The awakening was only the beginning. Ancient bloodlines are rising. Hidden covenants awaken, old alliances are tested, and the war beneath history begins to reveal itself.</p>
-                    <p class="reading-order-note">New to the series? Begin with <a href="#awakening">Book One: The Awakening</a> for the complete experience.</p>
-                    <p class="release-date" style="color: var(--soft-gold);">AVAILABLE NOW</p>
-                    <div class="btn-group" style="justify-content: flex-start; margin-top: 1.5rem;">
-                        <a href="https://shop.ingramspark.com/b/084?params=2UPPqhqHD0CTaO0fpmeDTG3C9MrSxrAR9HCvtnjJBX5" target="_blank" rel="noopener" class="cta-btn btn-primary-gold" data-track="book_2_direct">Buy direct · $18.99 US</a>
-                        <a href="https://a.co/d/000C4vQN" target="_blank" rel="noopener" class="cta-btn btn-gold" data-track="book_2_amazon">Buy on Amazon</a>
-                        <a href="https://books2read.com/TheBloodlineWatchers-TheCovenant" target="_blank" rel="noopener" class="cta-btn btn-gold" data-track="book_2_other_retailers">Other Retailers</a>
-                    </div>
-                    <p class="order-note">Order the paperback directly through IngramSpark. US shipping and tax are extra.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- BOOK THREE: THE CONVERGENCE TEASER -->
-    <section id="convergence" class="section">
-        <div class="container">
-            <div class="convergence-box">
-                <div class="convergence-cover-wrap">
-                    <img src="media/convergence.webp" alt="The Bloodline Watchers™: Book Three: The Convergence cover reveal by Orion R. Veil" class="book-cover-shadow" width="320" height="480" loading="lazy" decoding="async">
-                </div>
-                <div class="transmission-tag">INCOMING TRANSMISSION // 2027</div>
-                <h3 class="convergence-title">The Bloodline Watchers™</h3>
-                <span class="subtitle" style="font-size: 1.4rem;">Book Three: The Convergence</span>
-                <p class="convergence-desc">
-                    The bloodlines collide. The boundaries of memory and ancient reality shatter as the threshold is crossed. Official cover reveal and priority dispatch clearance incoming.
-                </p>
-                <div class="btn-group">
-                    <a href="#dispatch" class="cta-btn btn-primary-gold">Request Transmission Clearance</a>
-                    <a href="#lore" class="cta-btn btn-ghost">Access Character Lore</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- CHARACTER LORE & DOSSIERS (3D FLIP CARDS) -->
-    <section id="lore" class="section">
-        <div class="container" style="text-align: center;">
-            <div class="archive-status-indicator">
-                <span class="status-dot"></span> 33 DOSSIERS · THREE BOOKS
-            </div>
-            <h2>Character Lore &amp; Dossiers</h2>
-            <p style="font-size: 1.1rem; color: var(--ghost-gray); max-width: 650px; margin: 0 auto 2rem; line-height: 1.7;">
-                Choose a name. Turn the card for a portrait or a chapter clue. Turn it again for a scene from the books, including glimpses of <em>The Convergence</em>.
-            </p>
-
-            <div class="archive-controls">
-                <button type="button" class="cta-btn btn-gold" id="open-stills" hidden>Explore the scenes</button>
-                <button type="button" id="mist" aria-pressed="true" hidden>Smoke on</button>
-            </div>
-            <label class="lookup" hidden>Find a character
-                <input type="search" id="find-name" placeholder="Search by name" autocomplete="off">
-            </label>
-            <!-- Keyboard-Accessible Group Selector -->
-            <div class="lore-filter-bar" role="group" aria-label="Filter character dossiers by group">
-                <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All</button>
-                <button type="button" class="filter-btn" data-filter="family" aria-pressed="false">Family</button>
-                <button type="button" class="filter-btn" data-filter="guardians-allies" aria-pressed="false">Guardians and Allies</button>
-                <button type="button" class="filter-btn" data-filter="sovereign-hope-paladin" aria-pressed="false">Sovereign Hope and Paladin</button>
-            </div>
-            <div id="lore-filter-status" class="lore-filter-status" aria-live="polite"></div>
-
-            <div class="dossier-grid">
-
-                <!-- BW-01: SAM HOWARDSON (DECRYPTED) -->
-                <div id="bw-01" class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-01: Sam Howardson — The Unexpected Center" data-groups="family">
-                    <div class="card-inner">
-                        <div class="card-face card-front">
-                            <div class="dossier-id">ARCHIVE // BW-01</div>
-                            <h3 class="char-title">Sam Howardson</h3>
-                            <div class="char-designation">The Unexpected Center</div>
-                            <p class="char-summary">
-                                A voicemail can still ruin Sam Howardson’s day. So can a family member who remembers an afternoon differently than he does. Sam grew up knowing the people in Kay’s kitchen. Lately he has questions he can only ask there.
-                            </p>
-                            <p class="char-hook">Pull up a chair at Kay’s.</p>
-                            <div class="card-action">
-                                <span class="desktop-action">Click or press Enter to reveal portrait ↻</span>
-                                <span class="mobile-action">Tap to reveal portrait ↻</span>
-                            </div>
-                        </div>
-                        <div class="card-face card-back">
-                            <img src="portraits/sam%20web%20card.webp" alt="Portrait of Sam Howardson." class="dossier-img" loading="lazy" decoding="async">
-                            <div class="dossier-tag">
-                                <span class="tag-name">Sam Howardson</span>
-                                <span class="tag-status">RENDER: DECRYPTED</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- BW-34: JANET HOWARDSON-LOWEN (DECRYPTED) -->
-                <div id="bw-34" class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-34: Janet Howardson-Lowen — Sam’s Mother" data-groups="family">
-                    <div class="card-inner">
-                        <div class="card-face card-front">
-                            <div class="dossier-id">ARCHIVE // BW-34</div>
-                            <h3 class="char-title">Janet Howardson-Lowen</h3>
-                            <div class="char-designation">Sam’s Mother</div>
-                            <p class="char-summary">
-                                In Janet’s school picture of Sam, his hair is combed and his plaid collar sits straight. In the other picture, he’s small enough to play beside the red chair. Kay and Loyd knew their sister long before anyone called her Sam’s mother.
-                            </p>
-                            <p class="char-hook">Look at the boy in the glasses.</p>
-                            <div class="card-action">
-                                <span class="desktop-action">Click or press Enter to reveal portrait ↻</span>
-                                <span class="mobile-action">Tap to reveal portrait ↻</span>
-                            </div>
-                        </div>
-                        <div class="card-face card-back">
-                            <img src="portraits/Janet.webp" alt="Janet smiles beside two framed childhood photographs of Sam, one in a plaid school shirt and one beside a red chair." class="dossier-img is-full-frame" loading="lazy" decoding="async">
-                            <div class="dossier-tag">
-                                <span class="tag-name">Janet Howardson-Lowen</span>
-                                <span class="tag-status">RENDER: DECRYPTED</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- BW-09: CHARLES HOWARDSON -->
-                <div id="bw-09" class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-09: Charles Howardson — The Builder" data-groups="family">
-                    <div class="card-inner">
-                        <div class="card-face card-front">
-                            <div class="dossier-id">ARCHIVE // BW-09</div>
-                            <h3 class="char-title">Charles Howardson</h3>
-                            <div class="char-designation">The Builder</div>
-                            <p class="char-summary">
-                                Charles made his living as a plumber. Ask around and somebody will remember a job he did, often with Ivory beside him. At Tenkiller, his family still has a place built by those same hands.
-                            </p>
-                            <p class="char-hook">Look at the work he left behind.</p>
-                            <div class="card-action">
-                                <span class="desktop-action">Click or press Enter to turn ↻</span>
-                                <span class="mobile-action">Tap to turn ↻</span>
-                            </div>
-                        </div>
-                        <div class="card-face card-back">
-                            <img class="dossier-img" src="portraits/charles.webp" loading="lazy" decoding="async" alt="Portrait of Charles Howardson">
-                            <div class="dossier-tag">
-                                <span class="tag-name">Charles Howardson</span>
-                                <span class="tag-status">View scene ↻</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- BW-10: PAULINE HOWARDSON -->
-                <div id="bw-10" class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-10: Pauline Howardson — The Keeper of Pages" data-groups="family">
-                    <div class="card-inner">
-                        <div class="card-face card-front">
-                            <div class="dossier-id">ARCHIVE // BW-10</div>
-                            <h3 class="char-title">Pauline Howardson</h3>
-                            <div class="char-designation">The Keeper of Pages</div>
-                            <p class="char-summary">
-                                Pauline kept names, dates and the small particulars of a working life. Her family knows her handwriting well enough to recognize it on the back of an old photograph. Reading the names takes a moment. Placing everybody takes longer.
-                            </p>
-                            <p class="char-hook">Turn the photograph over.</p>
-                            <div class="card-action">
-                                <span class="desktop-action">Click or press Enter to turn ↻</span>
-                                <span class="mobile-action">Tap to turn ↻</span>
-                            </div>
-                        </div>
-                        <div class="card-face card-back">
-                            <img class="dossier-img" src="portraits/pauline.webp" loading="lazy" decoding="async" alt="Portrait of Pauline Howardson">
-                            <div class="dossier-tag">
-                                <span class="tag-name">Pauline Howardson</span>
-                                <span class="tag-status">View scene ↻</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- BW-15: LOYD HOWARDSON (DECRYPTED) -->
-                <div id="bw-15" class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-15: Loyd Howardson — Kay’s Brother" data-groups="family">
-                    <div class="card-inner">
-                        <div class="card-face card-front">
-                            <div class="dossier-id">ARCHIVE // BW-15</div>
-                            <h3 class="char-title">Loyd Howardson</h3>
-                            <div class="char-designation">Kay’s Brother</div>
-                            <p class="char-summary">
-                                Put a cold Dr Pepper in Loyd’s hand and his sister Kay has something to say about it. At Tenkiller, even a soda bottle can get the two of them going. They have had a lifetime to get the timing right.
-                            </p>
-                            <p class="char-hook">Look for the numbers on the bottle.</p>
-                            <div class="card-action">
-                                <span class="desktop-action">Click or press Enter to reveal portrait ↻</span>
-                                <span class="mobile-action">Tap to reveal portrait ↻</span>
-                            </div>
-                        </div>
-                        <div class="card-face card-back">
-                            <img src="portraits/loyd.webp" alt="Loyd in a blue shirt beside his glass Dr Pepper bottle at the kitchen table." class="dossier-img" loading="lazy" decoding="async">
-                            <div class="dossier-tag">
-                                <span class="tag-name">Loyd Howardson</span>
-                                <span class="tag-status">RENDER: DECRYPTED</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- BW-02: KRISHTAN DAUVEE (DECRYPTED) -->
-                <div id="bw-02" class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-02: Krishtan Dauvee — The Keeper of Old Ways" data-groups="family guardians-allies">
-                    <div class="card-inner">
-                        <div class="card-face card-front">
-                            <div class="dossier-id">ARCHIVE // BW-02</div>
-                            <h3 class="char-title">Krishtan Dauvee</h3>
-                            <div class="char-designation">The Keeper of Old Ways</div>
-                            <p class="char-summary">
-                                In New Orleans, Krishtan knows whom he can call and who will come. He turns the rings on his fingers when he’s thinking. Give him a minute and he may decide you’re family enough to hear the answer.
-                            </p>
-                            <p class="char-hook">Watch his hands when the room goes quiet.</p>
-                            <div class="card-action">
-                                <span class="desktop-action">Click or press Enter to reveal portrait ↻</span>
-                                <span class="mobile-action">Tap to reveal portrait ↻</span>
-                            </div>
-                        </div>
-                        <div class="card-face card-back">
-                            <img src="portraits/Krishtan%20web%20card.webp" alt="Krishtan Dauvee Portrait" class="dossier-img" loading="lazy" decoding="async">
-                            <div class="dossier-tag">
-                                <span class="tag-name">Krishtan Dauvee</span>
-                                <span class="tag-status">RENDER: DECRYPTED</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- BW-35: MAMAN CELESTINE DAUVEE (DECRYPTED) -->
-                <div id="bw-35" class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-35: Maman Celestine Dauvee — The Water Whisperer" data-groups="family">
-                    <div class="card-inner">
-                        <div class="card-face card-front">
-                            <div class="dossier-id">ARCHIVE // BW-35</div>
-                            <h3 class="char-title">Maman Celestine Dauvee</h3>
-                            <div class="char-designation">The Water Whisperer</div>
-                            <p class="char-summary">
-                                Long before Krishtan and Marisol, people in New Orleans knew the Dauvee name. At the family cabin, Maman Celestine kneels to mend the ashline, white dust caught in the creases of her fingers. She learned the work from her ancestors and taught it to her son, Krishtan.
-                            </p>
-                            <p class="char-hook">“Never turn down food from family.”</p>
-                            <div class="card-action">
-                                <span class="desktop-action">Click or press Enter to reveal portrait ↻</span>
-                                <span class="mobile-action">Tap to reveal portrait ↻</span>
-                            </div>
-                        </div>
-                        <div class="card-face card-back">
-                            <img src="portraits/celestine.webp" alt="Celestine lays bone ash around the cabin. Worn bone-white prayer beads hang close together, with a cracked pale-green bead above a short beaded drop." class="dossier-img" loading="lazy" decoding="async">
-                            <div class="dossier-tag">
-                                <span class="tag-name">Maman Celestine Dauvee</span>
-                                <span class="tag-status">RENDER: DECRYPTED</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- BW-07: MARISOL DAUVEE (DECRYPTED) -->
-                <div id="bw-07" class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-07: Marisol Dauvee — The Dauvee Seeker" data-groups="family">
-                    <div class="card-inner">
-                        <div class="card-face card-front">
-                            <div class="dossier-id">ARCHIVE // BW-07</div>
-                            <h3 class="char-title">Marisol Dauvee</h3>
-                            <div class="char-designation">The Dauvee Seeker</div>
-                            <p class="char-summary">
-                                Marisol comes home to New Orleans from England with one question. Where is her mother, Leontine? The name on a photograph means something different when it belongs to the woman you have crossed an ocean to find.
-                            </p>
-                            <p class="char-hook">Start with her mother’s name.</p>
-                            <div class="card-action">
-                                <span class="desktop-action">Click or press Enter to reveal portrait ↻</span>
-                                <span class="mobile-action">Tap to reveal portrait ↻</span>
-                            </div>
-                        </div>
-                        <div class="card-face card-back">
-                            <img src="portraits/marisol.webp" alt="Marisol Dauvee Portrait" class="dossier-img" loading="lazy" decoding="async">
-                            <div class="dossier-tag">
-                                <span class="tag-name">Marisol Dauvee</span>
-                                <span class="tag-status">RENDER: DECRYPTED</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- BW-18: LEONTINE DAUVEE (DECRYPTED) -->
-                <div id="bw-18" class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-18: Leontine Dauvee — Marisol’s Mother" data-groups="family">
-                    <div class="card-inner">
-                        <div class="card-face card-front">
-                            <div class="dossier-id">ARCHIVE // BW-18</div>
-                            <h3 class="char-title">Leontine Dauvee</h3>
-                            <div class="char-designation">Marisol’s Mother</div>
-                            <p class="char-summary">
-                                Leontine Dauvee is Marisol’s mother and sister to Ivory and Celestine. She has a place in the family’s 1962 New Orleans photograph. Marisol has come home from England to find her.
-                            </p>
-                            <p class="char-hook">Look for her among the Dauvees.</p>
-                            <div class="card-action">
-                                <span class="desktop-action">Click or press Enter to reveal portrait ↻</span>
-                                <span class="mobile-action">Tap to reveal portrait ↻</span>
-                            </div>
-                        </div>
-                        <div class="card-face card-back">
-                            <img src="portraits/Leontine.webp" alt="Portrait of Leontine Dauvee." class="dossier-img" loading="lazy" decoding="async">
-                            <div class="dossier-tag">
-                                <span class="tag-name">Leontine Dauvee</span>
-                                <span class="tag-status">RENDER: DECRYPTED</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- BW-17: IVORY DAUVEE -->
-                <div id="bw-17" class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-17: Ivory Dauvee — The Family on the Wall" data-groups="family">
-                    <div class="card-inner">
-                        <div class="card-face card-front">
-                            <div class="dossier-id">ARCHIVE // BW-17</div>
-                            <h3 class="char-title">Ivory Dauvee</h3>
-                            <div class="char-designation">The Family on the Wall</div>
-                            <p class="char-summary">
-                                Sam remembers Ivory working alongside his grandfather Charles. Kay keeps a photograph of Ivory on her wall. Anyone who knew his sister Leontine might pause in front of it a little longer.
-                            </p>
-                            <p class="char-hook">There’s a family resemblance.</p>
-                            <div class="card-action">
-                                <span class="desktop-action">Click or press Enter to turn ↻</span>
-                                <span class="mobile-action">Tap to turn ↻</span>
-                            </div>
-                        </div>
-                        <div class="card-face card-back">
-                            <div class="chapter-clue"><img loading="lazy" src="media/convergence.webp" alt="The Convergence"><small>Chapter 11</small><strong>The Caddy</strong></div>
-                            <div class="dossier-tag">
-                                <span class="tag-name">Ivory Dauvee</span>
-                                <span class="tag-status">View scene ↻</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- BW-32: AMA DAUVEE (DECRYPTED) -->
-                <div id="bw-32" class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-32: Ama Dauvee — The First Flame Keeper" data-groups="family">
-                    <div class="card-inner">
-                        <div class="card-face card-front">
-                            <div class="dossier-id">ARCHIVE // BW-32</div>
-                            <h3 class="char-title">Ama Dauvee</h3>
-                            <div class="char-designation">The First Flame Keeper</div>
-                            <p class="char-summary">
-                                Deep beneath the family shop in New Orleans, a green candle burns without heat or smoke. Marisol knows who first lit that flame in the 1700s. Her ancestor Ama carried the old knowledge in her songs.
-                            </p>
-                            <p class="char-hook">Ask Marisol who lit the candle.</p>
-                            <div class="card-action">
-                                <span class="desktop-action">Click or press Enter to reveal portrait ↻</span>
-                                <span class="mobile-action">Tap to reveal portrait ↻</span>
-                            </div>
-                        </div>
-                        <div class="card-face card-back">
-                            <img src="portraits/ama.webp" alt="A worn sepia print of Ama Dauvee in a wrapped headcloth and crossed shawl." class="dossier-img is-full-frame" loading="lazy" decoding="async">
-                            <div class="dossier-tag">
-                                <span class="tag-name">Ama Dauvee</span>
-                                <span class="tag-status">RENDER: DECRYPTED</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- BW-08: KAY GRIMHOLD (DECRYPTED) -->
-                <div id="bw-08" class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-08: Kay Grimhold — The Quiet Witness" data-groups="family">
-                    <div class="card-inner">
-                        <div class="card-face card-front">
-                            <div class="dossier-id">ARCHIVE // BW-08</div>
-                            <h3 class="char-title">Kay Grimhold</h3>
-                            <div class="char-designation">The Quiet Witness</div>
-                            <p class="char-summary">
-                                Kay can fit another guest at the table in her Muskogee ranch house. She knows who should sit together, who needs room to get up, and when to pass the bread and let a silence stand. Her family comes back to that table.
-                            </p>
-                            <p class="char-hook">Kay will make room.</p>
-                            <div class="card-action">
-                                <span class="desktop-action">Click or press Enter to reveal portrait ↻</span>
-                                <span class="mobile-action">Tap to reveal portrait ↻</span>
-                            </div>
-                        </div>
-                        <div class="card-face card-back">
-                            <img src="portraits/Kay%20webcard.webp" alt="Portrait of Kay Grimhold." class="dossier-img" loading="lazy" decoding="async">
-                            <div class="dossier-tag">
-                                <span class="tag-name">Kay Grimhold</span>
-                                <span class="tag-status">RENDER: DECRYPTED</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- BW-16: STELLAN GRIMHOLD -->
-                <div id="bw-16" class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-16: Stellan Grimhold — The Carpenter" data-groups="family">
-                    <div class="card-inner">
-                        <div class="card-face card-front">
-                            <div class="dossier-id">ARCHIVE // BW-16</div>
-                            <h3 class="char-title">Stellan Grimhold</h3>
-                            <div class="char-designation">The Carpenter</div>
-                            <p class="char-summary">
-                                Audrey, Luke and Celine know their father’s work. A piece of wood Stellan fitted into place can tell them exactly whose hands were there, even when they have a hard time finding the words to ask him about it.
-                            </p>
-                            <p class="char-hook">His children know where to look.</p>
-                            <div class="card-action">
-                                <span class="desktop-action">Click or press Enter to turn ↻</span>
-                                <span class="mobile-action">Tap to turn ↻</span>
-                            </div>
-                        </div>
-                        <div class="card-face card-back">
-                            <div class="chapter-clue"><img loading="lazy" src="media/awakening-400.webp" alt="The Awakening"><small>Chapter 30</small><strong>The Bait</strong></div>
-                            <div class="dossier-tag">
-                                <span class="tag-name">Stellan Grimhold</span>
-                                <span class="tag-status">View scene ↻</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- BW-03: CELINE GRIMHOLD (DECRYPTED) -->
-                <div id="bw-03" class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-03: Celine Grimhold — The Questioning Spirit" data-groups="family">
-                    <div class="card-inner">
-                        <div class="card-face card-front">
-                            <div class="dossier-id">ARCHIVE // BW-03</div>
-                            <h3 class="char-title">Celine Grimhold</h3>
-                            <div class="char-designation">The Questioning Spirit</div>
-                            <p class="char-summary">
-                                Celine can spend an afternoon in the Muskogee library on a question somebody else would have dropped at lunch. It gets more complicated when the people who might know the answer are sitting across from her at supper.
-                            </p>
-                            <p class="char-hook">She has one more question.</p>
-                            <div class="card-action">
-                                <span class="desktop-action">Click or press Enter to reveal portrait ↻</span>
-                                <span class="mobile-action">Tap to reveal portrait ↻</span>
-                            </div>
-                        </div>
-                        <div class="card-face card-back">
-                            <img src="portraits/celine.webp" alt="Celine Grimhold Portrait" class="dossier-img" loading="lazy" decoding="async">
-                            <div class="dossier-tag">
-                                <span class="tag-name">Celine Grimhold</span>
-                                <span class="tag-status">RENDER: DECRYPTED</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- BW-04: LUKE GRIMHOLD (DECRYPTED) -->
-                <div id="bw-04" class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-04: Luke Grimhold — The Steadfast Protector" data-groups="family">
-                    <div class="card-inner">
-                        <div class="card-face card-front">
-                            <div class="dossier-id">ARCHIVE // BW-04</div>
-                            <h3 class="char-title">Luke Grimhold</h3>
-                            <div class="char-designation">The Steadfast Protector</div>
-                            <p class="char-summary">
-                                Luke is a carpenter. Before he steps into a building, he prays for the eyes to see what’s actually there. His family knows the same man will drive a long way when one of them needs him.
-                            </p>
-                            <p class="char-hook">Ask Luke what’s carrying the weight.</p>
-                            <div class="card-action">
-                                <span class="desktop-action">Click or press Enter to reveal portrait ↻</span>
-                                <span class="mobile-action">Tap to reveal portrait ↻</span>
-                            </div>
-                        </div>
-                        <div class="card-face card-back">
-                            <img src="portraits/luke%20card.webp" alt="Luke Grimhold Portrait" class="dossier-img" loading="lazy" decoding="async">
-                            <div class="dossier-tag">
-                                <span class="tag-name">Luke Grimhold</span>
-                                <span class="tag-status">RENDER: DECRYPTED</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- BW-05: AUDREY THORNE -->
-                <div id="bw-05" class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-05: Audrey Thorne — The Guardian of Faith" data-groups="family">
-                    <div class="card-inner">
-                        <div class="card-face card-front">
-                            <div class="dossier-id">ARCHIVE // BW-05</div>
-                            <h3 class="char-title">Audrey Thorne</h3>
-                            <div class="char-designation">The Guardian of Faith</div>
-                            <p class="char-summary">
-                                Audrey knows how Margaret takes a joke and which chair will be easiest for her to get out of. Years of church and friendship have taught her to notice such things. She listens closely when someone offers to take care of them for her.
-                            </p>
-                            <p class="char-hook">There’s a place beside Audrey.</p>
-                            <div class="card-action">
-                                <span class="desktop-action">Click or press Enter to turn ↻</span>
-                                <span class="mobile-action">Tap to turn ↻</span>
-                            </div>
-                        </div>
-                        <div class="card-face card-back">
-                            <div class="chapter-clue"><img loading="lazy" src="media/awakening-400.webp" alt="The Awakening"><small>Chapter 3</small><strong>Veil Lightning</strong></div>
-                            <div class="dossier-tag">
-                                <span class="tag-name">Audrey Thorne</span>
-                                <span class="tag-status">View scene ↻</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- BW-06: HAROLD “HAL” THORNE -->
-                <div id="bw-06" class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-06: Harold “Hal” Thorne — The Grounded Observer" data-groups="family">
-                    <div class="card-inner">
-                        <div class="card-face card-front">
-                            <div class="dossier-id">ARCHIVE // BW-06</div>
-                            <h3 class="char-title">Harold “Hal” Thorne</h3>
-                            <div class="char-designation">The Grounded Observer</div>
-                            <p class="char-summary">
-                                Hal has spent plenty of Sundays handing out bulletins at the church door. From there he can see who comes in together, who needs a hand, and whose truck has pulled into the lot. He remembers details long after the service ends.
-                            </p>
-                            <p class="char-hook">Take a look from Hal’s end of the room.</p>
-                            <div class="card-action">
-                                <span class="desktop-action">Click or press Enter to turn ↻</span>
-                                <span class="mobile-action">Tap to turn ↻</span>
-                            </div>
-                        </div>
-                        <div class="card-face card-back">
-                            <div class="chapter-clue"><img loading="lazy" src="media/awakening-400.webp" alt="The Awakening"><small>Chapter 20</small><strong>Gooseneck Morning</strong></div>
-                            <div class="dossier-tag">
-                                <span class="tag-name">Harold “Hal” Thorne</span>
-                                <span class="tag-status">View scene ↻</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- BW-19: JAKE (DECRYPTED) -->
-                <div id="bw-19" class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-19: Jake — The Quiet Watchman" data-groups="guardians-allies">
-                    <div class="card-inner">
-                        <div class="card-face card-front">
-                            <div class="dossier-id">ARCHIVE // BW-19</div>
-                            <h3 class="char-title">Jake</h3>
-                            <div class="char-designation">The Quiet Watchman</div>
-                            <p class="char-summary">
-                                Jake was a college football star and made the Saints practice squad. He can still clear a counter in one leap. When Jake got hurt, Krishtan took care of his family. These days, when Krishtan needs someone beside him, Jake is already there.
-                            </p>
-                            <p class="char-hook">Watch who relaxes when Jake arrives.</p>
-                            <div class="card-action">
-                                <span class="desktop-action">Click or press Enter to reveal portrait ↻</span>
-                                <span class="mobile-action">Tap to reveal portrait ↻</span>
-                            </div>
-                        </div>
-                        <div class="card-face card-back">
-                            <img src="portraits/jake.webp" alt="Jake stands outside a Quarter shop in a tailored charcoal suit, an unlit cigarette at the corner of his mouth." class="dossier-img" loading="lazy" decoding="async">
-                            <div class="dossier-tag">
-                                <span class="tag-name">Jake</span>
-                                <span class="tag-status">RENDER: DECRYPTED</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- BW-20: DOMINIC “DOM” (DECRYPTED) -->
-                <div id="bw-20" class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-20: Dominic “Dom” — The Familiar Face" data-groups="guardians-allies">
-                    <div class="card-inner">
-                        <div class="card-face card-front">
-                            <div class="dossier-id">ARCHIVE // BW-20</div>
-                            <h3 class="char-title">Dominic “Dom”</h3>
-                            <div class="char-designation">The Familiar Face</div>
-                            <p class="char-summary">
-                                Krishtan took Dom under his wing after Katrina. These days Dom can walk into a room of strangers beside him and have somebody laughing before the introductions are through. He can tell the umbrella story at supper and still catch the small nod Jake gives him from the door.
-                            </p>
-                            <p class="char-hook">It’s worth hearing the way Dom tells it.</p>
-                            <div class="card-action">
-                                <span class="desktop-action">Click or press Enter to reveal portrait ↻</span>
-                                <span class="mobile-action">Tap to reveal portrait ↻</span>
-                            </div>
-                        </div>
-                        <div class="card-face card-back">
-                            <img src="portraits/dom.webp" alt="Dom grins in a patterned navy suit at a French Quarter doorway. A sliver of leather shows inside his jacket." class="dossier-img" loading="lazy" decoding="async">
-                            <div class="dossier-tag">
-                                <span class="tag-name">Dominic “Dom”</span>
-                                <span class="tag-status">RENDER: DECRYPTED</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- BW-21: BROTHER JAMES (DECRYPTED) -->
-                <div id="bw-21" class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-21: Brother James — The Cathedral Watchman" data-groups="guardians-allies">
-                    <div class="card-inner">
-                        <div class="card-face card-front">
-                            <div class="dossier-id">ARCHIVE // BW-21</div>
-                            <h3 class="char-title">Brother James</h3>
-                            <div class="char-designation">The Cathedral Watchman</div>
-                            <p class="char-summary">
-                                A snapped line left a pale scar across James’s right palm. In the cathedral, he runs that hand along the stone. Crosses hang at his neck and wrists. If James has something to say, a single word often does the work.
-                            </p>
-                            <p class="char-hook">He knows that wall by touch.</p>
-                            <div class="card-action">
-                                <span class="desktop-action">Click or press Enter to reveal portrait ↻</span>
-                                <span class="mobile-action">Tap to reveal portrait ↻</span>
-                            </div>
-                        </div>
-                        <div class="card-face card-back">
-                            <img src="portraits/brotherjames.webp" alt="Brother James stands in a chapel holding a worn ledger, crosses at his neck and wrists." class="dossier-img" loading="lazy" decoding="async">
-                            <div class="dossier-tag">
-                                <span class="tag-name">Brother James</span>
-                                <span class="tag-status">RENDER: DECRYPTED</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- BW-22: LEONARD “LEO” MACGWYRE (DECRYPTED) -->
-                <div id="bw-22" class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-22: Leonard “Leo” Macgwyre — The Keeper of the Watch" data-groups="guardians-allies">
-                    <div class="card-inner">
-                        <div class="card-face card-front">
-                            <div class="dossier-id">ARCHIVE // BW-22</div>
-                            <h3 class="char-title">Leonard “Leo” Macgwyre</h3>
-                            <div class="char-designation">The Keeper of the Watch</div>
-                            <p class="char-summary">
-                                Brother Leo grows peppers in his Atlanta window. At the desk beside them, his research ranges across thousands of years of history. When someone comes to him with a question, he marks his place and lets them finish. Brother James knows the value of that pause.
-                            </p>
-                            <p class="char-hook">Pull up a chair in Atlanta.</p>
-                            <div class="card-action">
-                                <span class="desktop-action">Click or press Enter to reveal portrait ↻</span>
-                                <span class="mobile-action">Tap to reveal portrait ↻</span>
-                            </div>
-                        </div>
-                        <div class="card-face card-back">
-                            <img src="portraits/leo.webp" alt="Long-haired and bearded, Leo wears a charcoal cloak over a blue robe and holds his place in an atlas beside a window of ripening peppers." class="dossier-img is-full-frame" loading="lazy" decoding="async">
-                            <div class="dossier-tag">
-                                <span class="tag-name">Leonard “Leo” Macgwyre</span>
-                                <span class="tag-status">RENDER: DECRYPTED</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- BW-23: SISTER MARIE DU CHÊNE (DECRYPTED) -->
-                <div id="bw-23" class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-23: Sister Marie du Chêne — The Woman in Lyon" data-groups="guardians-allies">
-                    <div class="card-inner">
-                        <div class="card-face card-front">
-                            <div class="dossier-id">ARCHIVE // BW-23</div>
-                            <h3 class="char-title">Sister Marie du Chêne</h3>
-                            <div class="char-designation">The Woman in Lyon</div>
-                            <p class="char-summary">
-                                Sam knows Sister Marie by the silver braid over her shoulder and the gold spirals on her indigo habit. Her hands have a carpenter’s calluses. When his breath catches, she lifts one hand and waits for him to find the count again.
-                            </p>
-                            <p class="char-hook">Take the next breath with her.</p>
-                            <div class="card-action">
-                                <span class="desktop-action">Click or press Enter to reveal portrait ↻</span>
-                                <span class="mobile-action">Tap to reveal portrait ↻</span>
-                            </div>
-                        </div>
-                        <div class="card-face card-back">
-                            <img src="portraits/sistermarie.webp" alt="Sister Marie du Chêne Portrait" class="dossier-img" loading="lazy" decoding="async">
-                            <div class="dossier-tag">
-                                <span class="tag-name">Sister Marie du Chêne</span>
-                                <span class="tag-status">RENDER: DECRYPTED</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- BW-24: GRIFFIN BLACK -->
-                <div id="bw-24" class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-24: Griffin Black — The Soulmancer" data-groups="guardians-allies">
-                    <div class="card-inner">
-                        <div class="card-face card-front">
-                            <div class="dossier-id">ARCHIVE // BW-24</div>
-                            <h3 class="char-title">Griffin Black</h3>
-                            <div class="char-designation">The Soulmancer</div>
-                            <p class="char-summary">
-                                Griffin keeps a little vial of holy water close to hand. The Texan has spent years studying what it means to offer healing, and he takes his time before he reaches for somebody. Sister Marie knows what that gesture asks of him.
-                            </p>
-                            <p class="char-hook">Watch what he does with his hands.</p>
-                            <div class="card-action">
-                                <span class="desktop-action">Click or press Enter to turn ↻</span>
-                                <span class="mobile-action">Tap to turn ↻</span>
-                            </div>
-                        </div>
-                        <div class="card-face card-back">
-                            <img class="dossier-img" src="portraits/griffin.webp" loading="lazy" decoding="async" alt="Portrait of Griffin">
-                            <div class="dossier-tag">
-                                <span class="tag-name">Griffin Black</span>
-                                <span class="tag-status">View scene ↻</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- BW-25: WARREN CLAY -->
-                <div id="bw-25" class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-25: Warren Clay — The Trueward" data-groups="guardians-allies">
-                    <div class="card-inner">
-                        <div class="card-face card-front">
-                            <div class="dossier-id">ARCHIVE // BW-25</div>
-                            <h3 class="char-title">Warren Clay</h3>
-                            <div class="char-designation">The Trueward</div>
-                            <p class="char-summary">
-                                Warren gives a stranger a moment of his full attention. People who work beside him have learned to give him that moment, too. In a room where everyone is already certain what they see, his judgment carries weight.
-                            </p>
-                            <p class="char-hook">Give him a moment to look.</p>
-                            <div class="card-action">
-                                <span class="desktop-action">Click or press Enter to turn ↻</span>
-                                <span class="mobile-action">Tap to turn ↻</span>
-                            </div>
-                        </div>
-                        <div class="card-face card-back">
-                            <img class="dossier-img" src="portraits/warren.webp" loading="lazy" decoding="async" alt="Portrait of Warren">
-                            <div class="dossier-tag">
-                                <span class="tag-name">Warren Clay</span>
-                                <span class="tag-status">View scene ↻</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- BW-28: EMILY BROSSE (DECRYPTED) -->
-                <div id="bw-28" class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-28: Emily Brosse — The Church Kitchen" data-groups="guardians-allies">
-                    <div class="card-inner">
-                        <div class="card-face card-front">
-                            <div class="dossier-id">ARCHIVE // BW-28</div>
-                            <h3 class="char-title">Emily Brosse</h3>
-                            <div class="char-designation">The Church Kitchen</div>
-                            <p class="char-summary">
-                                On Thursdays Emily delivers meals from the fellowship kitchen. When she visits Margaret, she brings chicken and rice soup in a quart jar, with a proper spoon. Audrey offers her the good chair. Emily takes the hard one.
-                            </p>
-                            <p class="char-hook">Emily stays for the visit.</p>
-                            <div class="card-action">
-                                <span class="desktop-action">Click or press Enter to reveal portrait ↻</span>
-                                <span class="mobile-action">Tap to reveal portrait ↻</span>
-                            </div>
-                        </div>
-                        <div class="card-face card-back">
-                            <img src="portraits/emily.webp" alt="Emily stands in a fellowship kitchen with a towel-wrapped jar in her cooler." class="dossier-img" loading="lazy" decoding="async">
-                            <div class="dossier-tag">
-                                <span class="tag-name">Emily Brosse</span>
-                                <span class="tag-status">RENDER: DECRYPTED</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- BW-29: MARGARET HOLLINS (DECRYPTED) -->
-                <div id="bw-29" class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-29: Margaret Hollins — The Thursday Reader" data-groups="guardians-allies">
-                    <div class="card-inner">
-                        <div class="card-face card-front">
-                            <div class="dossier-id">ARCHIVE // BW-29</div>
-                            <h3 class="char-title">Margaret Hollins</h3>
-                            <div class="char-designation">The Thursday Reader</div>
-                            <p class="char-summary">
-                                On Thursdays Margaret reads to second graders. She’ll take on a teenager over a Scripture trivia answer, beat a friend at gin rummy, and send him home with half a pound cake. Audrey could tell you which of her jokes is coming and still laugh.
-                            </p>
-                            <p class="char-hook">Ask her about Mount Horeb.</p>
-                            <div class="card-action">
-                                <span class="desktop-action">Click or press Enter to reveal portrait ↻</span>
-                                <span class="mobile-action">Tap to reveal portrait ↻</span>
-                            </div>
-                        </div>
-                        <div class="card-face card-back">
-                            <img src="portraits/margaret.webp" alt="Margaret in a yarn hat deals a card beside a window." class="dossier-img" loading="lazy" decoding="async">
-                            <div class="dossier-tag">
-                                <span class="tag-name">Margaret Hollins</span>
-                                <span class="tag-status">RENDER: DECRYPTED</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- BW-31: REGGIE WESTLEY -->
-                <div id="bw-31" class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-31: Reggie Westley — The Man from Shreveport" data-groups="guardians-allies">
-                    <div class="card-inner">
-                        <div class="card-face card-front">
-                            <div class="dossier-id">ARCHIVE // BW-31</div>
-                            <h3 class="char-title">Reggie Westley</h3>
-                            <div class="char-designation">The Man from Shreveport</div>
-                            <p class="char-summary">
-                                Reggie has a place among the people Krishtan knows in Louisiana. Spend enough time with a man and you remember small things about him, right down to the care he took fixing a coffeepot handle so nobody would scald a hand.
-                            </p>
-                            <p class="char-hook">Somebody remembers who fixed it.</p>
-                            <div class="card-action">
-                                <span class="desktop-action">Click or press Enter to turn ↻</span>
-                                <span class="mobile-action">Tap to turn ↻</span>
-                            </div>
-                        </div>
-                        <div class="card-face card-back">
-                            <div class="chapter-clue"><img loading="lazy" src="media/convergence.webp" alt="The Convergence"><small>Chapter 31</small><strong>The Gathering</strong></div>
-                            <div class="dossier-tag">
-                                <span class="tag-name">Reggie Westley</span>
-                                <span class="tag-status">View scene ↻</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- BW-11: JAMES BROWNLOW (DECRYPTED) -->
-                <div id="bw-11" class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-11: James Brownlow — The Voice of Sovereign Hope" data-groups="sovereign-hope-paladin">
-                    <div class="card-inner">
-                        <div class="card-face card-front">
-                            <div class="dossier-id">ARCHIVE // BW-11</div>
-                            <h3 class="char-title">James Brownlow</h3>
-                            <div class="char-designation">The Voice of Sovereign Hope</div>
-                            <p class="char-summary">
-                                From a pulpit in Tulsa, James Brownlow can make a crowded sanctuary feel like a conversation meant for one person. His invitations travel well beyond the church doors. He has a way of making an answer feel personal, too.
-                            </p>
-                            <p class="char-hook">Listen for the invitation.</p>
-                            <div class="card-action">
-                                <span class="desktop-action">Click or press Enter to reveal portrait ↻</span>
-                                <span class="mobile-action">Tap to reveal portrait ↻</span>
-                            </div>
-                        </div>
-                        <div class="card-face card-back">
-                            <img src="portraits/brownlow.webp" alt="Portrait of James Brownlow." class="dossier-img" loading="lazy" decoding="async">
-                            <div class="dossier-tag">
-                                <span class="tag-name">James Brownlow</span>
-                                <span class="tag-status">RENDER: DECRYPTED</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- BW-33: ERAK ESTRUADA (DECRYPTED) -->
-                <div id="bw-33" class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-33: Erak Estruada — The Signal Architect" data-groups="sovereign-hope-paladin">
-                    <div class="card-inner">
-                        <div class="card-face card-front">
-                            <div class="dossier-id">ARCHIVE // BW-33</div>
-                            <h3 class="char-title">Erak Estruada</h3>
-                            <div class="char-designation">The Signal Architect</div>
-                            <p class="char-summary">
-                                Erak keeps watch over the signal feeds at Paladin Trust. Most nights the traces barely move. His colleagues trust him to notice when one does. They take it for granted that he’ll tell them.
-                            </p>
-                            <p class="char-hook">What would Erak say for himself?</p>
-                            <div class="card-action">
-                                <span class="desktop-action">Click or press Enter to reveal portrait ↻</span>
-                                <span class="mobile-action">Tap to reveal portrait ↻</span>
-                            </div>
-                        </div>
-                        <div class="card-face card-back">
-                            <img src="portraits/Erik.webp" alt="Erak watches signal traces at his workstation, blue monitor light reflected in his glasses." class="dossier-img" loading="lazy" decoding="async">
-                            <div class="dossier-tag">
-                                <span class="tag-name">Erak Estruada</span>
-                                <span class="tag-status">RENDER: DECRYPTED</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- BW-12: GAYLAND HYLAND (DECRYPTED) -->
-                <div id="bw-12" class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-12: Gayland Hyland — The Man Behind the Glass" data-groups="sovereign-hope-paladin">
-                    <div class="card-inner">
-                        <div class="card-face card-front">
-                            <div class="dossier-id">ARCHIVE // BW-12</div>
-                            <h3 class="char-title">Gayland Hyland</h3>
-                            <div class="char-designation">The Man Behind the Glass</div>
-                            <p class="char-summary">
-                                Gayland Hyland does his work away from the pulpit. Behind glass, he studies the human body with a craftsman’s patience. He understands that work as service to God.
-                            </p>
-                            <p class="char-hook">What would Hyland call a miracle?</p>
-                            <div class="card-action">
-                                <span class="desktop-action">Click or press Enter to reveal portrait ↻</span>
-                                <span class="mobile-action">Tap to reveal portrait ↻</span>
-                            </div>
-                        </div>
-                        <div class="card-face card-back">
-                            <img src="portraits/Hyland.webp" alt="Portrait of Gayland Hyland." class="dossier-img" loading="lazy" decoding="async">
-                            <div class="dossier-tag">
-                                <span class="tag-name">Gayland Hyland</span>
-                                <span class="tag-status">RENDER: DECRYPTED</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- BW-13: EZEKIEL SMITH (DECRYPTED) -->
-                <div id="bw-13" class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-13: Ezekiel Smith — The Covenant Steward" data-groups="sovereign-hope-paladin">
-                    <div class="card-inner">
-                        <div class="card-face card-front">
-                            <div class="dossier-id">ARCHIVE // BW-13</div>
-                            <h3 class="char-title">Ezekiel Smith</h3>
-                            <div class="char-designation">The Covenant Steward</div>
-                            <p class="char-summary">
-                                A ministry document in Tulsa can pass through many hands. Ezekiel Smith knows who wrote it, where the signature belongs, and which line a hurried reader is likely to skip. He is courteous while he waits.
-                            </p>
-                            <p class="char-hook">Read it once more before you sign.</p>
-                            <div class="card-action">
-                                <span class="desktop-action">Click or press Enter to reveal portrait ↻</span>
-                                <span class="mobile-action">Tap to reveal portrait ↻</span>
-                            </div>
-                        </div>
-                        <div class="card-face card-back">
-                            <img src="portraits/ezekiel.webp" alt="Portrait of Ezekiel Smith." class="dossier-img" loading="lazy" decoding="async">
-                            <div class="dossier-tag">
-                                <span class="tag-name">Ezekiel Smith</span>
-                                <span class="tag-status">RENDER: DECRYPTED</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- BW-26: DR. NILES CAVENDISH (DECRYPTED) -->
-                <div id="bw-26" class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-26: Dr. Niles Cavendish — The Field Harmonics Lead" data-groups="sovereign-hope-paladin">
-                    <div class="card-inner">
-                        <div class="card-face card-front">
-                            <div class="dossier-id">ARCHIVE // BW-26</div>
-                            <h3 class="char-title">Dr. Niles Cavendish</h3>
-                            <div class="char-designation">The Field Harmonics Lead</div>
-                            <p class="char-summary">
-                                At Paladin Trust, Cavendish follows signals most people never know they leave. When a reading vanishes from the screen, he wants to know what occupied that patch of quiet a moment earlier.
-                            </p>
-                            <p class="char-hook">How long has it been quiet?</p>
-                            <div class="card-action">
-                                <span class="desktop-action">Click or press Enter to reveal portrait ↻</span>
-                                <span class="mobile-action">Tap to reveal portrait ↻</span>
-                            </div>
-                        </div>
-                        <div class="card-face card-back">
-                            <img src="portraits/Cavendish.webp" alt="Portrait of Dr. Niles Cavendish." class="dossier-img" loading="lazy" decoding="async">
-                            <div class="dossier-tag">
-                                <span class="tag-name">Dr. Niles Cavendish</span>
-                                <span class="tag-status">RENDER: DECRYPTED</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- BW-30: CHRIS BROSSE (DECRYPTED) -->
-                <div id="bw-30" class="dossier-card" tabindex="0" role="button" aria-label="ARCHIVE BW-30: Chris Brosse — The Man from Stone & Sheaf" data-groups="sovereign-hope-paladin">
-                    <div class="card-inner">
-                        <div class="card-face card-front">
-                            <div class="dossier-id">ARCHIVE // BW-30</div>
-                            <h3 class="char-title">Chris Brosse</h3>
-                            <div class="char-designation">The Man from Stone &amp; Sheaf</div>
-                            <p class="char-summary">
-                                Chris can spread a set of plans across a tailgate and tell a man how many weeks they’ll keep a crew working. His company renovates churches and older homes and builds new sanctuaries on a much larger scale. Luke knows what winter work is worth.
-                            </p>
-                            <p class="char-hook">Look for the wheat sheaf on the door.</p>
-                            <div class="card-action">
-                                <span class="desktop-action">Click or press Enter to reveal portrait ↻</span>
-                                <span class="mobile-action">Tap to reveal portrait ↻</span>
-                            </div>
-                        </div>
-                        <div class="card-face card-back">
-                            <img src="portraits/chris.webp" alt="Chris leans against a white Stone & Sheaf truck with church plans in hand." class="dossier-img" loading="lazy" decoding="async">
-                            <div class="dossier-tag">
-                                <span class="tag-name">Chris Brosse</span>
-                                <span class="tag-status">RENDER: DECRYPTED</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- AUTHOR SECTION -->
-    <dialog id="theater" aria-labelledby="still-name">
-        <form method="dialog"><button aria-label="Close scene">Close ×</button></form>
-        <div class="still-frame"><img alt="" id="still"></div>
-        <div class="still-info" aria-live="polite">
-            <span id="still-chapter"></span>
-            <h3 id="still-name"></h3>
-            <p id="still-description"></p>
-            <div id="family-sample" hidden>
-                <button id="switch-still" type="button">Show portrait</button>
-                <label for="chapter-audio">Hear this passage · The Awakening</label>
-                <audio id="chapter-audio" controls preload="none"></audio>
-            </div>
-            <a id="still-book" href="#awakening"></a>
-        </div>
-        <div class="still-controls">
-            <button type="button" id="back-still" aria-label="Previous scene">← Prev</button>
-            <span id="still-count"></span>
-            <button type="button" id="next-still" aria-label="Next scene">Next →</button>
-        </div>
-    </dialog>
     <section id="author" class="section">
         <div class="container">
-            <h2>The Architect</h2>
+            <h2>About the author</h2>
             <div class="author-wrapper">
                 <img src="media/orion.webp" alt="Orion R. Veil" class="author-photo" width="250" height="250" loading="lazy" decoding="async">
                 <div class="author-info">
                     <h3>Orion R. Veil</h3>
                     <p style="color: var(--soft-gold); font-family: 'Cinzel', serif; letter-spacing: 1px; margin-bottom: 0.8rem;">Distinguished Author — International Impact Book Awards</p>
-                    <p>Orion R. Veil writes at the intersection of forgotten history and cosmic terror. Drawing from ancient mythos, esoteric traditions, and the shadows of modern reality, Veil’s work invites readers to question what is myth, and what is memory.</p>
-                    <p>To receive automatic updates on upcoming releases across the series expansion, connect via the official author profiles below.</p>
+                    <p>Orion R. Veil writes The Bloodline Watchers, a supernatural thriller series about family, inherited memory and the secrets buried in New Orleans.</p><a class="book-path" href="/orion-r-veil/">Meet Orion R. Veil →</a>
                 </div>
             </div>
         </div>
@@ -2668,21 +1548,41 @@
         <div class="container">
             <div class="newsletter-card">
                 <h3>The Watcher Dispatch</h3>
-                <p>Enter your transmission address to request clearance for preorder and retailer launch alerts, confidential lore drops, early cover reveals, and priority updates for <strong>Book Three: The Convergence</strong>.</p>
-                
-                <form class="newsletter-form" id="watcher-dispatch-form" onsubmit="submitWatcherDispatch(event)">
+                <p>Get release news for <em>The Convergence</em>, new excerpts and notes from Orion R. Veil by email.</p>
+
+                <form method="post" class="newsletter-form" id="watcher-dispatch-form" onsubmit="submitWatcherDispatch(event)">
                     <input type="hidden" name="access_key" value="4e33495e-8a2e-4270-bff3-40af101ef5e0">
                     <input type="hidden" name="subject" value="New Subscriber: The Watcher Dispatch">
                     <input type="hidden" name="from_name" value="The Bloodline Watchers™ Hub">
-                    <input type="email" name="email" class="newsletter-input" placeholder="Enter your email address..." required autocomplete="email">
-                    <button type="submit" id="dispatch-btn" class="cta-btn btn-primary-gold">Request Clearance</button>
+                    <input type="email" name="email" class="newsletter-input" aria-label="Email address" placeholder="Your email address" required autocomplete="email">
+                    <button type="submit" id="dispatch-btn" class="cta-btn btn-primary-gold">Request to join</button>
                 </form>
                 <div id="dispatch-status" class="dispatch-status-banner" role="status" aria-live="polite" hidden></div>
             </div>
         </div>
     </section>
 
-    </main>
+    <dialog id="theater" aria-labelledby="still-name">
+        <form method="dialog"><button aria-label="Close scene">Close ×</button></form>
+        <div class="still-frame"><img alt="" id="still"></div>
+        <div class="still-info" aria-live="polite">
+            <span id="still-chapter"></span>
+            <h3 id="still-name"></h3>
+            <p id="still-description"></p>
+            <button id="extra-still" type="button" hidden></button>
+            <button id="switch-still" type="button">Show portrait</button>
+            <div id="family-sample">
+                <label for="chapter-audio">Hear this passage · The Awakening</label>
+                <audio id="chapter-audio" controls preload="none"></audio>
+            </div>
+            <a id="still-book" href="/the-awakening/">Explore The Awakening →</a>
+        </div>
+        <div class="still-controls">
+            <button type="button" id="back-still" aria-label="Previous scene">← Prev</button>
+            <span id="still-count"></span>
+            <button type="button" id="next-still" aria-label="Next scene">Next →</button>
+        </div>
+    </dialog></main>
     <footer id="contact" class="footer">
         <div class="container">
             <div class="footer-content">
@@ -2692,17 +1592,17 @@
                     <p style="margin-top: 10px; font-size: 0.9rem; color: var(--ghost-gray);">Official Series Hub: <a href="https://www.thebloodlinewatchers.com" target="_blank" rel="noopener" style="display:inline; text-decoration:underline;">thebloodlinewatchers.com</a></p>
                 </div>
                 <div class="footer-section">
-                    <h4>Social Nodes</h4>
+                    <h4>Follow Orion</h4>
                     <a href="https://www.tiktok.com/@orion144newearth" target="_blank" rel="noopener">TikTok (@orion144newearth)</a>
                     <a href="https://www.instagram.com/orionrveil" target="_blank" rel="noopener">Instagram (@orionrveil)</a>
                 </div>
                 <div class="footer-section">
-                    <h4>The Series</h4>
+                    <h4>The Series</h4><a href="/buy-direct/">Buy direct</a><a href="/#accolades">Awards</a><a href="/reading-order/">Reading order</a>
                     <p>
                         <a href="#awakening">Book I: The Awakening</a><br>
                         <a href="#featured">Book II: The Covenant</a><br>
                         <a href="#convergence">Book III: The Convergence</a><br>
-                        <a href="#lore">Character Lore</a>
+                        <a href="/characters/">Character dossiers</a>
                     </p>
                 </div>
             </div>
@@ -2714,403 +1614,6 @@
 
     <script>
         window.dataLayer = window.dataLayer || [];
-
-        // Character Dossier Group Filter & Synchronized Pointer/Touch/Keyboard Flip State
-        (function initDossierArchive() {
-            const cards = Array.from(document.querySelectorAll('.dossier-card'));
-            const filterButtons = Array.from(document.querySelectorAll('.filter-btn'));
-            const filterStatus = document.getElementById('lore-filter-status');
-            const baseButtonLabels = new Map();
-
-            function countMatchingCards(filterKey) {
-                if (filterKey === 'all') return cards.length;
-                return cards.filter(card => {
-                    const groups = (card.getAttribute('data-groups') || '').split(/\s+/);
-                    return groups.includes(filterKey);
-                }).length;
-            }
-
-            function syncFilterCounts() {
-                filterButtons.forEach(btn => {
-                    const filterKey = btn.getAttribute('data-filter');
-                    if (!baseButtonLabels.has(btn)) {
-                        baseButtonLabels.set(btn, btn.textContent.trim());
-                    }
-                    const baseLabel = baseButtonLabels.get(btn);
-                    const total = countMatchingCards(filterKey);
-                    btn.textContent = `${baseLabel} (${total})`;
-                });
-            }
-
-            const scenes = {
-                "BW-01": {
-                    "chapter": 2,
-                    "book": 1,
-                    "title": "The Call",
-                    "alt": "Sam draws the sacred flame into himself beneath the Hex."
-                },
-                "BW-02": {
-                    "chapter": 8,
-                    "book": 1,
-                    "title": "Signal and Response",
-                    "alt": "Krishtan kneels by the white stones to renew the old sigils with ash."
-                },
-                "BW-03": {
-                    "chapter": 28,
-                    "book": 1,
-                    "title": "The Cellar",
-                    "alt": "A lantern lights as Celine steps off the last stair."
-                },
-                "BW-04": {
-                    "chapter": 5,
-                    "book": 2,
-                    "title": "Veil Burn",
-                    "alt": "Luke jumps clear of the truck before the gravel settles."
-                },
-                "BW-05": {
-                    "chapter": 3,
-                    "book": 1,
-                    "title": "Veil Lightning",
-                    "alt": "Ice spreads over Audrey’s knuckles as her mug shatters."
-                },
-                "BW-06": {
-                    "chapter": 20,
-                    "book": 1,
-                    "title": "Gooseneck Morning",
-                    "alt": "Hal stands at the stove with a spatula in hand."
-                },
-                "BW-07": {
-                    "chapter": 6,
-                    "book": 1,
-                    "title": "Twin Helixes",
-                    "alt": "Marisol casts the etched bones from a velvet pouch."
-                },
-                "BW-08": {
-                    "chapter": 10,
-                    "book": 2,
-                    "title": "Low Heat",
-                    "alt": "Kay touches the center plate with its blue vines."
-                },
-                "BW-09": {
-                    "chapter": 26,
-                    "book": 1,
-                    "title": "The First Resonance",
-                    "alt": "Charles fits a stone into the hearth at Tenkiller."
-                },
-                "BW-10": {
-                    "chapter": 26,
-                    "book": 1,
-                    "title": "The First Resonance",
-                    "alt": "Gold light runs through the ground Pauline blessed at Tenkiller."
-                },
-                "BW-11": {
-                    "chapter": 30,
-                    "book": 1,
-                    "title": "The Bait",
-                    "alt": "Brownlow watches the empty gurney through the glass."
-                },
-                "BW-12": {
-                    "chapter": 30,
-                    "book": 1,
-                    "title": "The Bait",
-                    "alt": "Hyland wheels the gurney through the containment doors."
-                },
-                "BW-13": {
-                    "chapter": 24,
-                    "book": 2,
-                    "title": "Drift",
-                    "alt": "Smith exchanges a look with Cole at First Shepherd."
-                },
-                "BW-15": {
-                    "chapter": 26,
-                    "book": 1,
-                    "title": "The First Resonance",
-                    "alt": "Loyd finds the copper wire in the window frame."
-                },
-                "BW-16": {
-                    "chapter": 30,
-                    "book": 1,
-                    "title": "The Bait",
-                    "alt": "Stellan catches his own reflection in the observation glass."
-                },
-                "BW-17": {
-                    "chapter": 11,
-                    "book": 3,
-                    "title": "The Caddy",
-                    "alt": "Krishtan points out Ivory in the family wedding photograph."
-                },
-                "BW-18": {
-                    "chapter": 28,
-                    "book": 1,
-                    "title": "The Cellar",
-                    "alt": "Flashlight and lamplight reveal Leontine in a 1962 family photograph."
-                },
-                "BW-19": {
-                    "chapter": 11,
-                    "book": 3,
-                    "title": "The Caddy",
-                    "alt": "Jake opens the brass-cornered case in Kay’s kitchen."
-                },
-                "BW-20": {
-                    "chapter": 11,
-                    "book": 3,
-                    "title": "The Caddy",
-                    "alt": "Dom takes his post at the gate, eyes on the road."
-                },
-                "BW-21": {
-                    "chapter": 18,
-                    "book": 1,
-                    "title": "The Cathedral",
-                    "alt": "Brother James turns the lightning-etched chalice three degrees."
-                },
-                "BW-22": {
-                    "chapter": 30,
-                    "book": 2,
-                    "title": "Outbound",
-                    "alt": "Leo turns slowly in Room 14 of the Hotel Provincial."
-                },
-                "BW-23": {
-                    "chapter": 18,
-                    "book": 2,
-                    "title": "Sightlines",
-                    "alt": "Sister Marie raises a hand at the Cathedral threshold."
-                },
-                "BW-24": {
-                    "chapter": 17,
-                    "book": 3,
-                    "title": "The Leash",
-                    "alt": "Griffin bends over the city map in the back room."
-                },
-                "BW-25": {
-                    "chapter": 17,
-                    "book": 3,
-                    "title": "The Leash",
-                    "alt": "Warren signs his name on the watch sheet."
-                },
-                "BW-26": {
-                    "chapter": 19,
-                    "book": 1,
-                    "title": "Signal and Smoke",
-                    "alt": "Cavendish steadies the glass resonator on the rain-slick roof."
-                },
-                "BW-28": {
-                    "chapter": 21,
-                    "book": 2,
-                    "title": "Load Bearing",
-                    "alt": "Emily waves across the parking lot, carrying a ceramic dish."
-                },
-                "BW-29": {
-                    "chapter": 6,
-                    "book": 3,
-                    "title": "Fine Print",
-                    "alt": "Margaret tells Hal about the trivia team’s defeat."
-                },
-                "BW-30": {
-                    "chapter": 20,
-                    "book": 2,
-                    "title": "True North",
-                    "alt": "Chris tests the connection between the beams."
-                },
-                "BW-31": {
-                    "chapter": 31,
-                    "book": 3,
-                    "title": "The Gathering",
-                    "alt": "Reggie tightens the loose handle on the coffee pot."
-                },
-                "BW-32": {
-                    "chapter": 2,
-                    "book": 1,
-                    "title": "The Call",
-                    "alt": "Marisol recalls how Ama first lit the eternal flame."
-                },
-                "BW-33": {
-                    "chapter": 22,
-                    "book": 2,
-                    "title": "Threshold",
-                    "alt": "Erak leans back in the night shift chair at Fort Stockton."
-                },
-                "BW-34": {
-                    "chapter": 14,
-                    "book": 1,
-                    "title": "Vault of Echoes",
-                    "alt": "Janet brushes the damp hair from young Sam’s forehead."
-                },
-                "BW-35": {
-                    "chapter": 10,
-                    "book": 1,
-                    "title": "Ashline Fog",
-                    "alt": "Maman Celestine crosses the cabin trailing fog and starlight."
-                }
-            };
-            const resets = new Map();
-            cards.forEach(card => {
-                const name = card.querySelector('.char-title').textContent.trim();
-                const id = card.querySelector('.dossier-id').textContent.match(/BW-\d+/)[0];
-                const scene = scenes[id];
-                const front = card.querySelector('.card-front');
-                const back = card.querySelector('.card-back');
-                const faces = [front, back];
-                const portrait = back.querySelector('.dossier-img');
-                card.dataset.code = id;
-                scene.name = name;
-                scene.file = id === 'BW-01' ? 'portraits/sam-inhale.webp' : 'scenes/' + id.slice(3) + '.webp';
-                scene.source = 'Book ' + 'I'.repeat(scene.book) + ' · Ch. ' + scene.chapter;
-                const views = ['Profile', portrait ? 'Portrait' : 'Chapter clue'];
-                let index = 0;
-                {
-                    const face = document.createElement('div');
-                    const img = document.createElement('img');
-                    img.className = 'dossier-img';
-                    face.append(img, back.querySelector('.dossier-tag').cloneNode(true));
-                    face.className = 'card-face scene-face';
-                    face.hidden = true;
-                    const source = document.createElement('small');
-                    source.textContent = scene.source;
-                    img.alt = scene.alt;
-                    back.querySelector('.tag-status').textContent = '2 / 3 · View scene ↻';
-                    face.querySelector('.tag-name').textContent = scene.title;
-                    face.querySelector('.tag-status').textContent = '3 / 3 · Profile ↻';
-                    back.after(face);
-                    faces.push(face);
-                    face.querySelector('.tag-name').prepend(source);
-                    views.push(scene.source + ' · ' + scene.title);
-                    front.querySelector('.card-action').textContent = '1 / 3 · ' + (portrait ? 'Reveal portrait' : 'Chapter clue') + ' ↻';
-                }
-                function show(next) {
-                    card.dataset.from = card.dataset.view || 'profile';
-                    index = next;
-                    card.dataset.view = ['profile',portrait ? 'portrait' : 'clue','scene'][index];
-                    card.classList.toggle('is-flipped', index === 1);
-                    if (faces[2]) {
-                        const image = faces[2].querySelector('img');
-                        if (index && !image.hasAttribute('src')) image.src = scene.file;
-                        faces[2].hidden = index !== 2;
-                    }
-                    faces.forEach((face,i) => face.setAttribute('aria-hidden',String(i !== index)));
-                    const detail = index === 1 && !portrait ? scene.source + ' · ' + scene.title
-                        : index === 0 ? front.querySelector('.char-summary').textContent.trim()
-                        : faces[index].querySelector('img')?.alt || 'Classified';
-                    card.setAttribute('aria-label', name + '. ' + views[index] + '. ' + detail + ' Next: ' + views[(index+1)%views.length]);
-                }
-                resets.set(card, () => show(0));
-                show(0);
-                card.addEventListener('click', () => {
-                    resets.forEach((reset,other) => { if (other !== card && other.dataset.view !== 'profile') reset(); });
-                    show((index+1)%views.length);
-                    if (index) window.trackReader('dossier_view', { character_id: id, view_type: card.dataset.view });
-                });
-                card.addEventListener('keydown', e => {
-                    if (e.key === 'Escape') show(0);
-                    if (e.key === 'Enter' || e.key === ' ') {
-                        e.preventDefault();
-                        if (!e.repeat) card.click();
-                    }
-                });
-            });
-
-            const openStills = document.getElementById('open-stills');
-            const theater = document.getElementById('theater');
-            const el = id => document.getElementById(id);
-            let selection = [], position = 0;
-            const passage = el('chapter-audio');
-            const recordings = {'BW-09':'stone','BW-10':'blessing'};
-            passage.addEventListener('play', () => window.trackReader('audio_sample', {character_id:selection[position].dataset.code}));
-            function display(step) {
-                position = (position + step + selection.length) % selection.length;
-                theater.scrollTop = 0;
-                const id = selection[position].dataset.code;
-                const scene = scenes[id];
-                const [book,link] = [[],['The Awakening','#awakening'],['The Covenant','#featured'],['The Convergence','#convergence']][scene.book];
-                passage.pause();
-                passage.removeAttribute('src');
-                el('family-sample').hidden = !recordings[id];
-                const turn = el('switch-still');
-                let portrait = id === 'BW-09';
-                function reveal() {
-                    el('still').src = portrait ? selection[position].querySelector('.card-back img').src : scene.file;
-                    el('still').alt = portrait ? scene.name : '';
-                    turn.textContent = portrait ? 'Show scene' : 'Show portrait';
-                }
-                if (recordings[id]) passage.src = 'samples/' + recordings[id] + '.mp3';
-                passage.load();
-                turn.onclick = () => { portrait = !portrait; reveal(); };
-                reveal();
-                el('still-name').textContent = scene.name;
-                el('still-chapter').textContent = scene.source + ' · ' + scene.title;
-                el('still-description').textContent = scene.alt;
-                el('still-book').textContent = 'Explore ' + book + ' →';
-                el('still-book').href = link;
-                el('still-count').textContent = (position+1) + ' / ' + selection.length;
-                el('back-still').disabled = el('next-still').disabled = selection.length < 2;
-                window.trackReader('dossier_view', {character_id:id, view_type:'gallery'});
-            }
-            const syncArchive = () => document.dispatchEvent(new Event('archive-change'));
-            openStills.hidden = !theater.showModal;
-            document.querySelector('.lake-listen').hidden = !theater.showModal;
-            document.querySelectorAll('[data-listen]').forEach(btn => btn.addEventListener('click', () => {
-                selection = [el('bw-09'), el('bw-10')];
-                position = btn.dataset.listen === 'BW-09' ? 0 : 1;
-                display(0);
-                theater.showModal();
-                syncArchive();
-                passage.play().catch(() => passage.focus());
-            }));
-            openStills.addEventListener('click', () => {
-                selection = cards.filter(card => !card.hidden);
-                position = Math.max(0,selection.findIndex(card => card.dataset.view !== 'profile'));
-                display(0);
-                theater.showModal();
-                syncArchive();
-            });
-            theater.addEventListener('close', () => { passage.pause(); syncArchive(); });
-            el('still-book').addEventListener('click', () => theater.close());
-            el('back-still').addEventListener('click', () => display(-1));
-            el('next-still').addEventListener('click', () => display(1));
-            theater.addEventListener('keydown', event => {
-                if (selection.length > 1 && ['ArrowLeft','ArrowRight'].includes(event.key)) {
-                    event.preventDefault();
-                    display(event.key === 'ArrowLeft' ? -1 : 1);
-                }
-            });
-            let start;
-            el('still').draggable = false;
-            el('still').addEventListener('pointerdown', e => {
-                start = e.clientX;
-                e.target.setPointerCapture(e.pointerId);
-            });
-            el('still').addEventListener('pointerup', e => {
-                if (selection.length > 1 && Math.abs(e.clientX-start)>45) display(e.clientX<start ? 1 : -1);
-            });
-            const search = document.querySelector('#find-name');
-            search.parentElement.hidden = false;
-            const normalize = text => text.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
-            const names = cards.map(card => normalize(card.querySelector('.char-title').textContent));
-            function filter(btn) {
-                const group = btn.dataset.filter;
-                const query = normalize(search.value);
-                filterButtons.forEach(b => {
-                    b.classList.toggle('is-active', b === btn);
-                    b.setAttribute('aria-pressed', String(b === btn));
-                });
-                let visible = 0;
-                cards.forEach((card,i) => {
-                    if (card.dataset.view !== 'profile') resets.get(card)();
-                    card.hidden = !names[i].includes(query) || (group !== 'all' && !card.dataset.groups.split(/\s+/).includes(group));
-                    if (!card.hidden) visible++;
-                });
-                openStills.disabled = !visible;
-                filterStatus.textContent = visible ? visible + (visible === 1 ? ' dossier' : ' dossiers') +
-                    (group === 'all' ? '' : ' · ' + baseButtonLabels.get(btn)) : 'No matches. Try a shorter name or select All.';
-            }
-            syncFilterCounts();
-            const all = filterButtons.find(b => b.dataset.filter === 'all');
-            filterButtons.forEach(btn => btn.addEventListener('click', () => {
-                if (btn === all) search.value = '';
-                filter(btn);
-            }));
-            search.addEventListener('input', () => filter(document.querySelector('.filter-btn.is-active') || all));
-            filter(all);
-        })();
 
         // Retailer & Audio actions measure interest, not completed purchases.
         document.addEventListener('click', event => {
@@ -3128,7 +1631,7 @@
             const form = event.target;
             const button = document.getElementById('dispatch-btn');
             const statusBanner = document.getElementById('dispatch-status');
-            button.textContent = 'Transmitting...';
+            button.textContent = 'Signing up…';
             button.disabled = true;
             statusBanner.hidden = true;
             statusBanner.classList.remove('is-error');
@@ -3139,14 +1642,14 @@
                     body: new FormData(form)
                 });
                 const data = await response.json();
-                
+
                 if (data.success) {
-                    window.trackReader('watcher_dispatch_subscribe');
-                    statusBanner.innerHTML = '<strong>Clearance Level Granted.</strong> Your transmission address has been recorded for confidential lore drops and <em>Book Three: The Convergence</em> alerts.';
+                    window.trackReader('watcher_dispatch_request');
+                    statusBanner.textContent = 'Thank you. Your request to join the Dispatch has been received.';
                     statusBanner.hidden = false;
                     form.reset();
                 } else {
-                    statusBanner.textContent = 'Transmission error: ' + (data.message || 'Please verify your email address and try again.');
+                    statusBanner.textContent = 'Sign-up failed. ' + (data.message || 'Please verify your email address and try again.');
                     statusBanner.classList.add('is-error');
                     statusBanner.hidden = false;
                 }
@@ -3155,13 +1658,13 @@
                 statusBanner.classList.add('is-error');
                 statusBanner.hidden = false;
             } finally {
-                button.textContent = 'Request Clearance';
+                button.textContent = 'Request to join';
                 button.disabled = false;
             }
         }
 
         </script>
-    <script src="veil.js"></script>
-    <script defer src="dossier-smoke.js"></script>
+    <script src="veil.js?v=cinema1"></script>
+    <script src="/atmosphere.js"></script>
 </body>
 </html>

@@ -7,6 +7,9 @@
     <image:image><image:loc>https://www.thebloodlinewatchers.com/media/covenant.webp</image:loc></image:image>
     <image:image><image:loc>https://www.thebloodlinewatchers.com/media/convergence.webp</image:loc></image:image>
     <image:image><image:loc>https://www.thebloodlinewatchers.com/media/orion.webp</image:loc></image:image>
+  </url>
+  <url><loc>https://www.thebloodlinewatchers.com/buy-direct/</loc></url>
+  <url><loc>https://www.thebloodlinewatchers.com/characters/</loc>
     <image:image><image:loc>https://www.thebloodlinewatchers.com/portraits/Cavendish.webp</image:loc></image:image>
     <image:image><image:loc>https://www.thebloodlinewatchers.com/portraits/Erik.webp</image:loc></image:image>
     <image:image><image:loc>https://www.thebloodlinewatchers.com/portraits/Hyland.webp</image:loc></image:image>
@@ -69,4 +72,9 @@
     <image:image><image:loc>https://www.thebloodlinewatchers.com/portraits/charles.webp</image:loc></image:image>
     <image:image><image:loc>https://www.thebloodlinewatchers.com/portraits/pauline.webp</image:loc></image:image>
   </url>
+  <url><loc>https://www.thebloodlinewatchers.com/the-awakening/</loc><image:image><image:loc>https://www.thebloodlinewatchers.com/media/awakening.webp</image:loc></image:image></url>
+  <url><loc>https://www.thebloodlinewatchers.com/the-covenant/</loc><image:image><image:loc>https://www.thebloodlinewatchers.com/media/covenant.webp</image:loc></image:image></url>
+  <url><loc>https://www.thebloodlinewatchers.com/the-convergence/</loc><image:image><image:loc>https://www.thebloodlinewatchers.com/media/convergence.webp</image:loc></image:image></url>
+  <url><loc>https://www.thebloodlinewatchers.com/reading-order/</loc><image:image><image:loc>https://www.thebloodlinewatchers.com/media/awakening.webp</image:loc></image:image></url>
+  <url><loc>https://www.thebloodlinewatchers.com/orion-r-veil/</loc><image:image><image:loc>https://www.thebloodlinewatchers.com/media/orion.webp</image:loc></image:image></url>
 </urlset>

@@ -1,7 +1,7 @@
 .archive-controls,.still-controls {display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;margin:1rem auto}
 .archive-controls [hidden],#theater:not([open]) {display:none}
-#mist,#theater button {background:#101514;border:1px solid #867045;color:#efd8a6;font: .85rem Cinzel,serif;min-height:44px;padding:8px 15px;cursor:pointer}
-#mist:hover,#theater button:hover {border-color:#ffe8af;background:#252217}
+#theater button {background:#101514;border:1px solid #867045;color:#efd8a6;font: .85rem Cinzel,serif;min-height:44px;padding:8px 15px;cursor:pointer}
+#theater button:hover {border-color:#ffe8af;background:#252217}
 #theater button:disabled,#open-stills:disabled {opacity:.45;cursor:default}
 .dossier-card {scroll-margin-top:105px}
 .scene-face small,.chapter-clue small,#still-chapter {display:block;font: .78rem/1.5 monospace;letter-spacing:.06em;text-transform:uppercase;color:#e9ddba}

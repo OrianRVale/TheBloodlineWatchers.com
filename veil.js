@@ -1,6 +1,8 @@
 (() => {
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
   const button = document.querySelector('#cipher');
+  let schedule = () => {};
+  if (button) {
   const letters = document.querySelector('#letters');
   const hint = document.querySelector('#cipher-hint');
   const orbit = document.querySelector('.orbital');
@@ -21,7 +23,7 @@
     hint.textContent = plain ? 'Next inscription' : 'Reveal the word';
     document.querySelector('#decoded').textContent = plain ? value : '';
   }
-  function schedule() {
+  schedule = function () {
     clearTimeout(timer);
     const play = visible && !document.hidden && !motion.matches && !plain;
     orbit.style.animationPlayState = play ? 'running' : 'paused';
@@ -63,6 +65,7 @@
     };
   }
 
+  }
   const canvas = document.querySelector('#star-canvas');
   const ctx = canvas.getContext('2d');
   if (!ctx) return;
